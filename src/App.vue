@@ -45,6 +45,9 @@ const docTitle = (d) => docLoc(d.t, d.titleZh, d.title)
 const docDesc = (d) => docLoc(d.d, d.descZh, d.desc)
 const viewBtnText = computed(() => (locale.value === 'zh' ? '在线查看' : (VIEW_BTN[locale.value] || 'View PDF')))
 const docFile = (d, code) => d.files?.[code] || d.file
+// A language link is shown ONLY when a real file in that language
+// exists for the document (English always; others via the files map).
+const docLangs = (d) => DOC_LANGS.filter((l) => l.code === 'en' || d.files?.[l.code])
 const categories = ref([])
 const products = ref([])
 const keywords = ref([])
@@ -1308,7 +1311,7 @@ onMounted(async () => {
           </div>
           <a class="btn btn-primary btn-sm doc-btn" :href="d.file" target="_blank" rel="noopener">{{ viewBtnText }}</a>
           <div class="doc-langs">
-            <a v-for="l in DOC_LANGS" :key="l.code" class="doc-lang" :href="docFile(d, l.code)" target="_blank" rel="noopener">{{ l.label }}</a>
+            <a v-for="l in docLangs(d)" :key="l.code" class="doc-lang" :href="docFile(d, l.code)" target="_blank" rel="noopener">{{ l.label }}</a>
           </div>
         </article>
       </div>

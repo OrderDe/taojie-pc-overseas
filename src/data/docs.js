@@ -4,11 +4,12 @@
 // the other ten in the t/d maps); the PDF files themselves are the
 // English editions and live under /uploads/docs/ on the site
 // (backend-served uploads), so they are not part of the frontend build.
-// Per-card language links (Ryan 2026-11-28: add language-version
-// online-view links on each card; the documents themselves are NOT
-// machine-translated — translation errors in stamped safety documents
-// are a liability — so every link opens the English edition online,
-// unless a real per-language file is added to a doc's `files` map).
+// Per-card language links (Ryan 2026-11-28): each language link must
+// open a REAL document in that language — a link is rendered only
+// when the doc's `files` map has that language (English is `file`).
+// Documents are never machine-translated: versions are the factory
+// originals or carefully translated editions marked "for reference
+// only — the English edition is authoritative".
 export const DOC_LANGS = [
   { code: 'zh', label: '中文' },
   { code: 'en', label: 'English' },
@@ -127,7 +128,8 @@ export const DOCS = {
         ru: 'Технические данные двухкомпонентного ПУ-лака 9800: пропорции 2:1:0.2, время нанесения и отверждения.',
         de: 'Technische Daten des 9800 2K-PU-Klarlacks: Mischungsverhältnis 2:1:0.2, Spritz- und Aushärtezeiten.'
       },
-      file: '/uploads/docs/TDS-9800-Clearcoat-EN.pdf'
+      file: '/uploads/docs/TDS-9800-Clearcoat-EN.pdf',
+      files: { zh: '/uploads/docs/TDS-9800-Clearcoat-ZH.pdf' }
     },
     {
       title: '1K Basecoat — Technical Data Sheet',
@@ -199,7 +201,8 @@ export const DOCS = {
         ru: 'Состав, физические свойства и применение разбавителя 137 для автомобильных красок 2K.',
         de: 'Zusammensetzung, physikalische Eigenschaften und Anwendung der 137 Verdünnung für 2K-Autolacke.'
       },
-      file: '/uploads/docs/TDS_137_S200.pdf'
+      file: '/uploads/docs/TDS_137_S200.pdf',
+      files: { zh: '/uploads/docs/TDS_137_S200.pdf' }
     }
   ],
   sds: [
@@ -225,7 +228,8 @@ export const DOCS = {
         ru: 'Паспорт безопасности GHS для акриловой цветной краски: опасности, состав, обращение, хранение и транспортировка (UN1263).',
         de: 'GHS-Sicherheitsdatenblatt für Acryl-Farblack: Gefahren, Zusammensetzung, Handhabung, Lagerung und Transport (UN1263).'
       },
-      file: '/uploads/docs/SDS-Acrylic-Paint-EN.pdf'
+      file: '/uploads/docs/SDS-Acrylic-Paint-EN.pdf',
+      files: { zh: '/uploads/docs/SDS-Acrylic-Paint-ZH.pdf' }
     },
     {
       title: 'Acrylic Varnish (Clear Coat) — Safety Data Sheet',
@@ -249,7 +253,8 @@ export const DOCS = {
         ru: 'Паспорт безопасности GHS для акрилового прозрачного лака: опасности, состав, обращение, хранение и транспортировка (UN1263).',
         de: 'GHS-Sicherheitsdatenblatt für Acryl-Klarlack: Gefahren, Zusammensetzung, Handhabung, Lagerung und Transport (UN1263).'
       },
-      file: '/uploads/docs/SDS-Acrylic-Varnish-EN.pdf'
+      file: '/uploads/docs/SDS-Acrylic-Varnish-EN.pdf',
+      files: { zh: '/uploads/docs/SDS-Acrylic-Varnish-ZH.pdf' }
     },
     {
       title: 'Hardener — Safety Data Sheet',
@@ -273,7 +278,8 @@ export const DOCS = {
         ru: 'Паспорт безопасности GHS для отвердителя 2K: опасности, состав, обращение, хранение и транспортировка (UN1263).',
         de: 'GHS-Sicherheitsdatenblatt für 2K-Härter: Gefahren, Zusammensetzung, Handhabung, Lagerung und Transport (UN1263).'
       },
-      file: '/uploads/docs/SDS-Hardener-EN.pdf'
+      file: '/uploads/docs/SDS-Hardener-EN.pdf',
+      files: { zh: '/uploads/docs/SDS-Hardener-ZH.pdf' }
     },
     {
       title: 'Thinner — Safety Data Sheet',
@@ -297,7 +303,8 @@ export const DOCS = {
         ru: 'Паспорт безопасности GHS для разбавителя краски: опасности, состав, обращение, хранение и транспортировка.',
         de: 'GHS-Sicherheitsdatenblatt für Lackverdünnung: Gefahren, Zusammensetzung, Handhabung, Lagerung und Transport.'
       },
-      file: '/uploads/docs/SDS-Thinner-EN.pdf'
+      file: '/uploads/docs/SDS-Thinner-EN.pdf',
+      files: { zh: '/uploads/docs/SDS-Thinner-ZH.pdf' }
     }
   ]
 }
