@@ -435,7 +435,16 @@ function openProfile() {
 // shared links and refreshes land on it — nginx falls back to
 // index.html for unknown paths. The home view shows the top 12.
 const homeVideos = VIDEOS.slice(0, 12)
+const videosPage = ref(1)
+const VIDEOS_PER_PAGE = 20
+const videosPages = computed(() => Math.max(1, Math.ceil(VIDEOS.length / VIDEOS_PER_PAGE)))
+const pagedVideos = computed(() => VIDEOS.slice((videosPage.value - 1) * VIDEOS_PER_PAGE, videosPage.value * VIDEOS_PER_PAGE))
+function goVideosPage(n) {
+  videosPage.value = Math.min(Math.max(1, n), videosPages.value)
+  window.scrollTo({ top: 0 })
+}
 function openVideos() {
+  videosPage.value = 1
   view.value = 'videos'
   currentPageLabel.value = 'videos'; trackView('videos')
   window.scrollTo({ top: 0 })
@@ -1318,7 +1327,12 @@ onMounted(async () => {
       <h1 class="page-title">{{ t('videosTitle') }}</h1>
       <p class="videos-sub">{{ t('videosSub', { n: VIDEOS.length }) }}</p>
       <div class="video-grid">
-        <VideoCard v-for="v in VIDEOS" :key="v.rank" :video="v" />
+        <VideoCard v-for="v in pagedVideos" :key="v.rank" :video="v" />
+      </div>
+      <div v-if="videosPages > 1" class="formula-pager">
+        <button class="btn btn-ghost btn-sm" :disabled="videosPage <= 1" @click="goVideosPage(videosPage - 1)">‹</button>
+        <span>{{ videosPage }} / {{ videosPages }}</span>
+        <button class="btn btn-ghost btn-sm" :disabled="videosPage >= videosPages" @click="goVideosPage(videosPage + 1)">›</button>
       </div>
     </main>
 
