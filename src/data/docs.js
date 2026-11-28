@@ -105,7 +105,7 @@ export const DOCS = {
         de: 'Mischungsverhältnis (2:1:1), Topfzeit, Verarbeitungs- und Trocknungsdaten für das 680 High-Solid-Klarlacksystem.'
       },
       file: '/uploads/docs/TDS-680-Clearcoat-EN.pdf',
-      files: { fr: '/uploads/docs/TDS-680-Clearcoat-FR.pdf', es: '/uploads/docs/TDS-680-Clearcoat-ES.pdf', pt: '/uploads/docs/TDS-680-Clearcoat-PT.pdf', ar: '/uploads/docs/TDS-680-Clearcoat-AR.pdf', id: '/uploads/docs/TDS-680-Clearcoat-ID.pdf', vi: '/uploads/docs/TDS-680-Clearcoat-VI.pdf', ms: '/uploads/docs/TDS-680-Clearcoat-MS.pdf', zh: '/uploads/docs/TDS-680-Clearcoat-ZH.pdf', th: '/uploads/docs/TDS-680-Clearcoat-TH.pdf', ru: '/uploads/docs/TDS-680-Clearcoat-RU.pdf' }
+      files: { fr: '/uploads/docs/TDS-680-Clearcoat-FR.pdf', es: '/uploads/docs/TDS-680-Clearcoat-ES.pdf', pt: '/uploads/docs/TDS-680-Clearcoat-PT.pdf', ar: '/uploads/docs/TDS-680-Clearcoat-AR.pdf', id: '/uploads/docs/TDS-680-Clearcoat-ID.pdf', vi: '/uploads/docs/TDS-680-Clearcoat-VI.pdf', ms: '/uploads/docs/TDS-680-Clearcoat-MS.pdf', zh: '/uploads/docs/TDS-680-Clearcoat-ZH.pdf', th: '/uploads/docs/TDS-680-Clearcoat-TH.pdf', ru: '/uploads/docs/TDS-680-Clearcoat-RU.pdf', de: '/uploads/docs/TDS-680-Clearcoat-DE.pdf' }
     },
     {
       title: '9800 Clearcoat — Technical Data Sheet',
@@ -130,7 +130,7 @@ export const DOCS = {
         de: 'Technische Daten des 9800 2K-PU-Klarlacks: Mischungsverhältnis 2:1:0.2, Spritz- und Aushärtezeiten.'
       },
       file: '/uploads/docs/TDS-9800-Clearcoat-EN.pdf',
-      files: { zh: '/uploads/docs/TDS-9800-Clearcoat-ZH.pdf', fr: '/uploads/docs/TDS-9800-Clearcoat-FR.pdf', es: '/uploads/docs/TDS-9800-Clearcoat-ES.pdf', pt: '/uploads/docs/TDS-9800-Clearcoat-PT.pdf', ar: '/uploads/docs/TDS-9800-Clearcoat-AR.pdf', id: '/uploads/docs/TDS-9800-Clearcoat-ID.pdf', vi: '/uploads/docs/TDS-9800-Clearcoat-VI.pdf', ms: '/uploads/docs/TDS-9800-Clearcoat-MS.pdf', th: '/uploads/docs/TDS-9800-Clearcoat-TH.pdf', ru: '/uploads/docs/TDS-9800-Clearcoat-RU.pdf' }
+      files: { zh: '/uploads/docs/TDS-9800-Clearcoat-ZH.pdf', fr: '/uploads/docs/TDS-9800-Clearcoat-FR.pdf', es: '/uploads/docs/TDS-9800-Clearcoat-ES.pdf', pt: '/uploads/docs/TDS-9800-Clearcoat-PT.pdf', ar: '/uploads/docs/TDS-9800-Clearcoat-AR.pdf', id: '/uploads/docs/TDS-9800-Clearcoat-ID.pdf', vi: '/uploads/docs/TDS-9800-Clearcoat-VI.pdf', ms: '/uploads/docs/TDS-9800-Clearcoat-MS.pdf', th: '/uploads/docs/TDS-9800-Clearcoat-TH.pdf', ru: '/uploads/docs/TDS-9800-Clearcoat-RU.pdf', de: '/uploads/docs/TDS-9800-Clearcoat-DE.pdf' }
     },
     {
       title: '1K Basecoat — Technical Data Sheet',
@@ -155,7 +155,7 @@ export const DOCS = {
         de: 'Verarbeitungsdaten für 1K-Acryl-Basislacke: Verdünnung, Spritzeinstellung, Ablüft- und Trocknungszeiten.'
       },
       file: '/uploads/docs/TDS-1K-Basecoat-EN.pdf',
-      files: { fr: '/uploads/docs/TDS-1K-Basecoat-FR.pdf', es: '/uploads/docs/TDS-1K-Basecoat-ES.pdf', pt: '/uploads/docs/TDS-1K-Basecoat-PT.pdf', ar: '/uploads/docs/TDS-1K-Basecoat-AR.pdf', id: '/uploads/docs/TDS-1K-Basecoat-ID.pdf', vi: '/uploads/docs/TDS-1K-Basecoat-VI.pdf', ms: '/uploads/docs/TDS-1K-Basecoat-MS.pdf', zh: '/uploads/docs/TDS-1K-Basecoat-ZH.pdf', th: '/uploads/docs/TDS-1K-Basecoat-TH.pdf', ru: '/uploads/docs/TDS-1K-Basecoat-RU.pdf' }
+      files: { fr: '/uploads/docs/TDS-1K-Basecoat-FR.pdf', es: '/uploads/docs/TDS-1K-Basecoat-ES.pdf', pt: '/uploads/docs/TDS-1K-Basecoat-PT.pdf', ar: '/uploads/docs/TDS-1K-Basecoat-AR.pdf', id: '/uploads/docs/TDS-1K-Basecoat-ID.pdf', vi: '/uploads/docs/TDS-1K-Basecoat-VI.pdf', ms: '/uploads/docs/TDS-1K-Basecoat-MS.pdf', zh: '/uploads/docs/TDS-1K-Basecoat-ZH.pdf', th: '/uploads/docs/TDS-1K-Basecoat-TH.pdf', ru: '/uploads/docs/TDS-1K-Basecoat-RU.pdf', de: '/uploads/docs/TDS-1K-Basecoat-DE.pdf' }
     },
     {
       title: 'Primer — Technical Data Sheet',
@@ -180,7 +180,7 @@ export const DOCS = {
         de: 'Daten zu Mischung, Verarbeitung, Trocknung und Schleifen für Kfz-Füllergrundierung.'
       },
       file: '/uploads/docs/TDS-Primer-EN.pdf',
-      files: { fr: '/uploads/docs/TDS-Primer-FR.pdf', es: '/uploads/docs/TDS-Primer-ES.pdf', pt: '/uploads/docs/TDS-Primer-PT.pdf', ar: '/uploads/docs/TDS-Primer-AR.pdf', id: '/uploads/docs/TDS-Primer-ID.pdf', vi: '/uploads/docs/TDS-Primer-VI.pdf', ms: '/uploads/docs/TDS-Primer-MS.pdf', zh: '/uploads/docs/TDS-Primer-ZH.pdf', th: '/uploads/docs/TDS-Primer-TH.pdf', ru: '/uploads/docs/TDS-Primer-RU.pdf' }
+      files: { fr: '/uploads/docs/TDS-Primer-FR.pdf', es: '/uploads/docs/TDS-Primer-ES.pdf', pt: '/uploads/docs/TDS-Primer-PT.pdf', ar: '/uploads/docs/TDS-Primer-AR.pdf', id: '/uploads/docs/TDS-Primer-ID.pdf', vi: '/uploads/docs/TDS-Primer-VI.pdf', ms: '/uploads/docs/TDS-Primer-MS.pdf', zh: '/uploads/docs/TDS-Primer-ZH.pdf', th: '/uploads/docs/TDS-Primer-TH.pdf', ru: '/uploads/docs/TDS-Primer-RU.pdf', de: '/uploads/docs/TDS-Primer-DE.pdf' }
     },
     {
       title: '137 Thinner — Technical Data Sheet',
@@ -205,7 +205,7 @@ export const DOCS = {
         de: 'Zusammensetzung, physikalische Eigenschaften und Anwendung der 137 Verdünnung für 2K-Autolacke.'
       },
       file: '/uploads/docs/TDS_137_S200.pdf',
-      files: { zh: '/uploads/docs/TDS_137_S200.pdf', fr: '/uploads/docs/TDS_137_S200-FR.pdf', es: '/uploads/docs/TDS_137_S200-ES.pdf', pt: '/uploads/docs/TDS_137_S200-PT.pdf', ar: '/uploads/docs/TDS_137_S200-AR.pdf', id: '/uploads/docs/TDS_137_S200-ID.pdf', vi: '/uploads/docs/TDS_137_S200-VI.pdf', ms: '/uploads/docs/TDS_137_S200-MS.pdf', th: '/uploads/docs/TDS_137_S200-TH.pdf', ru: '/uploads/docs/TDS_137_S200-RU.pdf' }
+      files: { zh: '/uploads/docs/TDS_137_S200.pdf', fr: '/uploads/docs/TDS_137_S200-FR.pdf', es: '/uploads/docs/TDS_137_S200-ES.pdf', pt: '/uploads/docs/TDS_137_S200-PT.pdf', ar: '/uploads/docs/TDS_137_S200-AR.pdf', id: '/uploads/docs/TDS_137_S200-ID.pdf', vi: '/uploads/docs/TDS_137_S200-VI.pdf', ms: '/uploads/docs/TDS_137_S200-MS.pdf', th: '/uploads/docs/TDS_137_S200-TH.pdf', ru: '/uploads/docs/TDS_137_S200-RU.pdf', de: '/uploads/docs/TDS_137_S200-DE.pdf' }
     }
   ],
   sds: [
@@ -232,7 +232,7 @@ export const DOCS = {
         de: 'GHS-Sicherheitsdatenblatt für Acryl-Farblack: Gefahren, Zusammensetzung, Handhabung, Lagerung und Transport (UN1263).'
       },
       file: '/uploads/docs/SDS-Acrylic-Paint-EN.pdf',
-      files: { zh: '/uploads/docs/SDS-Acrylic-Paint-ZH.pdf', fr: '/uploads/docs/SDS-Acrylic-Paint-FR.pdf', es: '/uploads/docs/SDS-Acrylic-Paint-ES.pdf', pt: '/uploads/docs/SDS-Acrylic-Paint-PT.pdf', ar: '/uploads/docs/SDS-Acrylic-Paint-AR.pdf', id: '/uploads/docs/SDS-Acrylic-Paint-ID.pdf', vi: '/uploads/docs/SDS-Acrylic-Paint-VI.pdf', ms: '/uploads/docs/SDS-Acrylic-Paint-MS.pdf', th: '/uploads/docs/SDS-Acrylic-Paint-TH.pdf', ru: '/uploads/docs/SDS-Acrylic-Paint-RU.pdf' }
+      files: { zh: '/uploads/docs/SDS-Acrylic-Paint-ZH.pdf', fr: '/uploads/docs/SDS-Acrylic-Paint-FR.pdf', es: '/uploads/docs/SDS-Acrylic-Paint-ES.pdf', pt: '/uploads/docs/SDS-Acrylic-Paint-PT.pdf', ar: '/uploads/docs/SDS-Acrylic-Paint-AR.pdf', id: '/uploads/docs/SDS-Acrylic-Paint-ID.pdf', vi: '/uploads/docs/SDS-Acrylic-Paint-VI.pdf', ms: '/uploads/docs/SDS-Acrylic-Paint-MS.pdf', th: '/uploads/docs/SDS-Acrylic-Paint-TH.pdf', ru: '/uploads/docs/SDS-Acrylic-Paint-RU.pdf', de: '/uploads/docs/SDS-Acrylic-Paint-DE.pdf' }
     },
     {
       title: 'Acrylic Varnish (Clear Coat) — Safety Data Sheet',
@@ -257,7 +257,7 @@ export const DOCS = {
         de: 'GHS-Sicherheitsdatenblatt für Acryl-Klarlack: Gefahren, Zusammensetzung, Handhabung, Lagerung und Transport (UN1263).'
       },
       file: '/uploads/docs/SDS-Acrylic-Varnish-EN.pdf',
-      files: { zh: '/uploads/docs/SDS-Acrylic-Varnish-ZH.pdf', fr: '/uploads/docs/SDS-Acrylic-Varnish-FR.pdf', es: '/uploads/docs/SDS-Acrylic-Varnish-ES.pdf', pt: '/uploads/docs/SDS-Acrylic-Varnish-PT.pdf', ar: '/uploads/docs/SDS-Acrylic-Varnish-AR.pdf', id: '/uploads/docs/SDS-Acrylic-Varnish-ID.pdf', vi: '/uploads/docs/SDS-Acrylic-Varnish-VI.pdf', ms: '/uploads/docs/SDS-Acrylic-Varnish-MS.pdf', th: '/uploads/docs/SDS-Acrylic-Varnish-TH.pdf', ru: '/uploads/docs/SDS-Acrylic-Varnish-RU.pdf' }
+      files: { zh: '/uploads/docs/SDS-Acrylic-Varnish-ZH.pdf', fr: '/uploads/docs/SDS-Acrylic-Varnish-FR.pdf', es: '/uploads/docs/SDS-Acrylic-Varnish-ES.pdf', pt: '/uploads/docs/SDS-Acrylic-Varnish-PT.pdf', ar: '/uploads/docs/SDS-Acrylic-Varnish-AR.pdf', id: '/uploads/docs/SDS-Acrylic-Varnish-ID.pdf', vi: '/uploads/docs/SDS-Acrylic-Varnish-VI.pdf', ms: '/uploads/docs/SDS-Acrylic-Varnish-MS.pdf', th: '/uploads/docs/SDS-Acrylic-Varnish-TH.pdf', ru: '/uploads/docs/SDS-Acrylic-Varnish-RU.pdf', de: '/uploads/docs/SDS-Acrylic-Varnish-DE.pdf' }
     },
     {
       title: 'Hardener — Safety Data Sheet',
@@ -282,7 +282,7 @@ export const DOCS = {
         de: 'GHS-Sicherheitsdatenblatt für 2K-Härter: Gefahren, Zusammensetzung, Handhabung, Lagerung und Transport (UN1263).'
       },
       file: '/uploads/docs/SDS-Hardener-EN.pdf',
-      files: { zh: '/uploads/docs/SDS-Hardener-ZH.pdf', fr: '/uploads/docs/SDS-Hardener-FR.pdf', es: '/uploads/docs/SDS-Hardener-ES.pdf', pt: '/uploads/docs/SDS-Hardener-PT.pdf', ar: '/uploads/docs/SDS-Hardener-AR.pdf', id: '/uploads/docs/SDS-Hardener-ID.pdf', vi: '/uploads/docs/SDS-Hardener-VI.pdf', ms: '/uploads/docs/SDS-Hardener-MS.pdf', th: '/uploads/docs/SDS-Hardener-TH.pdf', ru: '/uploads/docs/SDS-Hardener-RU.pdf' }
+      files: { zh: '/uploads/docs/SDS-Hardener-ZH.pdf', fr: '/uploads/docs/SDS-Hardener-FR.pdf', es: '/uploads/docs/SDS-Hardener-ES.pdf', pt: '/uploads/docs/SDS-Hardener-PT.pdf', ar: '/uploads/docs/SDS-Hardener-AR.pdf', id: '/uploads/docs/SDS-Hardener-ID.pdf', vi: '/uploads/docs/SDS-Hardener-VI.pdf', ms: '/uploads/docs/SDS-Hardener-MS.pdf', th: '/uploads/docs/SDS-Hardener-TH.pdf', ru: '/uploads/docs/SDS-Hardener-RU.pdf', de: '/uploads/docs/SDS-Hardener-DE.pdf' }
     },
     {
       title: 'Thinner — Safety Data Sheet',
@@ -307,7 +307,7 @@ export const DOCS = {
         de: 'GHS-Sicherheitsdatenblatt für Lackverdünnung: Gefahren, Zusammensetzung, Handhabung, Lagerung und Transport.'
       },
       file: '/uploads/docs/SDS-Thinner-EN.pdf',
-      files: { zh: '/uploads/docs/SDS-Thinner-ZH.pdf', fr: '/uploads/docs/SDS-Thinner-FR.pdf', es: '/uploads/docs/SDS-Thinner-ES.pdf', pt: '/uploads/docs/SDS-Thinner-PT.pdf', ar: '/uploads/docs/SDS-Thinner-AR.pdf', id: '/uploads/docs/SDS-Thinner-ID.pdf', vi: '/uploads/docs/SDS-Thinner-VI.pdf', ms: '/uploads/docs/SDS-Thinner-MS.pdf', th: '/uploads/docs/SDS-Thinner-TH.pdf', ru: '/uploads/docs/SDS-Thinner-RU.pdf' }
+      files: { zh: '/uploads/docs/SDS-Thinner-ZH.pdf', fr: '/uploads/docs/SDS-Thinner-FR.pdf', es: '/uploads/docs/SDS-Thinner-ES.pdf', pt: '/uploads/docs/SDS-Thinner-PT.pdf', ar: '/uploads/docs/SDS-Thinner-AR.pdf', id: '/uploads/docs/SDS-Thinner-ID.pdf', vi: '/uploads/docs/SDS-Thinner-VI.pdf', ms: '/uploads/docs/SDS-Thinner-MS.pdf', th: '/uploads/docs/SDS-Thinner-TH.pdf', ru: '/uploads/docs/SDS-Thinner-RU.pdf', de: '/uploads/docs/SDS-Thinner-DE.pdf' }
     }
   ]
 }
