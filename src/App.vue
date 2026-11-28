@@ -62,6 +62,9 @@ const query = ref('')
 const searchedQuery = ref('')
 const activeCategory = ref('')
 const activeBrand = ref('')
+// Set when a brand nav item (link #brand/<id>) opened the catalogue:
+// resultsTitle shows the nav item's own name (e.g. 美诗彩专区).
+const brandSectionNames = ref(null)
 const selected = ref(null)
 // Detail page renders as 面议 when the product is negotiable OR the
 // admin's global price switch (showPrices) is off.
@@ -185,6 +188,7 @@ async function onNav(item) {
     if (item.link === '#formula') { openFormula(); return }
     if (item.link === '#profile') { openProfile(); return }
     if (item.link === '#videos') { openVideos(); return }
+    if (String(item.link || '').startsWith('#brand/')) { await openBrandSection(item); return }
     if (item.link === '#tds') { openDocs('tds'); return }
     if (item.link === '#sds') { openDocs('sds'); return }
     // The RFQ form is a modal now, not a page section: #rfq opens it
@@ -260,6 +264,7 @@ function leafName(name) {
 }
 const resultsTitle = computed(() => {
   if (searchedQuery.value) return t('searchResults', { q: searchedQuery.value })
+  if (brandSectionNames.value && activeBrand.value) return tx(brandSectionNames.value) || t('featured')
   if (activeCategory.value) {
     const c = categories.value.find((x) => String(x.id) === activeCategory.value)
     return c ? tx(c.name) : t('categoryTitle')
@@ -309,6 +314,7 @@ async function loadBrands() {
 async function onSearch() {
   const q = query.value.trim()
   if (q) trackClick(`搜索:${q}`)
+  brandSectionNames.value = null
   view.value = 'home'; searchedQuery.value = q; activeBrand.value = ''; await reloadProducts()
   currentPageLabel.value = 'catalogue'; trackView('catalogue')
 }
@@ -328,6 +334,7 @@ async function pickCategory(id, toggleBranch = false) {
   const cat = categories.value.find((c) => String(c.id) === id)
   trackClick(`分类:${id ? (cat ? leafName(tx(cat.name)) : id) : '全部'}`)
   activeCategory.value = id
+  brandSectionNames.value = null
   query.value = ''
   searchedQuery.value = ''
   activeBrand.value = ''
@@ -335,8 +342,26 @@ async function pickCategory(id, toggleBranch = false) {
   await Promise.all([reloadProducts(), loadBrands()])
   currentPageLabel.value = 'catalogue'; trackView('catalogue')
 }
+// A brand nav item (link #brand/<id>, e.g. 美诗彩专区) opens the
+// catalogue filtered to that brand, titled with the nav item's name.
+async function openBrandSection(item) {
+  const brandId = String(item.link || '').replace('#brand/', '')
+  view.value = 'home'
+  activeCategory.value = ''
+  searchedQuery.value = ''
+  query.value = ''
+  brandSectionNames.value = item.names || null
+  activeBrand.value = brandId
+  productsPage.value = 1
+  expandedCategoryIds.value = new Set()
+  await Promise.all([loadProducts(), loadBrands()])
+  currentPageLabel.value = 'catalogue'; trackView('catalogue')
+  scrollToAnchor('catalogue')
+}
+
 // Brand chip toggle: clicking the selected brand (or the "all" chip) clears it.
 async function pickBrand(id) {
+  brandSectionNames.value = null
   const brand = brands.value.find((b) => String(b.id) === id)
   trackClick(`品牌:${brand ? brand.name : '全部'}`)
   activeBrand.value = activeBrand.value === id ? '' : id; await reloadProducts()
@@ -471,6 +496,7 @@ async function goHome() {
   // reload, instead of keeping the previous filtered list.
   activeCategory.value = ''
   activeBrand.value = ''
+  brandSectionNames.value = null
   searchedQuery.value = ''
   query.value = ''
   productsPage.value = 1
