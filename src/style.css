@@ -276,6 +276,15 @@ body { background: #f3f3f5; }
 .video-title { margin-top: 10px; font-size: 15px; font-weight: 600; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .videos-page { padding-top: 18px; padding-bottom: 48px; }
 .videos-sub { color: var(--muted); margin: 0 0 20px; }
+/* Technical documents (/tds, /sds): simple PDF card list */
+.docs-page { padding-top: 18px; padding-bottom: 48px; }
+.docs-sub { color: var(--muted); margin: 0 0 20px; }
+.doc-list { display: grid; gap: 14px; }
+.doc-card { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--card-shadow); }
+.doc-card h3 { margin: 0 0 6px; font-size: 17px; }
+.doc-card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+.doc-btn { white-space: nowrap; text-decoration: none; }
+@media (max-width: 560px) { .doc-card { flex-direction: column; align-items: flex-start; } }
 @media (max-width: 1020px) { .video-grid { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 560px) { .video-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
 .formula-bar { display: flex; gap: 14px; flex-wrap: wrap; align-items: end; margin-bottom: 8px; }

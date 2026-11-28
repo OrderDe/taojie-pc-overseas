@@ -8,6 +8,7 @@ import ChatWidget from './components/ChatWidget.vue'
 import SocialWidget from './components/SocialWidget.vue'
 import VideoCard from './components/VideoCard.vue'
 import { VIDEOS } from './data/videos.js'
+import { DOCS, DOC_PAGES } from './data/docs.js'
 import { fetchCategories, fetchKeywords, fetchProducts, fetchProductDetail, fetchBrands, demoBrands, fetchFormulaBrands, fetchFormulaModels, fetchFormulaSearch, fetchFormulaDetail, fetchCustomPage } from './api.js'
 import { siteConfig } from './siteConfig.js'
 import { LANGS, locale, setLocale, t, tx, localizedConfig, specKeyLabel } from './i18n.js'
@@ -32,7 +33,9 @@ const theme = computed(() => {
   return THEMES[key] ? key : 'h'
 })
 
-const view = ref('home') // 'home' | 'detail' | 'formula' | 'profile' | 'page' | 'videos'
+const view = ref('home') // 'home' | 'detail' | 'formula' | 'profile' | 'page' | 'videos' | 'docs'
+const docsKind = ref('tds') // 'tds' | 'sds' — which document library the docs view shows
+const docsPage = computed(() => DOC_PAGES[docsKind.value])
 const categories = ref([])
 const products = ref([])
 const keywords = ref([])
@@ -166,6 +169,8 @@ async function onNav(item) {
     if (item.link === '#formula') { openFormula(); return }
     if (item.link === '#profile') { openProfile(); return }
     if (item.link === '#videos') { openVideos(); return }
+    if (item.link === '#tds') { openDocs('tds'); return }
+    if (item.link === '#sds') { openDocs('sds'); return }
     // The RFQ form is a modal now, not a page section: #rfq opens it
     // from whatever view the visitor is on.
     if (item.link === '#rfq') { openRfqModal(); return }
@@ -405,9 +410,21 @@ function openVideos() {
   window.scrollTo({ top: 0 })
   if (window.location.pathname !== '/videos') history.pushState(null, '', '/videos')
 }
+// ---- Technical documents (/tds, /sds) ----
+// Static PDF library (see data/docs.js); the views answer to the /tds
+// and /sds paths like /videos does, so shared links and refreshes land
+// on them.
+function openDocs(kind) {
+  docsKind.value = kind
+  view.value = 'docs'
+  currentPageLabel.value = kind; trackView(kind)
+  window.scrollTo({ top: 0 })
+  const path = '/' + kind
+  if (window.location.pathname !== path) history.pushState(null, '', path)
+}
 function goHome() {
   view.value = 'home'
-  if (window.location.pathname === '/videos') history.pushState(null, '', '/')
+  if (['/videos', '/tds', '/sds'].includes(window.location.pathname)) history.pushState(null, '', '/')
 }
 // ---- Custom pages (admin-authored standalone pages) ----
 // A nav item of type 'page' carries its target as link '#page/<slug>';
@@ -775,11 +792,28 @@ onMounted(async () => {
     view.value = 'videos'
     currentPageLabel.value = 'videos'; trackView('videos')
   }
+  // Direct link / refresh on /tds or /sds opens the documents view.
+  const onDocsPath = () => {
+    const p = window.location.pathname.replace(/\/+$/, '')
+    return p === '/tds' ? 'tds' : p === '/sds' ? 'sds' : ''
+  }
+  if (onDocsPath()) {
+    docsKind.value = onDocsPath()
+    view.value = 'docs'
+    currentPageLabel.value = onDocsPath(); trackView(onDocsPath())
+  }
   window.addEventListener('popstate', () => {
+    const dk = onDocsPath()
     if (onVideosPath() && view.value !== 'videos') {
       view.value = 'videos'
       currentPageLabel.value = 'videos'; trackView('videos')
+    } else if (dk && (view.value !== 'docs' || docsKind.value !== dk)) {
+      docsKind.value = dk
+      view.value = 'docs'
+      currentPageLabel.value = dk; trackView(dk)
     } else if (!onVideosPath() && view.value === 'videos') {
+      view.value = 'home'
+    } else if (!dk && view.value === 'docs') {
       view.value = 'home'
     }
   })
@@ -1251,6 +1285,22 @@ onMounted(async () => {
       <p class="videos-sub">{{ t('videosSub', { n: VIDEOS.length }) }}</p>
       <div class="video-grid">
         <VideoCard v-for="v in VIDEOS" :key="v.rank" :video="v" />
+      </div>
+    </main>
+
+    <!-- Technical documents view (/tds, /sds): PDF library, click to open -->
+    <main v-else-if="view === 'docs'" class="wrap docs-page">
+      <button class="btn btn-ghost btn-sm" @click="goHome">{{ t('back') }}</button>
+      <h1 class="page-title">{{ locale === 'zh' ? docsPage.titleZh : docsPage.title }}</h1>
+      <p class="docs-sub">{{ locale === 'zh' ? docsPage.subZh : docsPage.sub }}</p>
+      <div class="doc-list">
+        <article v-for="d in DOCS[docsKind]" :key="d.file" class="doc-card">
+          <div class="doc-info">
+            <h3>{{ locale === 'zh' ? d.titleZh : d.title }}</h3>
+            <p>{{ locale === 'zh' ? d.descZh : d.desc }}</p>
+          </div>
+          <a class="btn btn-primary btn-sm doc-btn" :href="d.file" target="_blank" rel="noopener">{{ locale === 'zh' ? '下载 PDF' : 'Download PDF' }}</a>
+        </article>
       </div>
     </main>
 
