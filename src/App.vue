@@ -50,6 +50,10 @@ const docFile = (d, code) => d.files?.[code] || d.file
 const docLangs = (d) => DOC_LANGS.filter((l) => l.code === 'en' || d.files?.[l.code])
 const categories = ref([])
 const products = ref([])
+const productsPage = ref(1)
+const productsTotal = ref(0)
+const PRODUCTS_PER_PAGE = 20
+const productsPages = computed(() => Math.max(1, Math.ceil(productsTotal.value / PRODUCTS_PER_PAGE)))
 const keywords = ref([])
 const brands = ref(demoBrands())
 const demoMode = ref(false)
@@ -270,12 +274,27 @@ let productsRequest = 0
 async function loadProducts() {
   const request = ++productsRequest
   loading.value = true
-  const { items, demo, error } = await fetchProducts({ keyword: query.value, categoryId: activeCategory.value, brandId: activeBrand.value })
+  const { items, total, demo, error } = await fetchProducts({ keyword: query.value, categoryId: activeCategory.value, brandId: activeBrand.value, page: productsPage.value, limit: PRODUCTS_PER_PAGE })
   if (request !== productsRequest) return
   if (error) showToast('商品加载失败，请稍后重试')
   products.value = items
+  if (typeof total === 'number') productsTotal.value = total
   noteDemo(demo)
   loading.value = false
+}
+
+// Filter changes (search / category / brand) restart at page 1.
+async function reloadProducts() {
+  productsPage.value = 1
+  await loadProducts()
+}
+
+async function goProductsPage(n) {
+  const target = Math.min(Math.max(1, n), productsPages.value)
+  if (target === productsPage.value) return
+  productsPage.value = target
+  await loadProducts()
+  document.getElementById('catalogue')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
 }
 
 async function loadBrands() {
@@ -290,7 +309,7 @@ async function loadBrands() {
 async function onSearch() {
   const q = query.value.trim()
   if (q) trackClick(`搜索:${q}`)
-  view.value = 'home'; searchedQuery.value = q; activeBrand.value = ''; await loadProducts()
+  view.value = 'home'; searchedQuery.value = q; activeBrand.value = ''; await reloadProducts()
   currentPageLabel.value = 'catalogue'; trackView('catalogue')
 }
 async function pickCategory(id, toggleBranch = false) {
@@ -313,14 +332,14 @@ async function pickCategory(id, toggleBranch = false) {
   searchedQuery.value = ''
   activeBrand.value = ''
   view.value = 'home'
-  await Promise.all([loadProducts(), loadBrands()])
+  await Promise.all([reloadProducts(), loadBrands()])
   currentPageLabel.value = 'catalogue'; trackView('catalogue')
 }
 // Brand chip toggle: clicking the selected brand (or the "all" chip) clears it.
 async function pickBrand(id) {
   const brand = brands.value.find((b) => String(b.id) === id)
   trackClick(`品牌:${brand ? brand.name : '全部'}`)
-  activeBrand.value = activeBrand.value === id ? '' : id; await loadProducts()
+  activeBrand.value = activeBrand.value === id ? '' : id; await reloadProducts()
 }
 
 async function openProduct(p) {
@@ -617,7 +636,7 @@ function isWillisProduct(p) {
 async function fillCategoryImages(cats) {
   const missing = (cats || []).filter((c) => !profileCatImages.value[String(c.id)])
   await Promise.all(missing.map(async (c) => {
-    const { items } = await fetchProducts({ categoryId: String(c.id) })
+    const { items } = await fetchProducts({ categoryId: String(c.id), limit: 48 })
     const hit = items.find((p) => p.image)
     if (hit) profileCatImages.value = { ...profileCatImages.value, [String(c.id)]: hit.image }
   }))
@@ -625,14 +644,14 @@ async function fillCategoryImages(cats) {
 async function loadProfileShowcase() {
   if (showcaseRequested) return
   showcaseRequested = true
-  const { items: pool } = await fetchProducts({ brandId: 'willis' })
+  const { items: pool } = await fetchProducts({ brandId: 'willis', limit: 48 })
   // One keyword search per prototype model; the backend matches
   // keywords against every stored language of a name, so the model
   // codes hit regardless of the visitor's UI language.
   const hits = await Promise.all(FEATURED_PICKS.map(async (pick) => {
     const { items } = pick.categoryId
-      ? await fetchProducts({ categoryId: pick.categoryId })
-      : await fetchProducts({ keyword: pick.kw })
+      ? await fetchProducts({ categoryId: pick.categoryId, limit: 48 })
+      : await fetchProducts({ keyword: pick.kw, limit: 48 })
     const willis = items.filter(isWillisProduct)
     // Prefer a name match: the backend also searches blurbs, so a
     // keyword can hit products that merely mention it in their copy
@@ -961,7 +980,7 @@ onMounted(async () => {
         <div class="catalogue-head">
           <h2>{{ resultsTitle }}</h2>
           <span v-if="loading">{{ t('loading') }}</span>
-          <span v-else>{{ t('productsCount', { n: products.length }) }}</span>
+          <span v-else>{{ t('productsCount', { n: productsTotal }) }}</span>
           <button v-if="siteConfig.showRfq" class="btn btn-primary btn-sm catalogue-rfq" @click="requestQuote(null)">{{ t('rfqTitle') }}</button>
         </div>
         <div v-if="brands.length" class="brands">
@@ -972,6 +991,11 @@ onMounted(async () => {
         <div class="grid">
           <ProductCard v-for="p in products" :key="p.id" :product="p" :theme="theme"
             @open="openProduct" @add="addToCart" @quote="requestQuoteChat" />
+        </div>
+        <div v-if="productsPages > 1" class="formula-pager">
+          <button class="btn btn-ghost btn-sm" :disabled="productsPage <= 1" @click="goProductsPage(productsPage - 1)">‹</button>
+          <span>{{ productsPage }} / {{ productsPages }}</span>
+          <button class="btn btn-ghost btn-sm" :disabled="productsPage >= productsPages" @click="goProductsPage(productsPage + 1)">›</button>
         </div>
       </section>
 

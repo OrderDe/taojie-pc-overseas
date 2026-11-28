@@ -126,11 +126,11 @@ export async function fetchCategories() {
   }
 }
 
-export async function fetchProducts({ keyword = '', categoryId = '', brandId = '' } = {}) {
+export async function fetchProducts({ keyword = '', categoryId = '', brandId = '', page = 1, limit = 20 } = {}) {
   try {
-    const data = await getJson('products', { keyword, categoryId, brandId, page: 1, limit: 48, lang: locale.value })
+    const data = await getJson('products', { keyword, categoryId, brandId, page, limit, lang: locale.value })
     const items = listFrom(data).map(normalizeProduct).filter(Boolean)
-    return { items, demo: false }
+    return { items, total: Number(data?.total ?? items.length), demo: false }
   } catch {
     return { items: [], demo: false, error: true }
   }
