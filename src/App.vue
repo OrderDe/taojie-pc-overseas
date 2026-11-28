@@ -8,7 +8,7 @@ import ChatWidget from './components/ChatWidget.vue'
 import SocialWidget from './components/SocialWidget.vue'
 import VideoCard from './components/VideoCard.vue'
 import { VIDEOS } from './data/videos.js'
-import { DOCS, DOC_PAGES, VIEW_BTN } from './data/docs.js'
+import { DOCS, DOC_PAGES, VIEW_BTN, DOC_LANGS } from './data/docs.js'
 import { fetchCategories, fetchKeywords, fetchProducts, fetchProductDetail, fetchBrands, demoBrands, fetchFormulaBrands, fetchFormulaModels, fetchFormulaSearch, fetchFormulaDetail, fetchCustomPage } from './api.js'
 import { siteConfig } from './siteConfig.js'
 import { LANGS, locale, setLocale, t, tx, localizedConfig, specKeyLabel } from './i18n.js'
@@ -44,6 +44,7 @@ const docsSub = computed(() => docLoc(docsPage.value.subI, docsPage.value.subZh,
 const docTitle = (d) => docLoc(d.t, d.titleZh, d.title)
 const docDesc = (d) => docLoc(d.d, d.descZh, d.desc)
 const viewBtnText = computed(() => (locale.value === 'zh' ? '在线查看' : (VIEW_BTN[locale.value] || 'View PDF')))
+const docFile = (d, code) => d.files?.[code] || d.file
 const categories = ref([])
 const products = ref([])
 const keywords = ref([])
@@ -1306,6 +1307,9 @@ onMounted(async () => {
             <p>{{ docDesc(d) }}</p>
           </div>
           <a class="btn btn-primary btn-sm doc-btn" :href="d.file" target="_blank" rel="noopener">{{ viewBtnText }}</a>
+          <div class="doc-langs">
+            <a v-for="l in DOC_LANGS" :key="l.code" class="doc-lang" :href="docFile(d, l.code)" target="_blank" rel="noopener">{{ l.label }}</a>
+          </div>
         </article>
       </div>
     </main>

@@ -4,6 +4,26 @@
 // the other ten in the t/d maps); the PDF files themselves are the
 // English editions and live under /uploads/docs/ on the site
 // (backend-served uploads), so they are not part of the frontend build.
+// Per-card language links (Ryan 2026-11-28: add language-version
+// online-view links on each card; the documents themselves are NOT
+// machine-translated — translation errors in stamped safety documents
+// are a liability — so every link opens the English edition online,
+// unless a real per-language file is added to a doc's `files` map).
+export const DOC_LANGS = [
+  { code: 'zh', label: '中文' },
+  { code: 'en', label: 'English' },
+  { code: 'es', label: 'Español' },
+  { code: 'fr', label: 'Français' },
+  { code: 'pt', label: 'Português' },
+  { code: 'id', label: 'Bahasa Indonesia' },
+  { code: 'ms', label: 'Bahasa Melayu' },
+  { code: 'vi', label: 'Tiếng Việt' },
+  { code: 'th', label: 'ไทย' },
+  { code: 'ar', label: 'العربية' },
+  { code: 'ru', label: 'Русский' },
+  { code: 'de', label: 'Deutsch' }
+]
+
 export const VIEW_BTN = {
   es: 'Ver en línea', fr: 'Voir en ligne', pt: 'Ver online',
   id: 'Lihat online', ms: 'Lihat dalam talian', vi: 'Xem trực tuyến',

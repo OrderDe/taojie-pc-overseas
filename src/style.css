@@ -280,7 +280,10 @@ body { background: #f3f3f5; }
 .docs-page { padding-top: 18px; padding-bottom: 48px; }
 .docs-sub { color: var(--muted); margin: 0 0 20px; }
 .doc-list { display: grid; gap: 14px; }
-.doc-card { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--card-shadow); }
+.doc-card { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding: 18px 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--card-shadow); }
+.doc-langs { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 4px 14px; padding-top: 10px; border-top: 1px solid var(--line); }
+.doc-lang { font-size: 13px; color: var(--muted); text-decoration: none; }
+.doc-lang:hover { color: var(--accent, #b03a8c); text-decoration: underline; }
 .doc-card h3 { margin: 0 0 6px; font-size: 17px; }
 .doc-card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
 .doc-btn { white-space: nowrap; text-decoration: none; }
