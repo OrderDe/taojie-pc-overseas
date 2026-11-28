@@ -462,9 +462,21 @@ function openDocs(kind) {
   const path = '/' + kind
   if (window.location.pathname !== path) history.pushState(null, '', path)
 }
-function goHome() {
+async function goHome() {
   view.value = 'home'
   if (['/videos', '/tds', '/sds'].includes(window.location.pathname)) history.pushState(null, '', '/')
+  clearPageHash()
+  // Landing on home must match what a refresh shows: clear any
+  // catalogue filter (category / brand / search), restart paging and
+  // reload, instead of keeping the previous filtered list.
+  activeCategory.value = ''
+  activeBrand.value = ''
+  searchedQuery.value = ''
+  query.value = ''
+  productsPage.value = 1
+  expandedCategoryIds.value = new Set()
+  await Promise.all([loadProducts(), loadBrands()])
+  window.scrollTo({ top: 0 })
 }
 // ---- Custom pages (admin-authored standalone pages) ----
 // A nav item of type 'page' carries its target as link '#page/<slug>';
