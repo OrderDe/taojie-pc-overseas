@@ -876,7 +876,7 @@ onMounted(async () => {
     <!-- Header -->
     <header class="header">
       <div class="wrap header-in">
-        <a class="logo" href="#" @click.prevent="goHome"><img v-if="siteConfig.logo" class="logo-img" :src="siteConfig.logo" alt="TAOJIE" /><template v-else>TAOJIE<span class="logo-dot">.</span></template></a>
+        <a class="logo" href="/" @click.prevent="goHome"><img v-if="siteConfig.logo" class="logo-img" :src="siteConfig.logo" alt="TAOJIE" /><template v-else>TAOJIE<span class="logo-dot">.</span></template></a>
         <form class="search" @submit.prevent="onSearch">
           <input v-model="query" :placeholder="searchPlaceholder" />
           <button type="submit">{{ t('search') }}</button>
