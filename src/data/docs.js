@@ -105,7 +105,7 @@ export const DOCS = {
         de: 'Mischungsverhältnis (2:1:1), Topfzeit, Verarbeitungs- und Trocknungsdaten für das 680 High-Solid-Klarlacksystem.'
       },
       file: '/uploads/docs/TDS-680-Clearcoat-EN.pdf',
-      files: { fr: '/uploads/docs/TDS-680-Clearcoat-FR.pdf', es: '/uploads/docs/TDS-680-Clearcoat-ES.pdf', pt: '/uploads/docs/TDS-680-Clearcoat-PT.pdf', ar: '/uploads/docs/TDS-680-Clearcoat-AR.pdf', id: '/uploads/docs/TDS-680-Clearcoat-ID.pdf', vi: '/uploads/docs/TDS-680-Clearcoat-VI.pdf', ms: '/uploads/docs/TDS-680-Clearcoat-MS.pdf' }
+      files: { fr: '/uploads/docs/TDS-680-Clearcoat-FR.pdf', es: '/uploads/docs/TDS-680-Clearcoat-ES.pdf', pt: '/uploads/docs/TDS-680-Clearcoat-PT.pdf', ar: '/uploads/docs/TDS-680-Clearcoat-AR.pdf', id: '/uploads/docs/TDS-680-Clearcoat-ID.pdf', vi: '/uploads/docs/TDS-680-Clearcoat-VI.pdf', ms: '/uploads/docs/TDS-680-Clearcoat-MS.pdf', zh: '/uploads/docs/TDS-680-Clearcoat-ZH.pdf' }
     },
     {
       title: '9800 Clearcoat — Technical Data Sheet',
@@ -155,7 +155,7 @@ export const DOCS = {
         de: 'Verarbeitungsdaten für 1K-Acryl-Basislacke: Verdünnung, Spritzeinstellung, Ablüft- und Trocknungszeiten.'
       },
       file: '/uploads/docs/TDS-1K-Basecoat-EN.pdf',
-      files: { fr: '/uploads/docs/TDS-1K-Basecoat-FR.pdf', es: '/uploads/docs/TDS-1K-Basecoat-ES.pdf', pt: '/uploads/docs/TDS-1K-Basecoat-PT.pdf', ar: '/uploads/docs/TDS-1K-Basecoat-AR.pdf', id: '/uploads/docs/TDS-1K-Basecoat-ID.pdf', vi: '/uploads/docs/TDS-1K-Basecoat-VI.pdf', ms: '/uploads/docs/TDS-1K-Basecoat-MS.pdf' }
+      files: { fr: '/uploads/docs/TDS-1K-Basecoat-FR.pdf', es: '/uploads/docs/TDS-1K-Basecoat-ES.pdf', pt: '/uploads/docs/TDS-1K-Basecoat-PT.pdf', ar: '/uploads/docs/TDS-1K-Basecoat-AR.pdf', id: '/uploads/docs/TDS-1K-Basecoat-ID.pdf', vi: '/uploads/docs/TDS-1K-Basecoat-VI.pdf', ms: '/uploads/docs/TDS-1K-Basecoat-MS.pdf', zh: '/uploads/docs/TDS-1K-Basecoat-ZH.pdf' }
     },
     {
       title: 'Primer — Technical Data Sheet',
@@ -180,7 +180,7 @@ export const DOCS = {
         de: 'Daten zu Mischung, Verarbeitung, Trocknung und Schleifen für Kfz-Füllergrundierung.'
       },
       file: '/uploads/docs/TDS-Primer-EN.pdf',
-      files: { fr: '/uploads/docs/TDS-Primer-FR.pdf', es: '/uploads/docs/TDS-Primer-ES.pdf', pt: '/uploads/docs/TDS-Primer-PT.pdf', ar: '/uploads/docs/TDS-Primer-AR.pdf', id: '/uploads/docs/TDS-Primer-ID.pdf', vi: '/uploads/docs/TDS-Primer-VI.pdf', ms: '/uploads/docs/TDS-Primer-MS.pdf' }
+      files: { fr: '/uploads/docs/TDS-Primer-FR.pdf', es: '/uploads/docs/TDS-Primer-ES.pdf', pt: '/uploads/docs/TDS-Primer-PT.pdf', ar: '/uploads/docs/TDS-Primer-AR.pdf', id: '/uploads/docs/TDS-Primer-ID.pdf', vi: '/uploads/docs/TDS-Primer-VI.pdf', ms: '/uploads/docs/TDS-Primer-MS.pdf', zh: '/uploads/docs/TDS-Primer-ZH.pdf' }
     },
     {
       title: '137 Thinner — Technical Data Sheet',
