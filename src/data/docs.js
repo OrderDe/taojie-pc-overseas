@@ -105,7 +105,7 @@ export const DOCS = {
         de: 'Mischungsverhältnis (2:1:1), Topfzeit, Verarbeitungs- und Trocknungsdaten für das 680 High-Solid-Klarlacksystem.'
       },
       file: '/uploads/docs/TDS-680-Clearcoat-EN.pdf',
-      files: { fr: '/uploads/docs/TDS-680-Clearcoat-FR.pdf' }
+      files: { fr: '/uploads/docs/TDS-680-Clearcoat-FR.pdf', es: '/uploads/docs/TDS-680-Clearcoat-ES.pdf' }
     },
     {
       title: '9800 Clearcoat — Technical Data Sheet',
@@ -130,7 +130,7 @@ export const DOCS = {
         de: 'Technische Daten des 9800 2K-PU-Klarlacks: Mischungsverhältnis 2:1:0.2, Spritz- und Aushärtezeiten.'
       },
       file: '/uploads/docs/TDS-9800-Clearcoat-EN.pdf',
-      files: { zh: '/uploads/docs/TDS-9800-Clearcoat-ZH.pdf', fr: '/uploads/docs/TDS-9800-Clearcoat-FR.pdf' }
+      files: { zh: '/uploads/docs/TDS-9800-Clearcoat-ZH.pdf', fr: '/uploads/docs/TDS-9800-Clearcoat-FR.pdf', es: '/uploads/docs/TDS-9800-Clearcoat-ES.pdf' }
     },
     {
       title: '1K Basecoat — Technical Data Sheet',
@@ -155,7 +155,7 @@ export const DOCS = {
         de: 'Verarbeitungsdaten für 1K-Acryl-Basislacke: Verdünnung, Spritzeinstellung, Ablüft- und Trocknungszeiten.'
       },
       file: '/uploads/docs/TDS-1K-Basecoat-EN.pdf',
-      files: { fr: '/uploads/docs/TDS-1K-Basecoat-FR.pdf' }
+      files: { fr: '/uploads/docs/TDS-1K-Basecoat-FR.pdf', es: '/uploads/docs/TDS-1K-Basecoat-ES.pdf' }
     },
     {
       title: 'Primer — Technical Data Sheet',
@@ -180,7 +180,7 @@ export const DOCS = {
         de: 'Daten zu Mischung, Verarbeitung, Trocknung und Schleifen für Kfz-Füllergrundierung.'
       },
       file: '/uploads/docs/TDS-Primer-EN.pdf',
-      files: { fr: '/uploads/docs/TDS-Primer-FR.pdf' }
+      files: { fr: '/uploads/docs/TDS-Primer-FR.pdf', es: '/uploads/docs/TDS-Primer-ES.pdf' }
     },
     {
       title: '137 Thinner — Technical Data Sheet',
@@ -205,7 +205,7 @@ export const DOCS = {
         de: 'Zusammensetzung, physikalische Eigenschaften und Anwendung der 137 Verdünnung für 2K-Autolacke.'
       },
       file: '/uploads/docs/TDS_137_S200.pdf',
-      files: { zh: '/uploads/docs/TDS_137_S200.pdf', fr: '/uploads/docs/TDS_137_S200-FR.pdf' }
+      files: { zh: '/uploads/docs/TDS_137_S200.pdf', fr: '/uploads/docs/TDS_137_S200-FR.pdf', es: '/uploads/docs/TDS_137_S200-ES.pdf' }
     }
   ],
   sds: [
@@ -232,7 +232,7 @@ export const DOCS = {
         de: 'GHS-Sicherheitsdatenblatt für Acryl-Farblack: Gefahren, Zusammensetzung, Handhabung, Lagerung und Transport (UN1263).'
       },
       file: '/uploads/docs/SDS-Acrylic-Paint-EN.pdf',
-      files: { zh: '/uploads/docs/SDS-Acrylic-Paint-ZH.pdf', fr: '/uploads/docs/SDS-Acrylic-Paint-FR.pdf' }
+      files: { zh: '/uploads/docs/SDS-Acrylic-Paint-ZH.pdf', fr: '/uploads/docs/SDS-Acrylic-Paint-FR.pdf', es: '/uploads/docs/SDS-Acrylic-Paint-ES.pdf' }
     },
     {
       title: 'Acrylic Varnish (Clear Coat) — Safety Data Sheet',
@@ -257,7 +257,7 @@ export const DOCS = {
         de: 'GHS-Sicherheitsdatenblatt für Acryl-Klarlack: Gefahren, Zusammensetzung, Handhabung, Lagerung und Transport (UN1263).'
       },
       file: '/uploads/docs/SDS-Acrylic-Varnish-EN.pdf',
-      files: { zh: '/uploads/docs/SDS-Acrylic-Varnish-ZH.pdf', fr: '/uploads/docs/SDS-Acrylic-Varnish-FR.pdf' }
+      files: { zh: '/uploads/docs/SDS-Acrylic-Varnish-ZH.pdf', fr: '/uploads/docs/SDS-Acrylic-Varnish-FR.pdf', es: '/uploads/docs/SDS-Acrylic-Varnish-ES.pdf' }
     },
     {
       title: 'Hardener — Safety Data Sheet',
@@ -282,7 +282,7 @@ export const DOCS = {
         de: 'GHS-Sicherheitsdatenblatt für 2K-Härter: Gefahren, Zusammensetzung, Handhabung, Lagerung und Transport (UN1263).'
       },
       file: '/uploads/docs/SDS-Hardener-EN.pdf',
-      files: { zh: '/uploads/docs/SDS-Hardener-ZH.pdf', fr: '/uploads/docs/SDS-Hardener-FR.pdf' }
+      files: { zh: '/uploads/docs/SDS-Hardener-ZH.pdf', fr: '/uploads/docs/SDS-Hardener-FR.pdf', es: '/uploads/docs/SDS-Hardener-ES.pdf' }
     },
     {
       title: 'Thinner — Safety Data Sheet',
@@ -307,7 +307,7 @@ export const DOCS = {
         de: 'GHS-Sicherheitsdatenblatt für Lackverdünnung: Gefahren, Zusammensetzung, Handhabung, Lagerung und Transport.'
       },
       file: '/uploads/docs/SDS-Thinner-EN.pdf',
-      files: { zh: '/uploads/docs/SDS-Thinner-ZH.pdf', fr: '/uploads/docs/SDS-Thinner-FR.pdf' }
+      files: { zh: '/uploads/docs/SDS-Thinner-ZH.pdf', fr: '/uploads/docs/SDS-Thinner-FR.pdf', es: '/uploads/docs/SDS-Thinner-ES.pdf' }
     }
   ]
 }
