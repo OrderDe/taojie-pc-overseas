@@ -779,20 +779,16 @@ onMounted(async () => {
   currentPageLabel.value = 'home'
   startTracking(() => currentPageLabel.value)
   trackView('home')
-  await refreshCatalogue()
-  if (!demoMode.value) initFx(siteConfig.baseCurrency, locale.value)
-  // Direct link / refresh on a custom page: #page/<slug> opens that
-  // page, and later hash edits to a page link do the same.
+  // Route FIRST, before any await: a slow or failing catalogue load
+  // must never strand a deep link (/videos, /tds, /sds, #page/<slug>)
+  // on the home view.
   const initialSlug = pageSlugFromHash(window.location.hash)
   if (initialSlug) openCustomPage(initialSlug)
-  // Direct link / refresh on /videos opens the showcase view, and
-  // the browser back button steps out of it again.
   const onVideosPath = () => window.location.pathname.replace(/\/+$/, '') === '/videos'
   if (onVideosPath()) {
     view.value = 'videos'
     currentPageLabel.value = 'videos'; trackView('videos')
   }
-  // Direct link / refresh on /tds or /sds opens the documents view.
   const onDocsPath = () => {
     const p = window.location.pathname.replace(/\/+$/, '')
     return p === '/tds' ? 'tds' : p === '/sds' ? 'sds' : ''
@@ -802,6 +798,8 @@ onMounted(async () => {
     view.value = 'docs'
     currentPageLabel.value = onDocsPath(); trackView(onDocsPath())
   }
+  await refreshCatalogue()
+  if (!demoMode.value) initFx(siteConfig.baseCurrency, locale.value)
   window.addEventListener('popstate', () => {
     const dk = onDocsPath()
     if (onVideosPath() && view.value !== 'videos') {
