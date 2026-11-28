@@ -284,6 +284,8 @@ body { background: #f3f3f5; }
 .doc-card h3 { margin: 0 0 6px; font-size: 17px; }
 .doc-card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
 .doc-btn { white-space: nowrap; text-decoration: none; }
+.doc-title-link { color: inherit; text-decoration: none; }
+.doc-title-link:hover { text-decoration: underline; }
 @media (max-width: 560px) { .doc-card { flex-direction: column; align-items: flex-start; } }
 @media (max-width: 1020px) { .video-grid { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 560px) { .video-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } }

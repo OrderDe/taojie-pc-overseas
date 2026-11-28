@@ -1294,10 +1294,10 @@ onMounted(async () => {
       <div class="doc-list">
         <article v-for="d in DOCS[docsKind]" :key="d.file" class="doc-card">
           <div class="doc-info">
-            <h3>{{ locale === 'zh' ? d.titleZh : d.title }}</h3>
+            <h3><a class="doc-title-link" :href="d.file" target="_blank" rel="noopener">{{ locale === 'zh' ? d.titleZh : d.title }}</a></h3>
             <p>{{ locale === 'zh' ? d.descZh : d.desc }}</p>
           </div>
-          <a class="btn btn-primary btn-sm doc-btn" :href="d.file" target="_blank" rel="noopener">{{ locale === 'zh' ? '下载 PDF' : 'Download PDF' }}</a>
+          <a class="btn btn-primary btn-sm doc-btn" :href="d.file" target="_blank" rel="noopener">{{ locale === 'zh' ? '在线查看' : 'View PDF' }}</a>
         </article>
       </div>
     </main>
