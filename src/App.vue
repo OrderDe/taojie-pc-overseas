@@ -8,7 +8,7 @@ import ChatWidget from './components/ChatWidget.vue'
 import SocialWidget from './components/SocialWidget.vue'
 import VideoCard from './components/VideoCard.vue'
 import { VIDEOS } from './data/videos.js'
-import { DOCS, DOC_PAGES } from './data/docs.js'
+import { DOCS, DOC_PAGES, VIEW_BTN } from './data/docs.js'
 import { fetchCategories, fetchKeywords, fetchProducts, fetchProductDetail, fetchBrands, demoBrands, fetchFormulaBrands, fetchFormulaModels, fetchFormulaSearch, fetchFormulaDetail, fetchCustomPage } from './api.js'
 import { siteConfig } from './siteConfig.js'
 import { LANGS, locale, setLocale, t, tx, localizedConfig, specKeyLabel } from './i18n.js'
@@ -36,6 +36,14 @@ const theme = computed(() => {
 const view = ref('home') // 'home' | 'detail' | 'formula' | 'profile' | 'page' | 'videos' | 'docs'
 const docsKind = ref('tds') // 'tds' | 'sds' — which document library the docs view shows
 const docsPage = computed(() => DOC_PAGES[docsKind.value])
+// Docs view localization: zh uses the *Zh fields, en the plain fields,
+// the other ten languages use the t/d/titleI/subI maps in data/docs.js.
+const docLoc = (map, zh, en) => (locale.value === 'zh' ? zh : (map?.[locale.value] || en))
+const docsTitle = computed(() => docLoc(docsPage.value.titleI, docsPage.value.titleZh, docsPage.value.title))
+const docsSub = computed(() => docLoc(docsPage.value.subI, docsPage.value.subZh, docsPage.value.sub))
+const docTitle = (d) => docLoc(d.t, d.titleZh, d.title)
+const docDesc = (d) => docLoc(d.d, d.descZh, d.desc)
+const viewBtnText = computed(() => (locale.value === 'zh' ? '在线查看' : (VIEW_BTN[locale.value] || 'View PDF')))
 const categories = ref([])
 const products = ref([])
 const keywords = ref([])
@@ -1289,15 +1297,15 @@ onMounted(async () => {
     <!-- Technical documents view (/tds, /sds): PDF library, click to open -->
     <main v-else-if="view === 'docs'" class="wrap docs-page">
       <button class="btn btn-ghost btn-sm" @click="goHome">{{ t('back') }}</button>
-      <h1 class="page-title">{{ locale === 'zh' ? docsPage.titleZh : docsPage.title }}</h1>
-      <p class="docs-sub">{{ locale === 'zh' ? docsPage.subZh : docsPage.sub }}</p>
+      <h1 class="page-title">{{ docsTitle }}</h1>
+      <p class="docs-sub">{{ docsSub }}</p>
       <div class="doc-list">
         <article v-for="d in DOCS[docsKind]" :key="d.file" class="doc-card">
           <div class="doc-info">
-            <h3><a class="doc-title-link" :href="d.file" target="_blank" rel="noopener">{{ locale === 'zh' ? d.titleZh : d.title }}</a></h3>
-            <p>{{ locale === 'zh' ? d.descZh : d.desc }}</p>
+            <h3><a class="doc-title-link" :href="d.file" target="_blank" rel="noopener">{{ docTitle(d) }}</a></h3>
+            <p>{{ docDesc(d) }}</p>
           </div>
-          <a class="btn btn-primary btn-sm doc-btn" :href="d.file" target="_blank" rel="noopener">{{ locale === 'zh' ? '在线查看' : 'View PDF' }}</a>
+          <a class="btn btn-primary btn-sm doc-btn" :href="d.file" target="_blank" rel="noopener">{{ viewBtnText }}</a>
         </article>
       </div>
     </main>
