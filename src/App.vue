@@ -74,10 +74,29 @@ function resetMessage() {
   msgState.value = 'idle'
 }
 // News: TECH TALK article list + article detail (data/articles.js).
+// Non-English bodies load lazily from /i18n/articles-<lang>.json
+// (hand-translated, same standard as the TDS/SDS documents).
 const newsStr = computed(() => NEWS_STR[locale.value] || NEWS_STR.en)
 const articleSlug = ref('')
-const currentArticle = computed(() => ARTICLES.find((a) => a.slug === articleSlug.value) || null)
-const articleTitle = (a) => (locale.value === 'zh' ? a.titleZh : a.title)
+const articleI18n = ref({})
+async function loadArticleI18n(lang) {
+  if (!lang || lang === 'en') { articleI18n.value = {}; return }
+  try {
+    const r = await fetch('/i18n/articles-' + lang + '.json')
+    if (r.ok) {
+      const map = {}
+      ;(await r.json()).forEach((x) => { map[x.slug] = x })
+      articleI18n.value = map
+    }
+  } catch (e) { /* keep English fallback */ }
+}
+watch(locale, (l) => loadArticleI18n(l))
+const articlesView = computed(() => ARTICLES.map((a) => {
+  const L = articleI18n.value[a.slug]
+  return L ? { ...a, title: L.title, points: L.points, paras: L.paras } : a
+}))
+const currentArticle = computed(() => articlesView.value.find((a) => a.slug === articleSlug.value) || null)
+const articleTitle = (a) => (articleI18n.value[a.slug] ? a.title : (locale.value === 'zh' ? a.titleZh : a.title))
 function openNews() {
   view.value = 'news'
   currentPageLabel.value = 'news'; trackView('news')
@@ -90,7 +109,7 @@ function openArticle(slug) {
   view.value = 'article'
   currentPageLabel.value = 'news'; trackView('news')
   const a = ARTICLES.find((x) => x.slug === slug)
-  if (a) document.title = a.title + ' | Car Paint Factory'
+  if (a) document.title = articleTitle(a) + ' | Car Paint Factory'
   window.scrollTo({ top: 0 })
   const path = '/news/' + slug
   if (window.location.pathname !== path) history.pushState(null, '', path)
@@ -928,6 +947,7 @@ onMounted(async () => {
     view.value = 'docs'
     currentPageLabel.value = onDocsPath(); trackView(onDocsPath())
   }
+  loadArticleI18n(locale.value)
   const onMessagePath = () => window.location.pathname.replace(/\/+$/, '') === '/message'
   if (onMessagePath()) {
     view.value = 'message'
@@ -1517,7 +1537,7 @@ onMounted(async () => {
       <h1 class="page-title">{{ newsStr.title }}</h1>
       <p class="docs-sub">{{ newsStr.sub }}</p>
       <div class="news-grid">
-        <article v-for="a in ARTICLES" :key="a.slug" class="news-card" @click="openArticle(a.slug)">
+        <article v-for="a in articlesView" :key="a.slug" class="news-card" @click="openArticle(a.slug)">
           <img :src="a.cover" :alt="articleTitle(a)" loading="lazy" />
           <div class="news-card-body">
             <span class="news-tag">{{ newsStr.series }} #{{ a.n }}</span>
