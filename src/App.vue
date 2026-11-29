@@ -58,6 +58,7 @@ const msgState = ref('idle') // 'idle' | 'sending' | 'done' | 'error'
 function openMessage() {
   view.value = 'message'
   currentPageLabel.value = 'message'; trackView('message')
+  document.title = 'Message Board — Leave Your Requirement | Car Paint Factory'
   window.scrollTo({ top: 0 })
   if (window.location.pathname !== '/message') history.pushState(null, '', '/message')
 }
@@ -80,6 +81,7 @@ const articleTitle = (a) => (locale.value === 'zh' ? a.titleZh : a.title)
 function openNews() {
   view.value = 'news'
   currentPageLabel.value = 'news'; trackView('news')
+  document.title = 'Car Paint Tech Articles — TECH TALK | Car Paint Factory'
   window.scrollTo({ top: 0 })
   if (window.location.pathname !== '/news') history.pushState(null, '', '/news')
 }
@@ -87,6 +89,8 @@ function openArticle(slug) {
   articleSlug.value = slug
   view.value = 'article'
   currentPageLabel.value = 'news'; trackView('news')
+  const a = ARTICLES.find((x) => x.slug === slug)
+  if (a) document.title = a.title + ' | Car Paint Factory'
   window.scrollTo({ top: 0 })
   const path = '/news/' + slug
   if (window.location.pathname !== path) history.pushState(null, '', path)
@@ -392,6 +396,7 @@ async function pickCategory(id, toggleBranch = false) {
 async function openBrandSection(item) {
   const brandId = String(item.link || '').replace('#brand/', '')
   view.value = 'home'
+  document.title = 'Car Paint Manufacturer in China — 2K Clear Coat, 1K Basecoat & Auto Refinish Paint | MixonColor Meishicai'
   activeCategory.value = ''
   searchedQuery.value = ''
   query.value = ''
@@ -517,6 +522,7 @@ function openVideos() {
   videosPage.value = 1
   view.value = 'videos'
   currentPageLabel.value = 'videos'; trackView('videos')
+  document.title = 'Car Paint Videos — Spraying, Mixing & Colour Matching | Car Paint Factory'
   window.scrollTo({ top: 0 })
   if (window.location.pathname !== '/videos') history.pushState(null, '', '/videos')
 }
@@ -528,6 +534,7 @@ function openDocs(kind) {
   docsKind.value = kind
   view.value = 'docs'
   currentPageLabel.value = kind; trackView(kind)
+  document.title = kind === 'tds' ? 'Technical Data Sheets (TDS) — Car Paint | MixonColor Meishicai' : 'Safety Data Sheets (SDS) — Car Paint | MixonColor Meishicai'
   window.scrollTo({ top: 0 })
   const path = '/' + kind
   if (window.location.pathname !== path) history.pushState(null, '', path)
