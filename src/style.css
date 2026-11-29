@@ -427,3 +427,19 @@ body { background: #f3f3f5; }
   .profile-contact-band { padding: 22px; }
 }
 @media (max-width: 720px) { .formula-table th:nth-child(6), .formula-table td:nth-child(6) { display: none; } }
+
+/* TECH TALK prominence: home feature section + news masthead +
+   article copy protection (owner: the column is a site signature
+   and its text must not be casually copyable). */
+.home-tech { padding-top: 34px; padding-bottom: 10px; }
+.home-tech-head { margin-bottom: 20px; }
+.home-tech-title { font-size: clamp(30px, 4.5vw, 44px); margin: 6px 0 8px; letter-spacing: .5px; }
+.home-tech-sub { color: var(--muted); max-width: 640px; margin: 0; }
+.home-tech-more { margin-top: 20px; text-align: center; }
+.news-hero { padding: 14px 0 6px; margin-bottom: 18px; border-bottom: 2px solid var(--line); }
+.news-hero-title { font-size: clamp(34px, 5vw, 48px); margin: 6px 0 10px; }
+.article-page { -webkit-user-select: none; user-select: none; }
+.article-page img { -webkit-user-drag: none; }
+.article-sec { margin-top: 26px; }
+.article-sec-h { font-size: 21px; margin: 0 0 10px; }
+.article-sections p { margin: 0 0 14px; line-height: 1.75; }

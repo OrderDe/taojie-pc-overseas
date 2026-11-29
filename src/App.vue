@@ -10,7 +10,7 @@ import VideoCard from './components/VideoCard.vue'
 import { VIDEOS } from './data/videos.js'
 import { DOCS, DOC_PAGES, VIEW_BTN, DOC_LANGS } from './data/docs.js'
 import { MSG } from './data/message.js'
-import { ARTICLES, NEWS_STR } from './data/articles.js'
+import { ARTICLES, NEWS_STR, TECH_VIEWALL } from './data/articles.js'
 import { fetchCategories, fetchKeywords, fetchProducts, fetchProductDetail, fetchBrands, demoBrands, fetchFormulaBrands, fetchFormulaModels, fetchFormulaSearch, fetchFormulaDetail, fetchCustomPage, submitRfq } from './api.js'
 import { siteConfig } from './siteConfig.js'
 import { LANGS, locale, setLocale, t, tx, localizedConfig, specKeyLabel } from './i18n.js'
@@ -77,6 +77,7 @@ function resetMessage() {
 // Non-English bodies load lazily from /i18n/articles-<lang>.json
 // (hand-translated, same standard as the TDS/SDS documents).
 const newsStr = computed(() => NEWS_STR[locale.value] || NEWS_STR.en)
+const techViewAll = computed(() => TECH_VIEWALL[locale.value] || TECH_VIEWALL.en)
 const articleSlug = ref('')
 const articleI18n = ref({})
 async function loadArticleI18n(lang) {
@@ -93,7 +94,7 @@ async function loadArticleI18n(lang) {
 watch(locale, (l) => loadArticleI18n(l))
 const articlesView = computed(() => ARTICLES.map((a) => {
   const L = articleI18n.value[a.slug]
-  return L ? { ...a, title: L.title, points: L.points, paras: L.paras } : a
+  return L ? { ...a, title: L.title, points: L.points, paras: L.paras, sections: L.sections } : a
 }))
 const currentArticle = computed(() => articlesView.value.find((a) => a.slug === articleSlug.value) || null)
 const articleTitle = (a) => (articleI18n.value[a.slug] ? a.title : (locale.value === 'zh' ? a.titleZh : a.title))
@@ -1116,6 +1117,30 @@ onMounted(async () => {
         </div>
       </section>
 
+      <!-- TECH TALK feature: the technical column is a signature
+           of this site — big masthead, latest articles, right under
+           the owner intro and before the catalogue. -->
+      <section class="wrap home-tech">
+        <div class="home-tech-head">
+          <p class="hero-eyebrow">{{ newsStr.series }}</p>
+          <h2 class="home-tech-title">{{ newsStr.title }}</h2>
+          <p class="home-tech-sub">{{ newsStr.sub }}</p>
+        </div>
+        <div class="news-grid">
+          <article v-for="a in articlesView.slice(0, 4)" :key="a.slug" class="news-card" @click="openArticle(a.slug)">
+            <img :src="a.cover" :alt="articleTitle(a)" loading="lazy" />
+            <div class="news-card-body">
+              <span class="news-tag">{{ newsStr.series }} #{{ a.n }}</span>
+              <h3>{{ articleTitle(a) }}</h3>
+              <span class="news-read">{{ newsStr.read }} →</span>
+            </div>
+          </article>
+        </div>
+        <div class="home-tech-more">
+          <button type="button" class="btn btn-primary" @click="openNews">{{ techViewAll }} →</button>
+        </div>
+      </section>
+
       <!-- Brand story (theme F) -->
       <section v-if="theme === 'f'" id="story" class="wrap story">
         <h2>{{ siteConfig.storyTitle || t('storyTitle') }}</h2>
@@ -1534,8 +1559,11 @@ onMounted(async () => {
 
     <main v-else-if="view === 'news'" class="wrap docs-page">
       <button class="btn btn-ghost btn-sm" @click="goHome">{{ t('back') }}</button>
-      <h1 class="page-title">{{ newsStr.title }}</h1>
-      <p class="docs-sub">{{ newsStr.sub }}</p>
+      <div class="news-hero">
+        <p class="hero-eyebrow">{{ newsStr.series }}</p>
+        <h1 class="page-title news-hero-title">{{ newsStr.title }}</h1>
+        <p class="docs-sub">{{ newsStr.sub }}</p>
+      </div>
       <div class="news-grid">
         <article v-for="a in articlesView" :key="a.slug" class="news-card" @click="openArticle(a.slug)">
           <img :src="a.cover" :alt="articleTitle(a)" loading="lazy" />
@@ -1548,7 +1576,7 @@ onMounted(async () => {
       </div>
     </main>
 
-    <main v-else-if="view === 'article' && currentArticle" class="wrap docs-page">
+    <main v-else-if="view === 'article' && currentArticle" class="wrap docs-page article-page" @contextmenu.prevent @copy.prevent @cut.prevent @dragstart.prevent>
       <button class="btn btn-ghost btn-sm" @click="openNews">← {{ newsStr.backList }}</button>
       <h1 class="page-title article-title">{{ articleTitle(currentArticle) }}</h1>
       <img class="article-cover" :src="currentArticle.cover" :alt="articleTitle(currentArticle)" />
@@ -1559,17 +1587,15 @@ onMounted(async () => {
         </ul>
       </div>
       <div class="article-body">
-        <p v-for="(para, i) in currentArticle.paras" :key="i" :class="{ 'article-lead': i === 0 }">{{ para }}</p>
-      </div>
-      <div class="article-cta">
-        <h4>{{ newsStr.ctaTitle }}</h4>
-        <p>{{ newsStr.ctaText }}</p>
-        <div class="article-cta-btns">
-          <a class="btn btn-primary" href="https://wa.me/8619311621630" target="_blank" rel="noopener">{{ newsStr.waBtn }}</a>
-          <button class="btn btn-ghost" @click="openMessage">{{ newsStr.msgBtn }}</button>
+        <div v-if="currentArticle.sections && currentArticle.sections.length" class="article-sections">
+          <section v-for="(sec, si) in currentArticle.sections" :key="si" class="article-sec">
+            <h3 v-if="sec.h" class="article-sec-h">{{ sec.h }}</h3>
+            <p v-for="(para, pi) in sec.paras" :key="pi" :class="{ 'article-lead': si === 0 && pi === 0 }">{{ para }}</p>
+          </section>
         </div>
+        <p v-else v-for="(para, i) in currentArticle.paras" :key="i" :class="{ 'article-lead': i === 0 }">{{ para }}</p>
       </div>
-    </main>
+</main>
 
     <footer class="footer">
       <div class="wrap footer-in">
