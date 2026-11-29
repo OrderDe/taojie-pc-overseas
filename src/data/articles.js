@@ -21,232 +21,899 @@ export const ARTICLES = [
  {
   "n": 1,
   "slug": "metamerism",
+  "title": "Metamerism: Why the Same Colour Matches in the Booth but Changes in Sunlight",
+  "titleZh": "同色异谱：为什么同一个颜色在喷房里对得上，到了阳光下就变了样",
   "points": [
-   "Don't swap tinters casually",
-   "Always check colour in daylight",
-   "Follow the formula, tinter by tinter"
+   "A metameric match is two different pigment recipes that only agree under one light — change the light and the agreement collapses",
+   "Judge colour in daylight first, then confirm under two more light sources; the booth light is the least trustworthy judge in the shop",
+   "Fix metamerism by changing the tinter combination, never by nudging the shade — a shade adjustment only moves the mismatch to a different light"
   ],
-  "paras": [
-   "Why does the same colour look perfect in the booth — but wrong in the sunlight?",
-   "It's called metamerism, and it catches out even experienced painters.",
-   "A colour is not one fixed thing. It is pigments reflecting light — and booth light and sunlight are very different lights. Two paints can match perfectly under your booth lamps, then drift apart outdoors because their pigment mixes react differently to daylight.",
-   "Three things that make it worse:\n1. Substituting tinters — a \"close enough\" toner changes the pigment mix, and the match breaks under a different light.\n2. Checking only under one light source — always verify under daylight (or a proper colour-check lamp) before the car leaves.\n3. Guessing instead of using the formula — the correct formula keeps the pigment balance the car maker intended.",
-   "This is exactly why we give distributors free access to our full formula system: 22,900+ colours across 668 brands, matched tinter by tinter — so the colour your customer sees in the sun is the colour you sprayed in the booth."
+  "sections": [
+   {
+    "h": "The moment it catches you",
+    "paras": [
+     "The spray-out card was perfect. You held it against the door in the booth, turned it under the lights, even took it to the doorway — fine. The car goes out, the owner picks it up on a sunny afternoon, and calls you the next morning: the repaired wing is a different colour. Greener. Or pinker. Or just \"off\" in a way he can't name. You drive over, look at it in his driveway, and he's right. Nothing about your work changed overnight. What changed is the light — and the pair of paints that agreed under your booth tubes never actually were the same colour. They were a metameric pair.",
+     "This is the most demoralising colour problem in the trade, because it feels like the paint betrayed you. It didn't. Once you understand what's physically happening, metamerism stops being bad luck and becomes something you can test for, manage, and — when it can't be beaten — explain honestly before the car leaves."
+    ]
+   },
+   {
+    "h": "What metamerism actually is",
+    "paras": [
+     "Every colour you see is the result of three things multiplied together: the light falling on the panel, the way the paint reflects each wavelength of that light (its spectral curve), and your eye. Two paints can have completely different spectral curves — because they are built from different pigments — and still produce the same signal in your eye under one particular light. Change the light, and the two different curves get multiplied by a different spectrum. The agreement falls apart. That is metamerism, in one sentence: same colour under this light, different colours under that light, because the recipes are different.",
+     "The classic trap is a substitution. The formula calls for a specific tinter and you've run out, or your mixing scheme uses a different brand's equivalent. The substitute gets you to the same shade under the shop lights — sometimes faster than the original tinter would. But you've changed the spectral curve of the whole mix. The same happens when a colour is built two different ways at the factory over a model's production run, or when an aftermarket formula approximates an OEM colour with a cheaper pigment set. The shade matches. The recipe underneath doesn't. Reds and yellows are the worst offenders: many red and yellow pigments have sharp, spiky spectral curves, so two reds that agree in daylight can split apart badly under warm evening light or fluorescent tubes — one stays red, the other goes brown or orange."
+    ]
+   },
+   {
+    "h": "Why your booth lights lie to you",
+    "paras": [
+     "Booth lighting is designed for seeing defects, not for judging colour. Three properties decide whether a light can be trusted for colour work:",
+     "- Colour temperature. Daylight sits around 5,500–6,500 K. Many workshop tubes are 4,000 K or lower — visibly warmer, short on blue. Under a warm, blue-poor light, differences in the blue and green part of the spectrum simply don't show. Two paints that differ exactly there will look identical.",
+     "- Colour rendering index (CRI). Cheap fluorescent tubes have a CRI of 70–80, meaning whole slices of the spectrum are missing or weak. A pigment whose character lives in a missing slice becomes invisible — and so does its mismatch. For colour judging you want CRI 90+ sources.",
+     "- Missing daylight altogether. If your spray-out check happens entirely under artificial light, you have tested the match under exactly one spectrum: the one the customer will almost never see the car in.",
+     "A colour-correction lamp (a proper colour-check light, around 5,500–6,500 K, high CRI) is a big step up from booth tubes and worth having at the mixing bench. But treat it as a screening tool, not the final judge. No lamp is the sun."
+    ]
+   },
+   {
+    "h": "How to check a colour properly",
+    "paras": [
+     "Build this into every colour job, not just the ones that worry you:",
+     "1. Spray the card properly. Full hiding, correct number of coats, clear it if the job gets clear, and let it dry completely. A wet or uncleared card is a different colour from the finished panel.",
+     "2. Daylight first. Take the card and the car (or the panel) outside, or at least to open daylight at the door — not under the awning's fluorescent strip. Overcast midday light is actually the most neutral judge; harsh direct sun can bleach your perception, so shade-side daylight is ideal.",
+     "3. Check three angles. Face-on, 45°, and near-grazing. Metamerism shows in the face first, but metallic and pearl colours can also split in the flop if the effect pigment differs.",
+     "4. Then confirm under two more sources. Back under the booth lights, and under a warm source (tungsten or warm LED, around 3,000 K) if you have one. A match that survives daylight, booth light and warm light is a match you can deliver. A match that only survives one of them is a complaint scheduled for later.",
+     "5. Compare against the car, not against the colour chip. The chip tells you what the colour was at the factory. The car tells you what it is today, after years of UV. You are matching the car."
+    ]
+   },
+   {
+    "h": "When a formula metamerises: fix the recipe, not the shade",
+    "paras": [
+     "This is the point most painters get wrong, because every instinct says \"adjust the colour.\" If a spray-out matches in the booth and fails in daylight, the shade — under that one light — is already right. Adding a touch of this or that to chase the daylight appearance will fix daylight and break the booth match, or fix both and break it under street lighting. You are sliding the mismatch around, not removing it.",
+     "The real fix is to change which tinters build the colour, so the spectral curve of your mix gets closer to the spectral curve of the original paint:",
+     "1. Identify the direction of the split. In daylight, does your mix go greener, redder, dirtier, cleaner than the panel? That tells you which pigment family is behaving differently.",
+     "2. Look at the formula and find the tinter most likely responsible — often a substitute, a \"close equivalent,\" or a strong pigment doing a job a combination should be doing.",
+     "3. Rebuild the mix using the original tinter specified, or split the work between two tinters whose combined curve is smoother, and spray out again.",
+     "4. Test under all three lights before a drop goes on the car.",
+     "Sometimes the honest answer is that your mixing scheme simply doesn't contain a pigment set that can match that colour under all lights — some OEM colours were built on pigments your scheme doesn't carry. Then the practical solution is a blend: a metameric difference that would shout on an edge-to-edge panel becomes invisible when the transition is spread over 20–30 cm, because the eye can't compare what it can't see side by side."
+    ]
+   },
+   {
+    "h": "The conversation with the owner",
+    "paras": [
+     "When a perfect all-light match genuinely isn't achievable — an old, faded, previously repaired car in a difficult red, say — say it before you spray, not after he finds it. Owners accept limitations they were told about; they do not accept surprises. Keep it simple and physical: \"This colour was made with a pigment combination that changes its character between daylight and artificial light. I'll match it for daylight, which is where you'll see the car — under garage lights at night it may read very slightly different. That's a property of the colour itself, not of the repair.\" Then do exactly that: when you must choose one light to be right in, choose daylight. Cars are delivered, driven and judged in daylight. A match that is perfect in your booth and wrong in the sun is the wrong way round, every time."
+    ]
+   }
   ],
-  "cover": "/media/news/post-01.jpg",
-  "title": "Metamerism: Why the same colour shifts in sunlight",
-  "titleZh": "同色异谱：为什么同一个颜色在阳光下会变样"
+  "cover": "/media/news/post-01.jpg"
  },
  {
   "n": 2,
   "slug": "orange-peel",
+  "title": "Orange Peel: How to Read It, Fix It, and Match the Factory Texture",
+  "titleZh": "橘皮：怎么看懂它、修掉它，并和原厂纹理对上",
   "points": [
-   "Gun too far from the panel",
-   "Clear mixed too thick",
-   "Booth too hot, solvent too fast"
+   "Orange peel is paint that landed too dry or too thick to flow out — the texture is a fingerprint of which mistake you made",
+   "Fine, tight peel and coarse, open peel have different causes; read the texture before you touch a setting",
+   "Factory orange peel is deliberate — a dead-flat mirror panel next to OEM-textured panels is a repair that announces itself"
   ],
-  "paras": [
-   "You spray the clear and it looks like glass. Ten minutes later, under the booth lights — orange skin. What changed?",
-   "Every painter knows this moment. The clear went on smooth, and as it flashes off, the surface turns pebbly instead of levelling out. It's not bad luck — orange peel is the clear coat failing to flow together before it dries, and nine times out of ten it's one of these three things you can check on the spot:",
-   "1. Gun distance — too far away and the clear lands half-dry, so droplets can't flow together. Keep a steady 15–20 cm.\n2. Viscosity — clear mixed too thick (or too little reducer) won't level. Mix to the TDS ratio and check with a viscosity cup, not by eye.\n3. Temperature — a hot booth or a fast solvent flashes the surface before it flows. Match your hardener and reducer speed to the booth temperature.",
-   "A good clear coat is formulated to level — but it still needs the right hands. Our 2K clears are built for a wide working window, and every distributor gets the full TDS with mixing and temperature charts, so the finish leaves the booth right the first time.",
-   "When clear comes out pebbly in your booth, what do you check first — gun distance, viscosity, or temperature?"
+  "sections": [
+   {
+    "h": "The finish that gives the job away",
+    "paras": [
+     "The colour is right. The blend is invisible. Then the owner walks around the car in the yard, the light rakes across your panel, and instead of the smooth, slightly dimpled reflection every other panel shows, yours looks like the skin of an orange — or worse, like a mirror in a row of textured panels because you polished it flat. Orange peel is the texture a paint film freezes into when it doesn't get the chance to flow out level. The professional difference is knowing how to read it: the peel is not random, it is a record of exactly what was wrong with your material, your gun, or your conditions — if you know how to interpret it."
+    ]
+   },
+   {
+    "h": "What orange peel actually is",
+    "paras": [
+     "Fresh paint lands on the panel as overlapping droplets. For a few seconds the film is liquid enough that surface tension pulls those droplets together into one level sheet. Anything that shortens that liquid window — or makes the paint too thick to move in the time it has — freezes the droplet pattern in place. That frozen pattern is orange peel. So every cause of orange peel is one of two things: the paint arrived too dry, or it was too viscous to flow. Keep those two families in mind and diagnosis becomes simple.",
+     "The usual culprits, in the order they actually occur in real shops:",
+     "- Viscosity too high. Paint mixed thick, or mixed right and then left standing while the solvent flashed off in the cup. A 2K clear that should spray at roughly 18–22 seconds (DIN 4 cup at 20 °C) sprayed at 26 seconds cannot flow — it lands as texture.",
+     "- Reducer too fast for the temperature. On a 30 °C day with a fast reducer, the solvent is gone before the droplets merge. The reducer grade must follow the panel temperature, not the calendar and not habit.",
+     "- Gun too far away. At 25–30 cm instead of 15–20 cm, the droplets lose solvent in flight and arrive half-dry. This is the single most common cause, especially on large panels where the gun drifts back.",
+     "- Pressure too high. Excess atomising pressure blows the solvent out of the droplets in flight and bounces material off the panel — dry landing again.",
+     "- Coats too dry or too thin. A dust coat that should have been a flowing coat never builds a liquid film at all.",
+     "- Panel temperature wrong. A panel baked by the sun or still warm from the booth cycle makes paint flash on contact; a cold panel in winter thickens the paint as it lands.",
+     "- Clear coat specifics. Clear is where peel shows most, because it's the layer the light reads. High-solids clears are more viscous by design and less forgiving: they need the correct reducer, the full wet coat, and their specced flash times. Stretching clear with extra reducer to make it \"flow nicer\" trades peel for die-back and gloss loss later."
+    ]
+   },
+   {
+    "h": "Reading the peel: fine versus coarse",
+    "paras": [
+     "Before you change anything, look at what you've got, ideally under a raking light:",
+     "- Fine, tight, even peel — small, close dimples, like a lemon skin. This is a flow problem: viscosity slightly high, reducer slightly fast, or the film slightly thin. The paint almost levelled. Small corrections fix it.",
+     "- Coarse, open peel — big, deep, widely spaced lumps, sometimes almost dry and rough to the touch. This is paint arriving dead: gun too far, pressure too high, reducer far too fast for the heat, or a panel hot enough to flash the paint on landing.",
+     "- Peel on horizontal panels only usually means gun distance — you hold the gun further from a roof or bonnet than from a door.",
+     "- Peel that gets worse through the job points at the cup: paint thickening as solvent flashes, or booth temperature climbing during the cycle.",
+     "Match the fix to the reading. Fining down a coarse-peel setup won't save it, and rebuilding your whole gun setup over a fine-peel viscosity issue wastes a morning."
+    ]
+   },
+   {
+    "h": "Fixing it: fresh paint and cured paint are different jobs",
+    "paras": [
+     "If you catch heavy peel while the paint is still in its recoat window, the honest fix is another properly applied coat — correct viscosity, correct reducer, correct distance — over the flashed film. A wetter, well-set-up coat can re-flow the surface. Do not try to bury bad peel under extra clear; clear follows the surface under it and telegraphs it through.",
+     "Once cured, peel is removed mechanically, and the procedure is a controlled sequence, not \"sand it flat and polish\":",
+     "1. Confirm you have film to spend. Production clear is roughly 40–60 µm total. Sanding out peel can remove 10–20 µm. On an unknown repaint, measure first; on thin or original paint, levelling completely may mean polishing through next year.",
+     "2. Block-sand wet with P1500 on a hard block to knock the tops off the texture — the block rides the peaks and leaves the valleys, which is exactly what you want. Work until the surface is uniformly matte with no shiny dots left; shiny dots are unlevelled valleys.",
+     "3. Refine with P2000, then P3000 (damp, on a soft pad) to remove the P1500 scratches. Skipping steps doesn't save time — the polisher pays for every scratch you leave.",
+     "4. Polish in stages: cutting compound on a firm pad to restore gloss, then a finishing polish on a soft pad. Check under raking light, not booth light.",
+     "5. Respect the edges. Peel removal near swage lines and panel edges is where clear gets polished through. Tape edges or stay off them with the block.",
+     "Partial levelling is a legitimate choice: knocking 70% of the peel down to match the neighbouring panels is often the correct finish, which brings us to the point most refinish work gets wrong."
+    ]
+   },
+   {
+    "h": "The factory texture is the target, not zero texture",
+    "paras": [
+     "OEM paint is applied by robots with high-solids materials, and it has a deliberate, consistent, fine orange peel. It is part of how the car looks. A repair polished to a show-car mirror will stand out against factory-textured adjacent panels almost as clearly as a coarse-peel repair — the reflection in your panel will be noticeably sharper and flatter than every panel around it, and owners do see it, even if they can't name it.",
+     "So the acceptance standard is not \"flat.\" It is \"the same as the panel next to it.\" Before you finish, compare your panel with the adjacent original panel under the same raking light, at the same distance the owner will stand. Same dimple size, same sharpness of reflection — that's a pass. On a full respray you have freedom; on a single-panel repair, the factory has already chosen your finish for you."
+    ]
+   },
+   {
+    "h": "Setting up so it doesn't happen next time",
+    "paras": [
+     "- Mix to the measured viscosity, not by feel, and re-check if the paint has stood more than 15–20 minutes.",
+     "- Choose the reducer for today's panel temperature: slow on hot days and big panels, standard in the middle range, fast only when it's genuinely cold — and never fast to \"get it done quicker.\"",
+     "- Gun: 1.3–1.4 mm for basecoat, 1.3–1.5 mm for clear; pressure at the gun inlet as specced for your gun (HVLP typically around 2.0 bar); distance 15–20 cm, kept constant — lock your wrist and move your body.",
+     "- Spray a test panel with the actual mixed paint before the car, every time the weather changes. Thirty seconds of test saves an afternoon of sanding.",
+     "- Apply full, wet, even coats with 50–75% overlap, and honour the flash times between coats — a coat sprayed over a still-wet coat traps solvent, and the surface pays for it in texture and gloss.",
+     "Orange peel is not a talent problem. It's a setup record. Read it, correct the one variable it points at, and the next panel comes out finished."
+    ]
+   }
   ],
-  "cover": "/media/news/post-02.jpg",
-  "title": "Orange Peel: Why your clear coat looks like orange skin",
-  "titleZh": "橘皮：为什么清漆看起来像橘子皮"
+  "cover": "/media/news/post-02.jpg"
  },
  {
   "n": 3,
   "slug": "fish-eyes",
+  "title": "Fish Eyes: Where Craters Come From and How to Stop Them for Good",
+  "titleZh": "鱼眼（缩孔）：这些坑从哪来，怎么彻底断根",
   "points": [
-   "Silicone is enemy number one",
-   "Never polish before painting",
-   "Degrease twice, with clean cloths"
+   "A fish eye is paint fleeing from a spot it cannot wet — almost always silicone or oil contamination, on the panel or in your air",
+   "Learn to tell silicone craters from solvent pop and dirt nibs before you react; each one demands a different response",
+   "Fish-eye eliminator treats one panel once; only a contamination system — air, rags, degreasing, product discipline — treats your shop"
   ],
-  "paras": [
-   "The paint lands — and immediately crawls away, leaving tiny craters. What's in your booth that shouldn't be?",
-   "Fish eyes appear the second paint hits the panel, and if you've seen them once you never forget it. The paint isn't faulty — something on the surface is pushing it away. The cause is almost always contamination — above all, silicone. One wipe with a cloth that touched silicone polish, one spray of lubricant in the booth, even hand cream, and paint will crawl away from that spot and leave a crater.",
-   "How professional shops prevent it:\n1. No silicone products inside the booth — ever. Keep polishes and sprays outside.\n2. Degrease properly — panel wipe on, clean cloth off, then repeat with a second clean cloth. One dirty cloth just spreads the problem thinner.\n3. If craters still appear, a few drops of anti-silicone additive in the paint is the emergency fix — but prevention is always cheaper than rescue.",
-   "Clean preparation is half the finish. Our distributor pack includes the full surface-prep guide with every system — the same checklist our own painters work through before a panel ever enters the booth.",
-   "What's the worst contaminant you've ever found in a booth?"
+  "sections": [
+   {
+    "h": "The coat that opens up under your gun",
+    "paras": [
+     "You're laying a coat and the film starts crawling away from dozens of tiny points, opening into little round craters, like the paint is afraid of something on the panel. It is. Something is there — a trace of silicone, oil or grease so small you can't see it, but enough that the paint's surface tension pulls the film back from that spot instead of wetting it. Fish eyes (craters, silicone spots) are the most panic-inducing defect in the booth because they appear mid-coat, multiply as you watch, and cannot be sprayed over. What you do in the next two minutes decides whether this is a twenty-minute recovery or a strip-and-start-over day."
+    ]
+   },
+   {
+    "h": "Where the contamination actually comes from",
+    "paras": [
+     "Silicone is the main villain because it is everywhere in a working shop and effective in almost homeopathic quantities — a fingerprint's worth can crater a whole panel. Know your sources:",
+     "- Silicone sprays and dressings. Tyre shine, dashboard spray, silicone lubricant, mould release, some polishes and waxes. One person dressing tyres in the next bay can contaminate your booth air for the whole session.",
+     "- The panel's own history. Years of silicone polish worked into the paint, wax in stone chips and seams, a previous repair done somewhere with poor discipline. It survives washing. It often survives casual degreasing.",
+     "- Your air line. A compressor passing oil, a water trap that hasn't been drained, an old hose shedding internally — this one craters every panel, in the same pattern, job after job, until you find it.",
+     "- Your hands and rags. Hand creams, barrier creams, a rag that was used on trim or glass, a tack rag stored loose in a dirty pocket. Skin oils alone can do it on a marginal panel.",
+     "- Moisture. Water droplets from the line spitting into the coat make small craters too — usually rougher and less perfectly round, but they belong on the suspect list."
+    ]
+   },
+   {
+    "h": "Know what you're looking at before you react",
+    "paras": [
+     "Three defects get called \"fish eyes\" and they are not the same problem:",
+     "- Silicone craters are round, smooth-edged, often with a tiny raised speck or dot in the centre — the contaminant itself. They appear the instant the paint lands and the film visibly pulls away. Random distribution, or concentrated where a hand or rag touched.",
+     "- Solvent pop is pinholes and tiny burst bubbles, appearing as the film dries, worst in thick areas — that's trapped solvent escaping, a flash-time and film-build problem. No centre dot, no crawling film. Sanding and repainting over a sealed surface fixes it; anti-silicone additive does nothing for it.",
+     "- Dirt nibs are raised bumps, not craters — something landed *in* the paint rather than repelling it. They de-nib with P1500–P2000 and polish out.",
+     "Misdiagnosis wastes hours. Craters with centre dots, opening as you spray: contamination. React as follows."
+    ]
+   },
+   {
+    "h": "The mid-coat rescue — when it's a few craters",
+    "paras": [
+     "If the craters are few and localised, you can often save the coat. The discipline is to stop making it worse:",
+     "1. Stop spraying that panel. Every additional wet coat spreads the contaminant and deepens the craters. Put the gun down.",
+     "2. Let the film flash off fully — 15–20 minutes, until it is touch-dry. The contaminant is now locked in a dry film instead of floating in a wet one.",
+     "3. Do not sand the craters yet and do not touch them with a rag — you'll smear silicone over clean paint.",
+     "4. Mist on light dust coats. Drop the pressure, pull the gun back to 25–30 cm, and lay two or three dry, misty coats over the area, letting each flash. You are building tiny bridges of paint over the contaminated spots rather than flooding them. A flooded coat will crater again; a misted coat often holds.",
+     "5. Once the mist coats hold, continue with a normal coat. Then inspect. If the craters have closed, carry on — the area will usually polish out invisibly under clear.",
+     "6. Anti-silicone additive (fish-eye eliminator), if you use it at all, goes in now — a few drops per litre of mixed paint, exactly as its maker specifies, stirred in thoroughly. Understand what it does: it lowers the paint's surface tension so the film can wet over contamination. It does not remove the contamination, it can affect intercoat adhesion and recoatability, and paint mixed with it must never go back into a shared cup or pot. It is a tourniquet, not a cure — see the last section."
+    ]
+   },
+   {
+    "h": "When it's bad: strip it properly",
+    "paras": [
+     "If the panel cratered across its whole surface, or the rescue coats crater too, stop negotiating. The contaminant load is too high and every further coat is material in the bin.",
+     "1. Let the paint dry hard.",
+     "2. Sand the affected coat back completely — wet P600–P800 for basecoat systems, back to a sound, uniform surface. Half-removing a contaminated coat leaves silicone in the low spots, and the next coat will find it.",
+     "3. Wash the panel down with a proper silicone remover / wax-and-grease remover using the two-cloth method (below), changing cloths repeatedly — you are now removing the contaminant, not just the paint.",
+     "4. Re-mask with fresh paper if the masking was handled during the contaminated work.",
+     "5. Check the air line before you spray again (below). Repainting into the same contaminated air supply repeats the whole disaster on a freshly stripped panel."
+    ]
+   },
+   {
+    "h": "The prevention system — this is the actual cure",
+    "paras": [
+     "Shops that \"get fish eyes all the time\" don't have bad luck; they have no contamination system. Build one:",
+     "- Air supply. Drain the compressor tank and water traps daily. Run a coalescing filter at the booth, and a final filter/regulator at the gun. If craters appear on every job in the same pattern, test the air: blow the line onto a clean piece of glass or a gloved hand for 30 seconds and inspect for oil or water mist.",
+     "- Degreasing, two cloths, every panel. One cloth wet with silicone remover applies it; a second, clean, dry cloth wipes it off *while still wet*. Wiping with one cloth just moves the contamination around and lets it dry back onto the panel. Work panel by panel, flip and change cloths constantly, and degrease *before* final sanding as well as after — sanding over wax grinds it into the scratches.",
+     "- Product discipline. No silicone-containing products in the prep or paint area, full stop: tyre shine, interior dressing, silicone lubricant, spray polish. Keep them in the wash bay, physically separated. This rule has to cover everyone, including the detailer and the customer whose car is being dressed next door.",
+     "- Dedicated rags and gloves. Prep cloths live in the paint area and never touch trim, glass or tyres. Wear clean nitrile gloves from degreasing onward — and after touching your face, your phone, or a door handle, change them.",
+     "- Panel history. On any car with heavy polish history or an unknown past, assume contamination: an extra degreasing pass before sanding, and another after, costs five minutes. A cratered coat costs a day."
+    ]
+   },
+   {
+    "h": "A word about fish-eye eliminator",
+    "paras": [
+     "Keep a bottle if you like — for the one emergency a year when a single cratered panel has to go out. But if the bottle is coming out weekly, it is masking a system failure while adding its own risks: reduced adhesion, recoat problems, and contaminated shared paint if discipline slips. The shops that never see fish eyes are not the ones with the best additive. They're the ones where silicone never reaches the panel in the first place."
+    ]
+   }
   ],
-  "cover": "/media/news/post-03.jpg",
-  "title": "Fish Eyes: Tiny craters? Something is poisoning your paint",
-  "titleZh": "鱼眼：漆面上的小坑是从哪来的"
+  "cover": "/media/news/post-03.jpg"
  },
  {
   "n": 4,
   "slug": "runs-and-sags",
+  "title": "Runs and Sags: Why Paint Slides, and How to Stop It Before It Starts",
+  "titleZh": "流挂是怎么来的：漆膜为什么会滑，怎么在它发生前拦住",
   "points": [
-   "Too much paint in one pass",
-   "Gun too close, moving too slow",
-   "Flash-off time skipped"
+   "A run is a race you lost: wet film weight beat surface grip before the solvents flashed off",
+   "Edges, swage lines and cold panels collect double film — spray them first, lighter, and let them tack",
+   "A cured run is shaved, not sanded flat: level it with a blade or file, then climb the grits"
   ],
-  "paras": [
-   "You're halfway down the door, the coat looks perfect — then you see it start to slide.",
-   "A run is gravity winning: the film is simply too wet to hold on a vertical panel. Every painter has watched it happen and known instantly which of these three he had just done:",
-   "1. Too much material in one pass — two medium coats beat one heavy coat, every time.\n2. Gun too close and too slow — distance and speed decide film thickness more than the fluid knob does.\n3. No flash-off between coats — the second coat lands on a still-wet first coat and the whole film moves.",
-   "Fix for a cured run: let it harden fully, block it flat with 1500–2000 grit on a hard block, then polish. Fix at the source: respect the flash-off times in the TDS — they are written for your booth, not for the label.",
-   "Our 2K clear TDS gives coat-by-coat flash times for different temperatures, so you can plan your coats for your booth instead of guessing.",
-   "Runs or orange peel — which one shows up in your booth more often?"
+  "sections": [
+   {
+    "h": "The moment you see it move",
+    "paras": [
+     "You are halfway down a door, the clear is laying out beautifully, wet and glossy — and then a slow tear starts to slide. Every painter knows that feeling in his stomach. A run is not bad luck. It is physics, decided seconds before you saw it: by how much paint you put on, how wet it stayed, and how little grip the coat underneath had. Understand that race and you win it almost every time — and on the rare day you lose, you will know how to fix it without respraying the panel."
+    ]
+   },
+   {
+    "h": "The physics: film weight versus grip versus time",
+    "paras": [
+     "Wet paint on a vertical panel is a liquid film hanging on a wall. Gravity pulls it down with a force that grows fast with film thickness: double the wet film and you roughly quadruple the sliding force, because both the weight and the leverage of the layer increase. Holding it in place are the paint's viscosity and its grip on the surface below.",
+     "Freshly sprayed paint is at its thinnest in the first minutes. Then solvents evaporate — flash-off — the film thickens, viscosity climbs, and at some point the coat \"sets\": it can no longer flow. A run happens when the film is still heavy and mobile after gravity has had time to work. So every cause of a run is one of three things: too much film, film that stays wet too long, or a surface with too little grip.",
+     "Anchor number: a normal 2K clear system wants about 50–60 microns dry film total, in two coats. One heavy coat doing the whole job in a single pass can lay 80+ microns wet in the slow spots — run territory on a vertical panel, however good your gun is."
+    ]
+   },
+   {
+    "h": "Every cause, traced back to the physics",
+    "paras": [
+     "Too wet, too close, too slow. Gun distance under 15 cm, a slow hand, or a fluid needle opened too far all do the same thing: more material per square centimetre than the panel can hold.",
+     "Flash time cut short. If the first coat has not flashed — typically 5–10 minutes at 20 °C for clear, until it turns from glossy-wet to a uniform satin and strings slightly to a gloved fingertip — the second coat lands on a liquid, not a film. Two liquid layers behave as one thick liquid layer, and thick is exactly what slides.",
+     "Cold panel. A car that came in from a winter yard has panels at 8–10 °C even if the booth air reads 20 °C. Cold substrate slows solvent evaporation dramatically, so the film stays mobile far longer. Painters also tend to over-thin cold, viscous paint to compensate — then it flashes slowly and runs.",
+     "Wrong reducer for the day. Slow reducer on a cold day is the run-maker: it keeps the film open and flowing long past the point where gravity wins.",
+     "Gun angle on vertical panels. The gun must stay perpendicular, 15–20 cm away, moving parallel to the surface. Tilt it up at the bottom of a stroke and you deposit extra material exactly where the stroke slows and turns — the classic birthplace of a sag just above a swage line.",
+     "Edges and swage lines: where film doubles. Anywhere two sprayed faces meet — a door edge, an arch lip, a character line — the fan covers the spot from both passes, so film build there is close to double the flat area beside it. That is why runs are born on edges, not mid-panel.",
+     "Too little grip. A first coat sprayed too dry and dusty gives the second coat nothing to key into; a greasy wipe-down does the same. The film is not too heavy — it is standing on ice."
+    ]
+   },
+   {
+    "h": "How to spray so it never starts",
+    "paras": [
+     "1. Edges first. Before the main coats, run a light banding pass along door edges, arch lips and swage lines — narrow, slightly drier, at normal speed. Then spray the full panel and pass over those features quickly, never slowing on them. The banding gives them their film; the main coats just connect everything.",
+     "2. First coat is a grip coat. Especially in clear: a medium, even coat — closed and glossy, but not flooded. Most runs are second-coat runs on a first coat that was already too wet.",
+     "3. Respect the flash, by touch, not by hope. Wait until the wet gloss dies to an even satin and the surface strings slightly to a fingertip touched on overspray. At 20 °C that is roughly 5–10 minutes for clear; colder or slower reducer means longer. Shorten many things in a job if you must — flash time is not one of them.",
+     "4. Distance and speed discipline. 15–20 cm, steady walking speed, 50–75% overlap, trigger released beyond the panel edge — never on the panel. If a spot looks thin, the fix is the next coat, not a slower pass now.",
+     "5. Warm the job, not just the booth. Let a cold car sit in the booth until the panels feel neutral to the back of your hand, and keep paint stored near 20 °C."
+    ]
+   },
+   {
+    "h": "The moment a run starts: the real decision",
+    "paras": [
+     "You see a sag forming while the coat is still wet. Two instincts fight: stop and fix it now, or keep going. The rule experienced painters use: do not touch it while it is wet. Dabbing, brushing or blowing at a wet run smears it into a cratered mess ten times harder to repair than the run itself.",
+     "Instead: finish the panel calmly, keep the remaining passes normal, and let the run cure completely. A run is only a local excess of paint, and cured, it is one of the most repairable defects there is. The single exception is a run physically dripping off a bottom edge — wick the hanging drip away with the corner of a folded masking-paper edge, nothing more."
+    ]
+   },
+   {
+    "h": "Fixing a cured run: shave it, do not sand it",
+    "paras": [
+     "The amateur fix is to block-sand the run flat with coarse paper. That cuts the surrounding good clear down too, leaves a thin, witness-ringed patch, and often ends in a respray. The professional fix removes only the excess:",
+     "1. Cure it fully first. The run is the thickest paint on the car; give clear at least overnight at 20 °C, longer if the weather is cold.",
+     "2. Shave the peak. A single-edge razor blade held almost flat and bent very slightly, or a dedicated run file, shaves the top of the run down in thin curls until nearly level.",
+     "3. Block the last fraction. Wet-block with P1200–P1500 on a hard block, checking constantly — you are levelling the last few microns, and the surrounding paint is at full thickness again, so the witness-ring risk is gone.",
+     "4. Climb the grits and polish. P2000, then P3000 if your system likes it, then compound and finish polish as normal. In clear, a properly shaved run disappears completely.",
+     "Sags in basecoat are different. Under clear, a basecoat sag is a colour problem, not just a level problem: the heavy spot has different metallic flake orientation and reads darker, and shaving is no longer an option. Caught before clearing, let it dry fully, block it flat with P800–P1000, re-dust colour evenly, then clear. Already under clear and visible, the honest repair is to sand back and redo the panel.",
+     "Runs in clear near edges are the most common and the most forgiving: shave following the edge's curve, pressure on the run, not on the edge itself — edges carry the thinnest paint on the car, and cutting through there turns a ten-minute fix into a colour repair.",
+     "In the end, look back at any run and it was one of the same four: a rushed flash, a flooded first coat, a doubled edge, or a cold panel. None of them are about hand skill — they are habits, and habits can be built."
+    ]
+   }
   ],
-  "cover": "/media/news/post-04.jpg",
-  "title": "Runs & Sags: Your clear is sliding downhill — slow it down",
-  "titleZh": "流挂：清漆为什么会往下淌"
+  "cover": "/media/news/post-04.jpg"
  },
  {
   "n": 5,
   "slug": "gloss-loss",
+  "title": "Gloss Loss and Dieback: Why a Panel Goes Dull a Week After Delivery",
+  "titleZh": "失光与回缩：为什么交车时亮得好好的，过一周就哑了",
   "points": [
-   "Solvent trapped under the skin",
-   "Polishing too early",
-   "Wrong hardener for the weather"
+   "Most dieback is trapped solvent escaping late: the film keeps shrinking after you polished it flat",
+   "Surface dry is not cured — 2K clear hardens from the top down over days, and polishing inside that window borrows gloss from tomorrow",
+   "The honest rescue is patience first: let it finish curing, re-polish once, and re-clear only when the film itself is the problem"
   ],
-  "paras": [
-   "You handed the car back shining. A week later it's in your yard again — and the panel has gone dull. Why?",
-   "It's dieback (gloss loss): solvent trapped in the film keeps escaping after the surface has skinned over. As it leaves, the surface sinks microscopically and the gloss drops. If it's happened to you, you probably already suspect one of these three:",
-   "The three usual causes:\n1. Heavy coats with short flash-off — the top dries, the bottom stays wet.\n2. Polishing or handing over too early — the film is still breathing; give full cure time before compounding.\n3. Hardener speed mismatched to temperature — too-fast hardener in a hot booth skins the surface even sooner.",
-   "The cure is patience and the right hardener grade for the season. Our system offers slow, standard and fast hardeners for exactly this reason — and the TDS tells you which to pick at which temperature, so the gloss you polish on Friday is still there next month.",
-   "Has a car ever come back to your shop with dull paint? What was the cause?"
+  "sections": [
+   {
+    "h": "The phone call every shop dreads",
+    "paras": [
+     "The car left perfect. You remember it under the booth lights — deep, wet-looking, the kind of finish the owner photographs in the yard. A week later he is back, or worse, he is just telling people: \"It looked great when I picked it up, but it's gone dull already.\" Nothing was scratched. Nothing was repainted. The panel simply lost its shine on its own, sitting in his driveway. That defect has a name — dieback — and understanding it means understanding what a 2K clear film is still doing for days after you think the job is finished."
+    ]
+   },
+   {
+    "h": "What a 2K clear film actually does after you spray it",
+    "paras": [
+     "A 2K clear cures two ways at once. Solvents evaporate out of the film — that is drying. The resin crosslinks with the hardener — that is curing. They run on different clocks. The surface can be dust-dry in 20–30 minutes, hard enough to mask on in a few hours, and polishable the next day, while deep in the film residual solvent is still escaping and crosslinking is still tightening the structure.",
+     "Both processes make the film shrink slightly — a few percent of its volume over the first days. As it shrinks, its surface micro-texture changes: a surface polished to a mirror on day one is no longer flat on day five, because the ground underneath it moved. Light that used to reflect in one clean direction now scatters — and scattered light is what your eye reads as dullness. That is dieback: the finish settling after you polished it.",
+     "A typical timeline at 20 °C air-dry: surface dry in under an hour, hard enough for careful polishing in 16–24 hours, roughly 80–90% of final hardness in 2–3 days, full cure in about 7 days. A 30–40 minute bake at 60 °C panel temperature compresses the early stages enormously — but even baked film keeps crosslinking and settling for days."
+    ]
+   },
+   {
+    "h": "The causes, one by one",
+    "paras": [
+     "Solvent entrapment — the big one. Anything that seals the surface while solvent is still underneath sets up dieback. Thick coats are the main offender: a heavy coat skins over on top while the bottom is still loaded with solvent, which then escapes slowly through the skin for days, shrinking the film as it goes. Two flooded coats with a short flash between them are the classic recipe. Total dry film much beyond 60–70 microns of clear is not extra protection; it is extra solvent storage.",
+     "Reducer too fast for the job. A fast reducer flashes off the surface quickly and can skin the film over even sooner, trapping the slower solvents beneath. Polishing too early. This one stings, because it feels like good service: sprayed in the morning, polished in the afternoon, delivered gleaming the same evening. But you polished a film that was still shrinking — you levelled a surface that had not finished moving. The gloss was real; it just belonged to a film that kept settling underneath your polish lines. Swirl marks and sanding scratches invisible at delivery can also \"come back\" the same way: the film sank around them.",
+     "Humidity blushing — a different defect often confused with dieback. On humid days, fast solvent evaporation chills the wet film, moisture condenses into it, and the clear turns milky or hazy, sometimes in patches. Blushing is present immediately or within hours and looks white or cloudy rather than just dull; it is worst with fast reducers in damp air. Dieback arrives days later and is a uniform loss of depth, not milkiness.",
+     "Hazing from the film itself. Some low-cost clears are built with low solids and resins that cannot hold a high-gloss, hard film: they polish up beautifully and relax back within days, every time. If dieback follows one product around your shop while your process is identical elsewhere, believe the pattern.",
+     "UV and washing — the slow background causes. Sunlight degrades any clear over years; cheap clears with poor UV packages chalk and dull within months in strong sun. A fresh film in its first week is also still tender: aggressive detergents, solvent wipes or a hot pressure wash in that window can knock the top off the gloss permanently."
+    ]
+   },
+   {
+    "h": "Telling the three apart before you touch anything",
+    "paras": [
+     "- Dieback: glossy at delivery, dull 3–10 days later, uniform across the panel, surface still smooth, colour depth reduced. Cause: film movement after polishing.",
+     "- Blushing: milky, cloudy patches, visible the same day, often worse on horizontal panels and humid days. Cause: moisture in the wet film.",
+     "- Hazing / product limit: dullness returns after every polish within days, on every job with that product, often with a slightly soft film."
+    ]
+   },
+   {
+    "h": "The rescue: wait, then polish once, properly",
+    "paras": [
+     "For genuine dieback, do not reach for the polisher the day the customer complains — the film is still moving, and polishing now books the same complaint again next week. The correct sequence:",
+     "1. Wait until the cure is finished. At least 7 days from spraying at normal temperatures, longer in cold weather. The gloss will not recover by itself — but it will stop getting worse, and only then is the surface stable enough to hold a polish.",
+     "2. Test one small area. Finishing polish on a soft pad, a few passes, wipe and inspect in good light and daylight. On a fully cured, died-back film the gloss normally comes back fully — because this time the ground is not moving.",
+     "3. Then do the whole panel once, completely. Fine finishing compound, moderate speed, no heavy cutting unless there are scratches to remove.",
+     "4. Do not wax or seal immediately as a \"booster.\" Wax over a still-settling film hides the problem for a fortnight and returns it.",
+     "When re-clearing is the only honest fix: if the test patch does not come back — the film stays grey and lifeless, feels soft, or blushing milkiness runs through the whole film — polishing is decoration on a failed film. Say so plainly, sand the clear back (P600–P800 once fully cured), and re-clear with correct flash times and coat weights. One bad day in the booth beats a customer telling the story for a year. Surface-only blushing sometimes responds to a gentle bake or a slow-reducer mist coat that re-flows the top of the film — worth one attempt on a small area, with honest expectations."
+    ]
+   },
+   {
+    "h": "Prevention: build the cure into the job",
+    "paras": [
+     "1. Coat weight discipline. Two normal coats of clear, 50–60 microns total dry film. If a job needs more gloss, it needs better coats, not more of them.",
+     "2. Flash between coats until the surface turns. 5–10 minutes at 20 °C minimum, until the wet look settles to an even satin on the overspray paper.",
+     "3. Reducer matched to temperature and panel size. Standard or slow reducer on hot days and big panels; save fast reducer for small parts and cold shops.",
+     "4. Bake if you have it, respect air-dry if you don't. A proper bake cycle (the product's stated panel temperature and time) drives out solvent on your schedule instead of the film's.",
+     "5. Polish on the cure's schedule, not the customer's. Next-day polishing of a correctly built film is normal work. Same-day polish-and-deliver on heavy coats is borrowing gloss from next week — when the customer is showing the car to his friends.",
+     "6. Tell the customer two sentences at handover. No wax, no sealant, no strong chemicals for the first few weeks; hand-wash gently if it must be washed. Customers rarely ruin fresh paint out of malice — they ruin it because nobody told them the paint was still curing in their driveway.",
+     "Gloss is not something you spray on in the morning — it is something the film either keeps or gives back over the following week. Build the film thin, flash it honestly, polish it when it has finished moving, and the shine you hand over is the shine that stays."
+    ]
+   }
   ],
-  "cover": "/media/news/post-05.jpg",
-  "title": "Gloss Loss: Shiny at noon, dull next week — that's dieback",
-  "titleZh": "失光：漆面为什么发哑、没光泽"
+  "cover": "/media/news/post-05.jpg"
  },
  {
   "n": 6,
   "slug": "cheap-paint-costs-more",
+  "title": "Why Cheap Paint Costs a Body Shop More in the End",
+  "titleZh": "便宜漆为什么最后更贵：一个修理厂的真实账本",
   "points": [
-   "Weak hiding power = extra coats",
-   "Extra coats = more paint, more labour",
-   "Judge paint by cost per job, not price per litre"
+   "The litre price is the smallest number in the job — labour, booth hours and comebacks are the big ones",
+   "Weak hiding power and off-shade colours charge you in extra coats and tinting time, every single job",
+   "Cheap paint has honest uses; the skill is knowing which jobs it belongs on and which it quietly ruins"
   ],
-  "paras": [
-   "Two tins on the shelf. One is cheaper per litre. So why does the job done with it cost more by Friday?",
-   "If you buy paint, you compare litre prices — everyone does. But watch one job through, the way you'd count it in your own shop. A basecoat that is a little cheaper per litre but hides weakly can turn a 2–3 coat colour into a 4–5 coat colour. Count what those extra coats actually use: more paint out of the tin, more booth time with the car occupying the space, and more flash-off minutes between coats.",
-   "Across a week of jobs, that \"saving\" per litre is quietly spent several times over — and you still carry the risk of a colour that never quite covers evenly at the edges.",
-   "The honest measure is cost per finished job: paint used + labour minutes + booth time. Hiding power is where a basecoat pays you back.",
-   "Our basecoat tinters are built for strong hiding power, with free tinting-formula support across 22,900+ colours — so the coats you plan are the coats you spray.",
-   "Do you judge paint by price per litre or cost per job?"
+  "sections": [
+   {
+    "h": "The saving that evaporates by lunchtime",
+    "paras": [
+     "Every shop owner knows the maths that starts this story. One brand of basecoat costs noticeably less per litre than the one you have used for years. Across a busy month the difference on the invoice looks like real money — a part-time wage, a set of tyres for the van. So you try it. And nothing dramatic happens. The paint sprays. The car leaves. It is only over the following months, in small charges scattered across different jobs, that the cheaper can takes its money back — with interest. This article is about where those charges hide, how to count them honestly, and where cheap paint genuinely is the right tool for the job."
+    ]
+   },
+   {
+    "h": "Hiding power: the coat you did not plan to spray",
+    "paras": [
+     "The first tax is coverage. A basecoat's job is to hide what is underneath — primer, filler edges, old colour — and reach the true shade. Good basecoats are loaded with pigment and typically hide in two coats over a properly shaded ground. Weak ones are stretched with cheap extenders, and they hide in three, sometimes four.",
+     "Do the arithmetic on one average job — a bumper and a wing, say. Each extra coat is not just paint. It is mixing, gun loading, spraying, and a flash-off of 5–10 minutes before the next coat can go on. An unplanned third coat easily adds 25–40 minutes to the job. Your booth earns money by the hour or it earns nothing; a booth occupied by an extra coat is not starting the next paying job. Multiply those 30 minutes across a month of jobs and the \"cheap\" paint has consumed the wage it was supposed to save — before you count the extra material itself, which quietly eats the per-litre saving litre by litre.",
+     "There is a second coverage problem: shade. Some economy colours only reach the right tone at full hiding — a red that looks right at three coats and orange at two. You cannot economise by spraying less; the paint forces its full price in coats whether you planned them or not."
+    ]
+   },
+   {
+    "h": "Colour accuracy: tinting time is your most expensive pigment",
+    "paras": [
+     "Ask any painter what he actually charges a paint for, and after coverage he will say: does it come out of the can right? A colour that lands on the car needing an hour of adjustment is not a cheap colour.",
+     "The pattern is familiar. The spray-out looks close in the booth, wrong in daylight. Back to the mixing room: a drop of this toner, a touch of that, another spray-out, another check. Forty-five minutes gone — skilled minutes, the most expensive minutes in the shop — plus three spray-out cards of material, plus the booth standing idle with a masked car in it. And a hand-tinted match carries a risk a factory-accurate colour does not: it may match at face angle and drift at the flop, which you discover at delivery — the worst possible time.",
+     "Paint systems earn their price difference largely here, in colour libraries, variant decks and consistent toner strength from batch to batch. None of that shows on the can. All of it shows on your clock."
+    ]
+   },
+   {
+    "h": "Drying behaviour and the rework rate",
+    "paras": [
+     "Economy materials often cut cost in the resin and solvent package, and the shop pays in behaviour: slower through-dry that keeps a job in the booth longer; a clear that stays soft and picks up dirt and polishing marks; basecoats touchy about recoat windows, lifting when the next layer goes on a few minutes late.",
+     "Each of those becomes rework at some rate. Keep your own numbers for a month and you will find yours — but even a modest pattern tells the story: if one job in ten needs an extra hour of de-nibbing, re-polishing or a panel redone because of material behaviour, that hour comes straight off the saving. Rework is the worst-paid work in any shop: it consumes booth, labour and materials, and produces a car you already sold once."
+    ]
+   },
+   {
+    "h": "Comebacks: the bill that arrives with your name on it",
+    "paras": [
+     "The charges above are annoying. This one is dangerous. A comeback — peeling at an edge eight months later, a bonnet faded two shades lighter than the wings after one summer, clear going milky on a car you painted last winter — costs four things at once:",
+     "1. The repair itself, done free: strip, re-prep, repaint. A full day of booth and labour, minimum, for a job you were paid for once.",
+     "2. The schedule hole: that free day pushes paying work back, and other customers wait and grumble.",
+     "3. The conversation: you explaining to a customer why the paint you chose failed, in a tone that decides whether he ever trusts you again.",
+     "4. The story he tells: people repeat a paint failure story for years, with your shop's name in it.",
+     "Adhesion and UV durability are exactly the properties that cheap formulations economise on, because they are invisible on spray-out day. The paint does not know you saved money. It only knows what it is made of, and it will announce that on the customer's car, in the customer's street, on a timeline you do not control.",
+     "Paint is not one product — it is basecoat, hardener, reducer, clear and primer designed to tolerate each other. Mixing an economy clear over a different brand's basecoat, or stretching a cheap hardener across products, usually works — until the day it doesn't: a lifting edge, a dieback panel, a gloss that will not hold. When that job fails, no supplier takes responsibility, because technically you built the system yourself. The saving bought you the warranty risk that a matched system would have carried."
+    ]
+   },
+   {
+    "h": "Where cheap paint is honestly fine",
+    "paras": [
+     "None of this makes economy paint useless. It makes it a tool with a correct job list:",
+     "- Old work vehicles and site trucks, where the standard is \"one colour, presentable, protected\" and nobody inspects the flop angle.",
+     "- Interior and hidden parts — inside panels, engine-bay edges, boot interiors — where UV and appearance barely matter.",
+     "- Bumpers and trim on trade-ins being tidied for sale at a price point that cannot carry premium materials.",
+     "- Primer-stage and non-critical work where the product's weakness does not reach the visible surface.",
+     "On those jobs, premium paint is money spent where no one will ever see the benefit, and a good shop owner knows it.",
+     "The trap is the opposite list:",
+     "- Pearl and metallic colours on customer cars, where hiding, flop control and colour accuracy decide whether the job matches at all.",
+     "- Full resprays, where every weakness is multiplied by the largest material volume you ever spray — and the customer will look at that car every day for years.",
+     "- Any job you warranty, formally or by reputation. If your name is the guarantee, the material has to be able to keep your promise.",
+     "The dividing line is simple: if a failure would come back to your door with your name on it, the can price is the wrong place to save."
+    ]
+   },
+   {
+    "h": "Judge it by numbers, on one job, before you switch",
+    "paras": [
+     "Do not argue about paint in the abstract — test it the way you would test a new painter, on real work, and keep score. Pick one representative job, a mid-size colour repair, and record six numbers: litres used to reach hiding; number of coats; minutes spent tinting and checking; total booth time; hours of rework in the following week; and your honest confidence handing the keys over. Run the same job type with your current paint and compare totals.",
+     "That one page of numbers will tell you more than any price list. Sometimes it will tell you the cheaper paint really is cheaper for your shop, on your work — and then you should switch with a clear conscience. But most painters who keep the score find the same thing: the litre price was the smallest number in the job all along."
+    ]
+   }
   ],
-  "cover": "/media/news/post-06.jpg",
-  "title": "Why cheap basecoat costs you more per job",
-  "titleZh": "便宜漆，反而更贵"
+  "cover": "/media/news/post-06.jpg"
  },
  {
   "n": 7,
   "slug": "spray-gun-setup",
+  "title": "Spray Gun Setup: The Complete Guide Before You Blame the Paint",
+  "titleZh": "喷枪设置完整指南：别先怪油漆，先把枪调对",
   "points": [
-   "15–20 cm, keep it constant",
-   "Overlap each pass by 50–75%",
-   "Same speed, wrist locked straight"
+   "Set inlet pressure at the gun, trigger pulled — the wall regulator lies",
+   "Nozzle size follows the material: primer 1.6–1.8, basecoat 1.3–1.4, clear 1.3–1.5",
+   "Read the fan pattern on paper before the car; a bad pattern means a dirty or damaged gun, not bad paint"
   ],
-  "paras": [
-   "Same paint, same gun, two painters — two completely different finishes. What makes the difference?",
-   "Watch a great painter work and it's almost boring: same distance, same overlap, same speed, every pass. That's not talent, it's habit. Technique decides more of the finish than the brand on the can — stripes, dry spray and dark bands aren't paint problems, they're setup problems. The triangle that matters:",
-   "1. Distance — 15–20 cm for most refinish guns. Closer builds runs and dark stripes; further gives dry spray and orange peel.\n2. Overlap — each new pass should cover 50–75% of the previous one, so film thickness stays even and metallics lay uniformly.\n3. Speed and angle — move at a constant speed with the gun perpendicular to the panel. Fanning the wrist makes the edges thin and the centre heavy — that is where colour stripes are born.",
-   "Test on a masking-paper panel before the car: thirty seconds that tells you whether your setup is honest today.",
-   "Our distributor training sheets cover gun setup for basecoat, pearl and clear — because most finish problems are solved before the trigger is ever pulled.",
-   "Distance, overlap or speed — which one do new painters get wrong most?"
+  "sections": [
+   {
+    "h": "The job you lose before the paint leaves the cup",
+    "paras": [
+     "The colour is right, the panel is prepped, you lay the first coat of clear and it comes out like orange peel on one side and a run on the other. Or the basecoat goes on gritty and dark, and you wonder if the paint shop mixed it wrong. Nine times out of ten, the paint is innocent — the gun was never set up for that material, that day, that air supply. Get air, fluid and pattern right for the material in the cup, and most \"mystery\" finish problems disappear."
+    ]
+   },
+   {
+    "h": "Anatomy and nozzle size: the setup follows the material",
+    "paras": [
+     "What matters is the fluid path and the air cap. The fluid nozzle is the hole the paint comes out of, its size stamped on it — 1.3, 1.4, 1.8. The needle sits inside it and opens or closes the flow; they are a matched pair, and a worn needle or nicked seat will dribble and spit. The air cap does the real work of atomisation: its centre holes break the fluid stream into droplets, and the two \"horn\" holes squeeze that cloud into a fan. One horn hole half-blocked by dried paint sprays a lopsided fan all day, and you will chase it with technique and never find it.",
+     "Treat nozzle, needle and cap as one system, sized for the material, not from habit. Primer is thick and loaded with solids; it needs a big hole, not fine atomisation — you will sand it flat anyway. Basecoat is thin, and its flakes need room to pass and orient. Clear is about flow and levelling: a controlled, even fan, not maximum fluid.",
+     "- Primer / primer-surfacer: 1.6–1.8 mm. 1.8 for high-build, 1.6 for wet-on-wet or sealer.",
+     "- Basecoat: 1.3–1.4 mm. A 1.2 works for small spot work, but starves thin colours on big panels.",
+     "- Clear coat: 1.3–1.5 mm. 1.3 for control on verticals, 1.4–1.5 for flow on large flat panels in warm weather.",
+     "Gun type matters too. An HVLP gun runs low cap pressure (about 0.7 bar / 10 psi at the cap), puts more paint on the panel with less overspray, but drinks air volume. An RP (reduced pressure) gun atomises finer, sprays faster and wetter, and is often the easier gun for clear. An HVLP fed by a small compressor is worse than either, because it starves."
+    ]
+   },
+   {
+    "h": "Pressure: set it at the gun, trigger pulled",
+    "paras": [
+     "This is the most misunderstood setting in the booth. The wall regulator's number is not the pressure your gun sees: air loses pressure through every metre of hose and fitting, and drops further the moment you pull the trigger. Setting 2.5 bar at the wall is how panels get sprayed at 1.6 bar without anyone knowing.",
+     "1. Fit a gauge at the gun inlet, or use a gun with a built-in gauge.",
+     "2. Pull the trigger fully open — air flowing — and read the gauge in that state. That is your true inlet pressure.",
+     "3. Set it for the material: as a working range, HVLP basecoat around 2.0 bar (29 psi) inlet, HVLP clear 2.0–2.2 bar, RP guns 2.2–2.5 bar. Primer can run 2.2–2.8 bar.",
+     "Too high is as bad as too low. Excess pressure blows the fan apart and dries droplets before they land — gritty basecoat, dry clear, poor metallic orientation — and wastes a third of your paint as overspray. Too low gives big droplets, orange peel, mottled metallics and runs. Recheck when you change hoses or share the line."
+    ]
+   },
+   {
+    "h": "Read the fan before you read the panel",
+    "paras": [
+     "Never make the car your test piece. Tape masking paper to the wall, hold the gun at normal spraying distance, and fire one full-trigger burst of about a second. Read it like a report card:",
+     "- Good pattern: a tall, even ellipse, wet in the middle, feathering evenly at both ends.",
+     "- Heavy at both ends, light in the middle (split): pressure too high for the fluid flow, or fan opened too far. Close the fluid a little or drop pressure.",
+     "- Heavy in the centre, weak edges: pressure too low, fluid too far open, or material too thick.",
+     "- Bent like a crescent: one horn hole is blocked or damaged. Clean the cap; if it stays bent, the cap is damaged.",
+     "- Heavier on one side: a side port is blocked, or the cap is not seated square.",
+     "- Spitting or pulsing: air entering the fluid path — loose nozzle, damaged needle packing, cracked cup seal.",
+     "Adjust in a fixed order: pressure first, then fan width, then fluid flow. Full fan — roughly 25–30 cm tall at spraying distance — for doors and bonnets; close it down for pillars and small parts. Set the fluid knob so a full trigger gives a wet, even coat at your normal pace, then leave it."
+    ]
+   },
+   {
+    "h": "Distance, speed and the 50% rule",
+    "paras": [
+     "- Distance: 15–20 cm (6–8 inches) from cap to panel for basecoat and clear. Keep the gun square to the panel and move your whole arm, not your wrist, so distance stays constant across the pass.",
+     "- Speed: steady, roughly a metre-wide panel in one and a half seconds. Slower builds wet and runs; faster goes dry and thin.",
+     "- Overlap: 50% minimum, 60–75% for clear and metallics. Less overlap leaves stripes of different film build — banding in metallics, gloss differences in clear that no polishing evens out.",
+     "Start each pass off the panel with the trigger already pulled, and release before the end while still moving. Triggering while stationary dumps a heavy spot that becomes a run or a dark patch in a metallic."
+    ]
+   },
+   {
+    "h": "Air supply and cleaning: the system behind the gun",
+    "paras": [
+     "A gun starved of air cannot atomise, however you set it. HVLP guns commonly need 350–450 litres per minute (12–16 cfm) of free air at the gun. A small compressor badge-rated at that figure often delivers far less in continuous use, and the tank empties mid-panel — why the first half of a bonnet looks fine and the second half turns to peel.",
+     "Three things decide whether your air is usable. Dry air: fit a filter/water trap at the booth and drain it daily; water through the gun shows up as fish-eyes, blisters and spitting that mimics a dirty gun. Hose diameter: a long run of narrow 6 mm hose can drop a full bar before the gun — use 8–10 mm internal diameter, as short as practical, with high-flow fittings. If gun pressure falls more than about 0.3–0.5 bar between trigger-off and trigger-on, the line is strangling the gun. Capacity with headroom: size the compressor for the gun's demand plus at least 30%. If the motor runs constantly while you spray, it is already too small.",
+     "Cleaning is the other half. Most pattern faults trace back to dried paint in the air cap. Clean the gun the same day, every day: rinse the cup, spray cleaner through the fluid path, soak the cap, and clear its holes with soft brushes or wooden picks — never steel wire, which reams the holes oversize and ruins the pattern permanently. Do not soak the whole gun body overnight; it destroys seals, and then the gun spits however clean the cap is. A dirty gun also contaminates colour — one flake of old silver in a white pearl costs you the panel — and dried clear flakes from the cap become the \"dirt nibs\" you blame on the booth."
+    ]
+   },
+   {
+    "h": "The two-minute pre-job checklist",
+    "paras": [
+     "Run this before the first panel of every job:",
+     "1. Correct nozzle set for the material (primer 1.6–1.8 / base 1.3–1.4 / clear 1.3–1.5), needle and nozzle matched and seated.",
+     "2. Air cap clean, holes clear, cap seated square.",
+     "3. Gauge at the gun; trigger pulled; inlet pressure set — not guessed from the wall.",
+     "4. One-second test burst on paper: even ellipse, no split, no crescent, no spitting.",
+     "5. Fan width matched to panel size; fluid set for a wet, even coat at your normal speed.",
+     "6. Water trap drained; wide hose fitted; compressor keeping up.",
+     "7. Cup seal intact, paint strained.",
+     "Two minutes. The alternative is discovering the same faults at full price, on the car, with the owner expecting it tonight."
+    ]
+   }
   ],
-  "cover": "/media/news/post-07.jpg",
-  "title": "Spray Gun Setup: Distance, overlap, speed — the painter's triangle",
-  "titleZh": "喷枪设置：距离、气压与走枪"
+  "cover": "/media/news/post-07.jpg"
  },
  {
   "n": 8,
   "slug": "new-chinese-car-colours",
+  "title": "New Chinese Car Colours: Why They Are Hard, and How to Approach Them",
+  "titleZh": "中国新车颜色为什么难修：多层珍珠、哑光和染色清漆的正确打开方式",
   "points": [
-   "New EV colours arrive every month",
-   "Local suppliers can wait weeks for a formula",
-   "Send us the colour code — we check free"
+   "The standard formula is only a starting point on these colours — test cards decide, not the database",
+   "Matte and satin finishes follow different rules: no polishing, no gloss blending, full-panel thinking",
+   "Find the code first (door jamb, charge-port flap, service menu), then set the owner's expectations before you spray"
   ],
-  "paras": [
-   "A brand-new BYD rolls into your shop for one panel. You go to mix the colour — and the formula isn't in your book. Now what?",
-   "This scene is getting common. The streets of South Africa, the Gulf and Latin America are filling with Chinese brands — BYD, Chery, Jaecoo, GWM and more — and every launch brings colours the local formula books have never seen. For a body shop the problem is brutally practical: the car is on your lift, the owner is waiting, and your supplier's answer is \"a few weeks\". So you stand there with a car you can't quote.",
-   "Our formula library covers 668 car brands — including the Chinese brands — with 22,900+ colours, and distributors get free tinting-formula support. If the colour is in the library, you can be spraying while other shops are still waiting for an answer.",
-   "Which new-car colour has your shop struggled to find?"
+  "sections": [
+   {
+    "h": "Cars that used to go back to the dealer are now in your booth",
+    "paras": [
+     "Five years ago a BYD, NIO, XPeng, Li Auto or Zeekr with a scraped door went back to the maker's authorised shop, if it went anywhere. Now they are on your lift. The cars are out of their first ownership, the dealer network is thin outside the big cities, and the independent shop that says \"yes, we can match that colour\" gets the job. The catch: these brands treat colour as part of the product launch. Their palettes change fast, lean on special effects, and were never designed with your mixing bench in mind.",
+     "That does not make them impossible. It makes them unforgiving of shortcuts. The jobs go wrong in predictable places: a formula trusted without a test card, a matte panel polished out of habit, a tinted clear sprayed like a normal clear. Work through the colour properly and most of them are simply slower jobs, not harder ones."
+    ]
+   },
+   {
+    "h": "What makes these colours difficult",
+    "paras": [
+     "Four things come up again and again.",
+     "Multi-layer construction. Many launch colours are three-stage or more: a coloured ground coat, a translucent effect coat, then clear. Some add a tinted clear on top. Every layer is a variable — if your ground coat is slightly off, no adjustment to the effect coat will rescue the final colour, because you are looking through one layer at another.",
+     "Effect pigments with strong travel. Colour-shifting (chameleon) pigments, very fine aluminium, and dense pearls are common. These colours move a lot between face and flop — bright head-on, dark or grey at an angle. Matching the face alone is not a match.",
+     "Matte and satin factory finishes. Matte is not a colour problem, it is a gloss problem, and it cannot be corrected by polishing — polishing only makes it shinier in patches.",
+     "No variant history. On a ten-year-old European colour your system offers five variants because thousands of painters have reported back. On a two-year-old Chinese-market colour there may be one standard formula and nothing else — no \"lighter variant\", no \"coarser flop\". Treat the single formula as a hypothesis, not an answer."
+    ]
+   },
+   {
+    "h": "Finding the paint code",
+    "paras": [
+     "Do not mix from a colour name on a sales brochure; names are marketing, and the same name can sit on different constructions in different model years. Find the code on the car:",
+     "- Compliance / VIN label on the door jamb — driver's or passenger side B-pillar area. On many of these brands the paint code is printed on this label, sometimes as a short alphanumeric code after a paint or colour heading.",
+     "- Under the bonnet and in the boot — a separate body-colour sticker sometimes lives on the inner wing, the slam panel, or near the spare wheel well.",
+     "- Charge-port flap area — worth a look on the newer EVs; some makers put service information labels there.",
+     "- The car's own screens and app — several brands bury vehicle information, including exterior colour designation, in the service or \"my car\" menus of the infotainment system and the owner's app.",
+     "- The VIN itself — your paint supplier or the brand's parts channel can often decode the factory colour from the VIN when the label is missing.",
+     "Photograph the label before you start. If there are two codes, one is usually the body colour and the other a trim or roof colour — two-tone roofs are common on these models, and spraying the roof colour on a door is an expensive lesson."
+    ]
+   },
+   {
+    "h": "Why the standard formula is only a starting point",
+    "paras": [
+     "Even with the right code, the car in front of you is not the car the formula was written for. Sun and washing fade the horizontal panels first; a previous repair may already sit under yours; and the factory runs production tolerances, so two cars with the same code are not always the same colour.",
+     "So the workflow is fixed and non-negotiable on these jobs:",
+     "1. Mix a small amount of the standard formula.",
+     "2. Spray a test card exactly the way you will spray the car — same ground coat, same number of effect coats, same clear, tinted clear too if the construction uses one. A card sprayed differently proves nothing.",
+     "3. Let it dry fully. Colour and flop both shift as the film dries and the clear goes on.",
+     "4. Hold the card against the panel next to the repair, in daylight, and read it at three angles: face, 45 degrees, near-grazing. You are matching the adjacent panel as it is today, not the car as it left the factory.",
+     "5. Adjust in small steps, and re-card after every change. Two cards is normal. Four is cheaper than one respray.",
+     "If the face matches but the flop is too dark, the problem is usually flake orientation or effect-coat build — technique, or a coarser/finer effect pigment, not more colour. If the face itself is off in hue, the formula changes: small, recorded tinting additions are the only way to repeat the result on the next panel."
+    ]
+   },
+   {
+    "h": "Matte and satin: a different rulebook",
+    "paras": [
+     "Everything your hands want to do to a normal finish is wrong on matte.",
+     "- No polishing. A polished patch on a matte panel is a shiny patch forever; there is no blending gloss back down. Dirt nibs you would polish out of clear cannot be polished out of matte — live with it, or re-do the panel.",
+     "- Gloss level is part of the colour. Matte clears come in different sheen levels, and the wrong sheen reads as the wrong colour even if the base is perfect. Test-card the exact matte clear you will use, compare sheen beside the adjacent panel in daylight, and judge the card properly dry — sheen shifts as the film cures.",
+     "- Full-panel logic. Because sheen cannot be blended locally the way gloss can, matte repairs push you toward spraying the whole panel, edge to edge, in one even application. Wetness differences become sheen differences, so distance and overlap must be metronome-steady.",
+     "- Cleaning is part of the finish. Matte shows grease and wax contamination as shiny marks. Degrease perfectly before spraying, and warn the owner that wax and standard wash chemicals will change the finish over time."
+    ]
+   },
+   {
+    "h": "Tinted clear: one more layer to control",
+    "paras": [
+     "A tinted clear carries a small amount of transparent colour in the clear coat itself — it deepens the colour, shifts it warmer or cooler, and is a favourite trick for rich reds, blues and greens on these brands. Respect two facts: the tint builds with film thickness, so two heavy coats are darker than three light ones; and it cannot be sanded back to correct it.",
+     "Spray the test card with the exact number of tinted-clear coats you plan for the car, at your real gun settings. On the car, keep coat count and overlap identical across the repair and the blend area, or the blend shows as a colour step exactly where the tinted clear stops. Carry it to the panel edge or into a full blend — a hard stop mid-panel will show."
+    ]
+   },
+   {
+    "h": "Setting expectations before you spray",
+    "paras": [
+     "The honest conversation happens before the mixing, not after delivery. Tell the owner three things in plain language: the colour is a multi-stage construction and matching it is test-card work, which takes the time it takes; on matte, small marks cannot be polished away the way they can on a gloss car, so the standard is \"even and clean\", not \"buffed to a mirror\"; and on a faded or previously repaired car you are matching the panel next to the repair, which is the best any shop can do. Owners accept almost all of this when they hear it first. They accept none of it as an excuse at hand-over.",
+     "Then do the job the way you said you would: code photographed, card sprayed and kept with the job file, adjustments written down. The card and the notes are the difference between a shop that can repeat its result and one that starts from zero on the next identical car."
+    ]
+   }
   ],
-  "cover": "/media/news/post-08.jpg",
-  "title": "New Chinese Car Colours: BYD, Chery, Jaecoo — the formulas are already here",
-  "titleZh": "中国新车的新颜色"
+  "cover": "/media/news/post-08.jpg"
  },
  {
   "n": 9,
   "slug": "pearl-metallic-flop",
+  "title": "Pearl and Metallic Flop: Why It Matches Head-On and Fails at 45 Degrees",
+  "titleZh": "珍珠与银粉的侧面色（Flop）：为什么正面一样、斜着看就露馅",
   "points": [
-   "Flop is normal — mismatch is not",
-   "Spray the test panel like the car",
-   "Effect coats: lighter, further, even"
+   "Face is the colour head-on; flop is the colour at an angle — you must match both, and they fail for different reasons",
+   "Flop is controlled by flake size, flake orientation and effect-coat build — most flop faults are technique, not formula",
+   "Judge the spray-out card at three angles in daylight, before clear, or you are judging a guess"
   ],
-  "paras": [
-   "In the booth it matches. In the car park, the face is right and the side is wrong. Sound familiar?",
-   "Flop is the colour shift you see as the viewing angle changes: metallic and pearl flakes reflect light directionally, so the face tone and side tone differ. That part is normal — a colour only truly \"matches\" when face AND side tones both match the car. The catch is that your booth check only shows you one of those angles.",
-   "Where mismatches come from:\n1. Spraying the test panel differently from the car — distance and coat count change flake orientation, so the panel lies to you.\n2. Heavy wet coats — flakes sink and flatten, side tone goes dark and muddy.\n3. Dry effect coats done unevenly — the final light \"drop coat\" sets the flop; keep it even and at the TDS pressure.",
-   "This is why our pearl formulas specify coat counts and the drop-coat step — 22,900+ colours, each with its spraying notes, so the match survives the walk-around, not just the booth check.",
-   "Which pearl colour gives your shop the hardest time?"
+  "sections": [
+   {
+    "h": "The complaint you have already heard",
+    "paras": [
+     "The owner picks up the car in the evening, under your workshop lights, and he is happy. Next morning he rings you: in the sun, at the petrol station, the repaired door is a different colour from the wing. You stand in front of it and it looks fine. Then you crouch, step to the side, and there it is — the door goes dark and grey where the wing stays bright. The face matched. The flop did not.",
+     "Face and flop are two different colours produced by one film of paint, and they respond to different things. Understand what builds each one and a failing card tells you whether to change technique, gun settings, or the formula — instead of tinting blindly and making both angles worse."
+    ]
+   },
+   {
+    "h": "What face and flop actually are",
+    "paras": [
+     "A metallic or pearl basecoat is full of tiny flat flakes — aluminium platelets in a metallic, coated mica in a pearl. Each flake is a small mirror. Look head-on (the face) and you see light reflected straight back off flakes lying flat facing you, mixed with light from the pigments. The face is bright, and it is where the hue mostly lives.",
+     "Walk to the side and look along the panel at a shallow angle (the flop). Now the flat flakes reflect light away from your eye, like a mirror tilted the wrong way. You see far less flake reflection and far more pigment underneath, so the flop is darker, and often slightly different in hue. The difference between face and flop is called travel. Silver travels a lot; a fine champagne gold travels less; a coarse metallic travels dramatically.",
+     "Two things set the travel: flake size and flake orientation. Coarse flakes give strong sparkle, a bright face and a dark, contrasting flop. Fine flakes give a smooth, satin face and a flop closer to the face. Orientation is how flat the flakes lie: flat and parallel, they act like a sheet of mirrors — bright face, dark flop. Standing at random angles, they scatter light everywhere — face duller and greyer, flop lighter and milkier. Nearly everything you do with the gun changes orientation."
+    ]
+   },
+   {
+    "h": "Why a repair matches head-on and fails at 45 degrees",
+    "paras": [
+     "Your repair and the factory panel can share the same formula and still travel differently, because travel is built during spraying, not in the tin. The factory sprayed under robot-controlled distance, speed and film thickness; you spray by hand, and every variable you change re-arranges the flakes.",
+     "Spray wetter, closer, or slower, and the flakes have time and solvent to sink, float and settle, ending up random and drowned: face darkens, flop goes muddy. Spray drier, from further away, and droplets arrive half-dry; the flakes freeze where they land in a flatter, more uniform layer: face brightens, flop sharpens."
+    ]
+   },
+   {
+    "h": "Reading a spray-out card at three angles",
+    "paras": [
+     "Never judge an effect colour from the tin, a chip, or one angle. Spray the card exactly as you will spray the job — same coats, settings and final effect coat — let it dry, clear it if the job gets clear, then read it in daylight against the panel next to the repair:",
+     "1. Face (about 90°): card flat against the panel, look straight at it. This judges hue and lightness.",
+     "2. 45 degrees: the angle owners see walking up to the car, and where most mismatches live.",
+     "3. Near-grazing (almost along the surface): the true flop — how dark it goes, and whether its hue leans grey, brown, blue or green against the panel.",
+     "Read lightness first, then hue, at each angle separately. A card can be right for lightness and wrong for hue at the flop only — that combination is information, not failure. It tells you which lever to pull."
+    ]
+   },
+   {
+    "h": "Adjusting the flop: your four levers",
+    "paras": [
+     "Lever 1 — Flake size in the formula. Flop too dark and contrasty with a coarse sparkle: the pigment is too coarse. Colour flat, flop too close to the face: too fine. This is a formula change — swap toward the finer or coarser variant. No technique imitates a different flake size.",
+     "Lever 2 — Pearl ratio. Adding pearl strengthens the effect and usually lightens and brightens the flop; too much makes the flop milky and pushes the face pale. Work in small steps — a few percent at a time — and re-card after each one.",
+     "Lever 3 — The drop coat (effect coat). Your strongest technique lever. After your coverage coats have flashed, finish with one light, even drop coat: distance out to 25–30 cm, inlet pressure dropped slightly (around 1.5–1.8 bar on an HVLP), gun speed up — a thin mist that lands almost dry. The flakes in this last layer set flat and uniform, and this layer is what the eye mostly reads. A drop coat missing, or sprayed wet, is the number one cause of flop mismatch on otherwise correct colours.",
+     "Lever 4 — Reducer speed. A slower reducer keeps the film open longer: flakes orient flatter, but can float and mottle on large panels. A faster reducer freezes flakes sooner — safer against mottling when cool, but it can leave the face gritty and the flop weak. Match reducer to temperature and panel size, identical between card and car, or the card is lying to you."
+    ]
+   },
+   {
+    "h": "Why spraying wetter darkens the flop",
+    "paras": [
+     "\"Just give it another wet coat\" is the instinct that ruins effect colours. In a wet, heavy film, three things happen at once: the flakes are carried deeper, so more sit under pigment and reflect less; the extra solvent keeps the film moving, so flakes tilt and cluster instead of lying flat; and the thicker film makes light pass through more pigment before and after reflecting. All three push the same way: face a little darker, flop a lot darker and dirtier. So if your card's flop is too dark, your next move is almost never \"more paint\" — it is a drier final coat, more distance, or a coarser flake, in that order."
+    ]
+   },
+   {
+    "h": "Colour-specific traps, and the last check before clear",
+    "paras": [
+     "Silver. The highest-travel colour you will meet, and the least forgiving. It shows every orientation fault as a visible patch, and its flop goes grey-blue when flakes are disoriented. Spray it dry and even, full drop coat, blend wide — a silver edge repair sprayed wet is a respray waiting to happen.",
+     "Champagne and light golds. Fine flakes, warm flop, and a trap: the flop leans brown and dirty from wet application, which the owner reads as \"a different colour\" even when the face is perfect. Keep coats thin and count them — one extra coat visibly deepens the flop.",
+     "White pearl (three-stage). Ground coat, pearl coat, clear — and the pearl coat count *is* the colour. One too many: creamy and yellow at the face, milky flop. One too few: flat and grey beside the factory panel. Spray a card with one, two and three pearl coats side by side, pick the count in daylight, then reproduce it exactly on the car.",
+     "And the decision rule: if the face is wrong in hue or lightness on a properly dried, cleared card, the formula is wrong — adjust the colour. If the face is right and only the flop is off, start with technique — drop coat, distance, pressure, reducer, coat count — and change flake size or pearl ratio only when technique has been held constant on the card and the flop still will not come. Tinting pigments to fix a flop problem corrupts the face you already had right, and you end up chasing both angles in circles.",
+     "Clear coat deepens everything: it darkens the face slightly and makes flop faults more visible, not less. So the decision point is before the clear goes on. Take the dried card and the panel into real daylight and read the three angles one final time. Booth lights are kind; daylight is honest, and it is the light the owner will judge you in. Fix a bad flop at basecoat stage, where it costs a coat of paint — after clear, it costs a day of your life."
+    ]
+   }
   ],
-  "cover": "/media/news/post-09.jpg",
-  "title": "Pearl & Metallic Flop: Face bright, side dark — that's flop, control it",
-  "titleZh": "珍珠与金属漆的翻色"
+  "cover": "/media/news/post-09.jpg"
  },
  {
   "n": 10,
   "slug": "sanding-marks",
+  "title": "Sanding Marks Showing Through: Why Scratches Come Back After Painting, and How to Stop Them",
+  "titleZh": "砂纸痕为什么会透出来 — 砂痕的成因、砂纸阶梯与返修办法",
   "points": [
-   "Primer shrinks back into scratches",
-   "Step your grits — never skip",
-   "Guide coat shows what eyes miss"
+   "Sanding marks are almost never the topcoat's fault: they are coarse scratches buried too early, swollen back open by solvent",
+   "Never skip a step on the grit ladder — each grit exists to erase the scratches of the one before it",
+   "Guide coat and a bare hand tell you the truth that your eyes under booth light will not"
   ],
-  "paras": [
-   "The panel was perfect when it left your booth. Under the petrol-station lights, scratches appear that nobody sanded there. Where did they come from?",
-   "Sanding marks telegraphing through the finish is usually primer sinkage: the primer surfacer fills the scratch, then shrinks back into it as it cures, printing the scratch through every layer above. The cruel part: you only see it after the clear, when the evidence was buried hours earlier.",
-   "Prevention:\n1. Step your grits properly — jumping from 240 straight to fine paper leaves deep valleys that fine paper can't remove. Each step must erase the previous step's scratches.\n2. Let primer cure fully before final sanding — sanding a still-shrinking primer is drawing a map of future scratches.\n3. Use a guide coat — a dusting of contrasting colour shows every remaining scratch and low spot before paint hides the evidence.",
-   "A high-build primer that fills honestly and shrinks little is half the battle — ours is built for exactly that, with full sanding schedules on the TDS.",
-   "What's your grit sequence before primer?"
+  "sections": [
+   {
+    "h": "The Job That Looked Perfect Yesterday",
+    "paras": [
+     "You know this one. The car left the booth looking flat and glossy, the repair invisible. Then — sometimes the next morning, sometimes a week later when the owner washes it — fine lines appear in the repaired area, following the exact pattern of somebody's sanding strokes. Sometimes you can even see the shape of the filler repair ghosting through, an outline like a map under the clear. The owner doesn't know the words for it, but he can see it, and now you are explaining yourself.",
+     "Those lines are sanding marks that were always there — buried under primer and paint, and then they came back. Understanding why they come back is the whole game, because once you understand the mechanism, you stop blaming the paint and start fixing the process that creates them."
+    ]
+   },
+   {
+    "h": "Why Scratches Come Back: The Mechanism",
+    "paras": [
+     "A scratch is a groove. Sanding filler with a coarse grit — say P80 or P120 — cuts grooves into the surface, and every finer grit that follows has one job: replace those grooves with shallower ones, until they are too fine for the eye and too shallow to matter. Marks showing through means that chain was broken somewhere. It happens in four ways:",
+     "1. The scratch was buried, not removed. Primer surfacer sprayed over too-coarse scratches flows into the grooves and looks smooth wet. Then it cures and shrinks — all 2K products shrink as they crosslink and lose solvent — down into the grooves, faithfully reproducing them on the surface. You sanded the primer flat, but the flatness was temporary.",
+     "2. Solvent swells the scratch edges. Basecoat solvents soften the material at the bottom and edges of a buried scratch. The edges swell, the scratch effectively opens up, and as the solvent leaves it settles back into the groove shape. This is why marks often appear only after the colour goes on, on a panel that looked perfect in primer.",
+     "3. Filler shrinks into its own scratches. Polyester filler keeps shrinking slowly for hours after it feels hard. Finish it too early, prime over it too early, or finish it too coarse, and the filler pulls down into its own sanding grooves as it settles — taking everything above it down with it.",
+     "4. You sanded through. On an edge or high spot, primer gets sanded through to filler, or filler to metal. The exposed layer drinks solvent differently, the boundary swells unevenly, and the repair outline appears — the \"map\" under the paint.",
+     "Notice what all four have in common: the problem is created hours before the colour is sprayed, and no gun technique fixes it."
+    ]
+   },
+   {
+    "h": "The Grit Ladder: Every Stage, No Skips",
+    "paras": [
+     "The ladder exists because each grit can only remove the scratches of the grit roughly one step coarser. Skip a step and the fine paper polishes the tops of deep grooves without ever reaching their bottoms — the surface looks sanded, and the grooves are still there.",
+     "Filler stage. Shape with P80–P120. Then refine with P180, then P240. Never prime over filler finished coarser than P240; P180 scratches under primer are the single most common cause of marks coming back. On large flat areas use a long block and cross-hatch strokes — a DA alone leaves its own pattern of arcs that loves to reappear.",
+     "Primer surfacer stage. The primer needs enough film build to fill P240 scratches — real coats, usually 2–3, not a dusting. Then it must cure fully before you touch it with paper: at 20 °C that is typically 3–4 hours air dry, or follow the product's bake/IR schedule. Sanding uncured primer is a trap: it sands beautifully flat because it is still soft, then it finishes shrinking after you have painted, and takes your flat surface down into every scratch with it.",
+     "Final prep. Block the cured primer with P320–P400 dry, then finish at P500 dry (or P600–P800 wet) under basecoat. Solid colours forgive P400 dry; metallics and pearls do not — under a metallic, stop at P500 dry or P800 wet, because the flake settles into scratches and outlines them in the light. What belongs under basecoat is a uniform field of fine, even scratches — nothing coarser anywhere, including the spots you \"just touched up quickly\" with a piece of coarse paper.",
+     "Between every stage, clean. Blow off and wipe down before going finer. One grain of P80 grit carried under your P240 paper cuts a random deep groove across the whole panel — the famous stray scratch that appears from nowhere. Change wet-sanding water often for the same reason."
+    ]
+   },
+   {
+    "h": "Guide Coat: Stop Guessing",
+    "paras": [
+     "Your eyes lie to you under booth light, especially on grey primer, which hides everything. A guide coat — a light mist of dry powder or a dusting of cheap black spray — settles into every scratch and low spot. Sand with the block: where the guide coat disappears, the surface is level; where it remains, a groove is still holding a scratch. Keep sanding until it is gone everywhere — not mostly gone, gone. This ten-second step replaces all the squinting and hoping.",
+     "Feel is the second check. Run a bare palm flat over the area, slowly — a palm reads ridges and steps far better than eyes read grey primer. The old glove trick works too: a thin cotton glove or a plastic bag over your hand removes skin friction and makes every ripple and scratch edge stand out. If your hand finds it, the owner's eyes will find it in sunlight."
+    ]
+   },
+   {
+    "h": "Diagnosing: Filler Stage or Prep Stage?",
+    "paras": [
+     "When marks come back, read them first:",
+     "- Long, straight, directional lines across the whole repair, visible in primer too — coarse filler scratches (P80/P120) that were never refined out. Filler stage.",
+     "- Fine lines that only appeared after colour or clear, following your final sanding pattern — final prep too coarse for the colour, or primer sanded before it cured and shrank afterwards. Prep stage.- The outline of the repair itself, a ring or a map edge — sand-through at the feather edge, or filler shrinkage pulling the whole patch down. Look at the edge, not the middle.",
+     "- A single random deep line among fine ones — a carried grit grain or torn paper edge. A housekeeping problem, not a system problem.",
+     "The diagnosis decides the fix."
+    ]
+   },
+   {
+    "h": "The Fix: Re-Prime and Block, or Strip",
+    "paras": [
+     "If the marks are in the primer/filler structure — most cases — there is no shortcut: let the paint cure fully, sand the area back flat with P320–P400 on a block until the marks are genuinely gone (guide coat again — verify, don't hope), re-apply primer surfacer with proper build, let it cure completely this time, and work back up the ladder properly. More colour over visible marks never hides them; each new layer of solvent re-opens them.",
+     "If the same area has come back twice, or the outline is from deep filler shrinkage, strip the repair back to a sound layer and rebuild it — filler, cure time, ladder, primer, cure time. A second failure on the same panel costs more than stripping ever will.",
+     "If the marks are only in the clear — very fine, from the final polishing or a too-coarse denib — that is the one case you can fix on the surface: wet-sand P2000 and re-polish. But be honest about which layer you are looking at before choosing the easy option."
+    ]
+   },
+   {
+    "h": "Prevention: The Discipline That Costs Nothing",
+    "paras": [
+     "Everything above reduces to four habits. Never skip a grit step, no matter how late the job is running — the step you skip is the scratch that comes back. Give filler and primer their full cure time before sanding; \"dry to touch\" is not cured. Guide-coat every primer stage and trust your palm over your eyes. And keep stages clean — fresh paper, clean water, wiped panels. None of this costs money. It only costs the patience you were going to spend on the rework anyway."
+    ]
+   }
   ],
-  "cover": "/media/news/post-10.jpg",
-  "title": "Sanding Marks: Scratches that only appear AFTER the clear",
-  "titleZh": "砂纸痕：为什么会透出底漆"
+  "cover": "/media/news/post-10.jpg"
  },
  {
   "n": 11,
   "slug": "blending",
+  "title": "Blending (Fade-Out): How to Make a Repair Edge Truly Disappear",
+  "titleZh": "过渡（驳口）怎么做才看不出来 — 站在喷房里把这件事讲透",
   "points": [
-   "Never stop colour at a hard edge",
-   "Fade with reduced pressure",
-   "Melt the edge with blender"
+   "Match the colour first, spray second: the spray-out card must be fully dry and cleared, then checked at three angles in daylight",
+   "The further out you go, the thinner, drier and faster: spread the difference over 20–30 cm and let it dissolve",
+   "Clear the whole panel nine times out of ten; a clear-coat blend is only for small repairs against the clock"
   ],
-  "paras": [
-   "The colour is 95% right — but your eye keeps catching the edge where the repair stops. How do you make that edge disappear?",
-   "When the new colour can't be perfectly matched edge-to-edge (and on older cars it rarely can), the edge is what gives the repair away. Blending spreads the difference so gradually that the eye gives up looking for it.",
-   "The method:\n1. Keep the colour small — spray the repair area only, then extend each following coat a little further, dropping pressure and arcing the gun away at the edge so paint lands as a fade, not a line.\n2. Clear the whole panel — never try to blend clear coat mid-panel without a plan; a full-panel clear keeps texture and gloss uniform.\n3. Use blending solvent on the colour edge where needed — it melts the fade edge into the old paint so polishing doesn't reveal a halo.",
-   "Blending is a skill; the right basecoat behaviour helps. Our basecoats are formulated for smooth fade-out, and distributor training covers the full method — so the repair disappears into the panel.",
-   "Do you blend, or spray the whole side?"
+  "sections": [
+   {
+    "h": "The Moment You Dread",
+    "paras": [
+     "It usually goes like this: one car, one door or one fender to repair. The colour looks fine on its own, but park the car next to the rest of itself and there is a faint ring between the repaired area and the original paint. The owner doesn't know what a blend is, but his eyes will find that edge on their own — he walks around the car at pickup, runs a finger over the panel you repaired, frowns, and your whole job is wasted. You are doing a full rework respray. Blending is the craft that protects you from that moment.",
+     "First, understand the principle, so you know what every step is defending against. That edge is not a line; it is the place where differences show up all at once. Between the new paint and the old paint, the colour is a touch off, the metallic flake is a touch coarser or finer, the pearl sparkles a touch differently, the film build is a touch thicker or thinner, the orange peel is a touch bigger or smaller — if any one of these changes suddenly at the boundary, the eye catches it. Old cars are harder still: the original paint has spent three to five years in the sun and the colour has drifted, while the paint you mixed from the factory code is the colour the car was on the day it left the plant. They were never the same colour to begin with. So the whole idea of blending comes down to one sentence: don't try to match perfectly at any single point — spread every difference out over 20 to 30 centimetres and let it dissolve gradually, so each step of change is smaller than what the eye can resolve. Then the edge does not exist."
+    ]
+   },
+   {
+    "h": "Gate One: If the Colour Is Wrong, Everything After Is Wasted",
+    "paras": [
+     "Plenty of painters have been burned here: the formula was fine, the spraying was fine, but stand back from the finished car and it is still two colours — because the colour matching was rushed.",
+     "You must spray a test card. Waving a colour chip around is not matching. Spray the mixed paint onto a spray-out card, let it flash off, lay a coat of clear over it, and wait until it is completely dry. Wet paint looks deeper and richer; only after it dries and is cleared does the colour settle into its final state. Compare against a wet card, or a card without clear, and you will get it wrong almost every time.",
+     "Check the colour under two lights. Take it into daylight first (or natural light at the shop door), then look again under the booth lights. Some colours sit perfectly under booth light and fall apart in the sun — that is metamerism: the original paint and your paint are built from different pigment combinations, so when the light spectrum changes, the difference appears. Cars are delivered in daylight, so daylight has the final say; the booth light is only a reference.",
+     "Metallics and pearls must be checked at three angles. Straight on is the face colour; at 45° you see the side tone (the flop); nearly flat against the panel is the near angle. The most common pearl complaint is \"it matches face-on, but the repaired area looks dark or yellow from the side\" — that is a wrong pearl ratio or wrong pearl grade, not your spraying. If the test card shows a wrong side tone, go back and adjust the formula honestly: a side tone that runs deep or yellow usually means too much pearl, or too coarse a grade; a side tone that looks pale and washed out means not enough pearl, or metallic that is too fine. Do not try to rescue a formula error with spraying technique — technique can fine-tune, it cannot fix a wrong direction.",
+     "With old cars, learn to meet the car where it is. If the original paint has faded badly, do not cling to the code formula — tint your paint toward the faded state. You are matching the car as it looks today, not as it looked when it left the factory. Spray two extra test cards if you have to; it is far cheaper than regretting it once the paint is on the car."
+    ]
+   },
+   {
+    "h": "Gate Two: Prep Work Decides How Long the Blend Lives",
+    "paras": [
+     "The most common after-sale problem in a blend zone is not a visible edge — it is the edge lifting and peeling a few months later. The causes are all in the prep.",
+     "Feather the filler out with P400 to P500 until there is no step at all. If the filler edge has a step, nothing you spray will hide it, and after the paint dries and shrinks, the step will show even more.",
+     "The blend zone (at least 20–30 cm out from the repair) must be completely dulled. Use P800–P1000 wet sandpaper, or a grey scuff pad with scuffing paste, and take every bit of gloss off the clear in that area until it is an even matte. Your blend colour lands on this zone; if it is not dulled, the colour is floating on a glossy surface, and after a few washes and polishes the edge starts to lift.",
+     "Edges, panel gaps and body lines that sandpaper can't reach — work them in bit by bit with the scuff pad. Peeling always starts in the corners nobody bothered to prep.",
+     "Degrease with two cloths. Wipe with one cloth dampened with degreaser, and while it is still wet, take it off with a second dry cloth — wipe without removing and you have only spread the contamination evenly. After wiping, wait for the solvent to flash off completely (at least 5 minutes, longer in cold weather) before you tack and spray. Skip this step to save time and you get a few fisheyes in the blend zone, and the rework costs you ten times the time you saved."
+    ]
+   },
+   {
+    "h": "Gate Three: Masking — This Is Where Edges Come From",
+    "paras": [
+     "Many \"blend edges\" are not a colour problem at all; they are pressed into the paint by the hard edge of masking paper.",
+     "Along the outer edge of the blend zone, always back-mask: roll the edge of the masking paper outward and tape the roll down, so the overspray drifts onto a soft edge and thins out naturally. Tape the paper edge down flat and straight, and the paint piles up against it — peel the paper off and there is your line, no matter who sprayed it.",
+     "Panel gaps and the seams of neighbouring panels: pack them with foam tape or seal them with tape first. Overspray that gets into a gap dries into a rough edge you cannot wipe off, and the owner feels it the first time he runs a hand over the car and knows the panel has been touched.",
+     "Mask wider than you think you need. Overspray travels further than you imagine, and dry spray dust settled on the neighbouring panel can only be rescued with polishing — slow, expensive work."
+    ]
+   },
+   {
+    "h": "Gate Four: Spraying — The Core of the Craft",
+    "paras": [
+     "Set the gun right first. Get this wrong and no technique will save you.",
+     "Nozzle size: 1.3–1.4 for basecoat. Open the fan fully, then back it off slightly. Test-spray on paper first: the fan should be an even oval, not heavy at the ends and not hollow in the middle. Watch the pressure gauge at the gun: for HVLP basecoat, about 2.0 bar is the pressure for normal passes; for blend passes drop to 1.5–1.8 bar. Pressure too high and the paint arrives dry, giving a coarse, rough edge; pressure too low and the metallic won't lay down properly and the colour goes dark. Choose your reducer for the temperature: slow in hot summer weather, standard or fast in winter. The blend zone fears one thing most — paint that dries the instant it lands. A dry-sprayed edge is powdery, and it will look coarse no matter what clear you put over it. Rather go one grade slower overall and give the blend time to flow out and melt in. Keep viscosity around 16–18 seconds in a Ford #4 cup (for basecoat): too thick and it won't atomise and spread; too thin and hiding suffers, you need more coats, and the edge gets harder to control.",
+     "The spraying sequence and technique:",
+     "1. The first pass covers only the repair area. Normal pressure, normal distance (15–20 cm). Just cover the filler marks and build the colour — do not reach outward. This pass is about hiding, not blending.",
+     "2. The second pass starts to reach out. Extend 5–8 cm beyond the first, drop the pressure, move the gun a little faster, and the critical part is how you end the pass: never stop dead at the edge. Roll your wrist and swing the gun away, fanning the spray out at an angle so the paint fades away like mist — the edge is faded out, not stopped. Every dead stop is a line.",
+     "3. The third pass extends another 5–8 cm, thinner, faster, lighter still. Leave proper flash-off time between passes: touch the surface lightly with the back of a finger — if it strings and feels tacky but no paint transfers, you can go again. That is usually 5–10 minutes, longer in cold weather or with a slow reducer. Spray the next pass over a wet edge and the solvent gets trapped between layers; weeks later the blend zone turns hazy and loses gloss, and the owner is back after a few car washes.",
+     "4. Metallics and pearls need one final \"dusting\" pass of their own: pull the gun back to 25–30 cm, bring the pressure up slightly, and lay down a thin, even mist so the metallic particles stand naturally and arrange themselves evenly. Never spray this pass wet — wet, the particles flop over and clump, and the edge goes dark and coarse; that is the classic way a metallic blend dies. If the pearl effect is lacking sparkle, this pass is also where you fix it — do not go back and add more full coats and pack it down.",
+     "Keep one rhythm in your head through the whole job: the further out, the thinner, the drier, the faster. You are painting a gradient, not coating a wall."
+    ]
+   },
+   {
+    "h": "Gate Five: Finishing the Clear — Two Ways to Live",
+    "paras": [
+     "Clear the whole panel — choose this nine times out of ten. Unless you are completely sure of yourself, do not blend clear in the middle of a panel. Spray the full panel and the texture and gloss are consistent everywhere; once cured and polished it is seamless, and it has the lowest rework rate of anything you can do. The extra coat of clear costs far less than a full day of rework.",
+     "A clear-coat blend is only for small repairs against the clock. Spray the clear up to the blend zone and deliberately leave the edge thin and tapered; while the clear is still wet, spray blending solvent (fade-out thinner) on the edge so the new clear melts and flows into the old surface. Three things to watch: use less blending solvent rather than more — too much washes the edge out and turns it white; do not do it below 15 °C or in high humidity, the chance of blushing and gloss loss is high; and leave it at least overnight before polishing. The next day, lightly sand the blend line with P2000, then polish the whole area to remove the last trace of a step.",
+     "Polishing timing matters too. Too early and the film is still shrinking — it looks glossy when you polish it, and days later the orange peel floats back up. Too late (past a week) and the paint is so hard that polishing is a struggle and you risk polishing through an edge. In general, 24–48 hours is the best window to work in."
+    ]
+   },
+   {
+    "h": "Gate Six: Inspection — Through the Owner's Eyes",
+    "paras": [
+     "Do not declare the job finished inside the booth. Push the car out into daylight: look at it straight on, then at 45°, then crouch down and sight along the panel — that is exactly how the owner will look at his car, and in raking light, side-tone differences and texture differences have nowhere to hide. Run your palm slowly across the blend zone: it should be flat. If you can feel a step, the filler feathering or the polishing was not finished. Anything you cannot see under booth light but that shows in daylight is almost always a side-tone problem (pearl/metallic), and one more coat will not fix it — you have to go back and re-match the colour. Do not hand the car over on hope; the owner will be back on the first sunny day."
+    ]
+   },
+   {
+    "h": "Finally: When Not to Blend at All",
+    "paras": [
+     "Your living depends on your reputation, so say the hard things up front: if the neighbouring panels have already changed colour themselves, if the car has been resprayed in a different colour before, if a three-stage pearl is damaged over a large area, or if the original paint has gone chalky — a blend in these cases is only ever a compromise. Spraying the whole panel, or bringing the adjacent panel in as well, gets it right in one go. Saying the ugly part first is professionalism; being called back after delivery is what destroys a name."
+    ]
+   }
   ],
-  "cover": "/media/news/post-11.jpg",
-  "title": "Blending: Hide the repair inside the panel, not at its edge",
-  "titleZh": "驳口：局部修补怎么过渡才看不出来"
+  "cover": "/media/news/post-11.jpg"
  },
  {
   "n": 12,
   "slug": "dust-and-polishing",
+  "title": "Dust Nibs and Polishing: Where the Dirt Really Comes From, and How to Finish Clean",
+  "titleZh": "灰尘颗粒与抛光 — 灰从哪来、怎么防、怎么磨抛收尾",
   "points": [
-   "Let the clear cure before you touch it",
-   "Denib with 1500–2000 on a block",
-   "Two-step polish brings the gloss home"
+   "Most dust in your paint was already in the booth, on the car, or on you — it rarely falls from the sky",
+   "A nib in basecoat and a nib in clear are two different problems with two different fixes",
+   "Polishing is controlled sanding: small area, fine steps, and never lean on an edge"
   ],
-  "paras": [
-   "The job is done, the car is clean — and your fingertip finds one dust nib. Every painter knows that feeling.",
-   "Even the best booth lets a few dust nibs through. One nib doesn't make it a bad job — how you remove it is the difference between an invisible fix and a hollow sanded into the gloss. The craft:",
-   "1. Wait for full cure — denibbing a soft clear tears the film and leaves a crater far worse than the nib. Check the TDS cure time for your temperature.\n2. Denib flat — 1500–2000 grit on a small hard block, with water and a drop of soap. Fingertips dig; a block keeps the surface level so you don't sand a hollow into the gloss.\n3. Polish in two steps — cutting compound to erase the sanding haze, then a finishing polish to bring back full gloss. Work in small areas and check under a strong light, not the booth's flattering lamps.",
-   "The goal: the panel looks untouched, because the repair stayed smaller than a coin.",
-   "How long do you let clear cure before denibbing?"
+  "sections": [
+   {
+    "h": "The Speck That Ruins a Perfect Panel",
+    "paras": [
+     "The paint laid down beautifully. Colour even, clear like glass. Then the light catches it: a tiny raised speck, right in the middle of the door, with your name on it. One dust nib doesn't just look bad — it tells the owner exactly where to start looking for more. And polishing, the thing that is supposed to save the panel, has destroyed more good paintwork at the edges than dust ever has. Both problems are won or lost on discipline: where dust actually comes from, what to do with it at each stage, and how to denib and polish without creating a bigger job."
+    ]
+   },
+   {
+    "h": "Where Dust Actually Comes From",
+    "paras": [
+     "Painters blame \"the air,\" but if you trace nibs back, they almost always come from five places you control:",
+     "1. The booth itself. Loaded or torn intake filters stop filtering and start shedding; a dirty floor and walls hold dust that the airflow picks up the moment you start spraying. A booth that is never washed down is a dust reservoir with a fan attached.",
+     "2. The car. Wheel arches, panel gaps, door shuts, the underside of a bonnet — dust hides in every recess and your air blow-off gun either removes it before masking or delivers it into your wet paint during spraying. Dust also rides in on tyres and on the masking paper itself.",
+     "3. You. Street clothes are a fibre factory. A proper anti-static spray suit, a hood, and gloves are not uniform vanity — the painter leans over every panel, and whatever his sleeve sheds lands in the clear.",
+     "4. Tack-rag misuse. A tack rag dragged hard across a panel leaves tack residue that becomes nibs. Worse is the dry, worn-out rag that gets shaken out over the car, or the rag used on bare filler and then on the final surface, carrying grit with it.",
+     "5. The air hose. It drags across the floor, picks up everything, and then whips across the panel edge as you work. A hose that has been on the floor is a dirty rope you are pulling over wet paint."
+    ]
+   },
+   {
+    "h": "Reducing Dust Before It Lands",
+    "paras": [
+     "Prevention is a routine, not an event. Keep the booth on a schedule: filters changed on hours, not on appearance; floor hosed or mopped down and walls blown off regularly; nothing stored in the booth that doesn't belong to the job. Prepare the car as if the dust is already guilty: blow out every gap, arch and shut with the blow gun *before* masking, wash and degrease, then blow again after masking, because masking itself disturbs dust. Keep the booth doors closed and let the booth run and settle for a few minutes before the car goes in and before you start.",
+     "Tack at the right moments, with the right touch. Tack the surface lightly — rag opened fully, barely kissing the panel, no pressure — after blow-off and before the first coat, and between coats only when the flash-off has fully dried and the product allows it. Never tack a wet or tacky coat: you will drag the surface and plant fibres. Never tack bare filler or primer dust with the same rag you will use before colour. And change the rag when it stops feeling slightly tacky — a dead rag just moves dust around.",
+     "Suit up before you mix, not after. Hose discipline: keep it off the panel, feed it over your shoulder or from above where you can, and never let it slap a wet edge."
+    ]
+   },
+   {
+    "h": "A Nib in Basecoat Is Not a Nib in Clear",
+    "paras": [
+     "In basecoat: if a nib lands in the colour, do not try to pick it out with a fingernail or a blade while it is wet — you will leave a crater and a mark ten times bigger than the nib. Let the coat flash off fully, then sand the nib out flat with P800–P1000 (dry, on a small block or a nib file/sanding stone), blow off, tack lightly, and continue with your next coat. The colour stage forgives this completely because more colour is coming.",
+     "In clear: a nib in wet clear is left alone. Full stop. Anything you touch while the clear is wet becomes a smear, a run, or a fingerprint in a film you cannot repair invisibly. The clear gets denibbed after curing — that is what the next stage is for. The only exception is a large insect or fibre sitting on the surface in the first moments, lifted straight up and off with fine tweezers or a needle point without dragging — and even that is a judgement call you will regret half the time."
+    ]
+   },
+   {
+    "h": "Denibbing and Polishing Cured Clear: The Full Procedure",
+    "paras": [
+     "Work only on fully cured clear — the 24–48 hour window after baking or air drying, when the film is hard enough to sand cleanly but not yet rock-hard. Then:",
+     "1. Isolate the nib. Wet-sand with P1500 on a small hard block or a dedicated denibbing block, only on the nib itself, with water and a drop of soap. Keep the sanded spot the size of a coin. The moment you start sanding the whole panel \"to be safe,\" you have turned a two-minute fix into a full-panel polishing job with orange-peel mismatch.",
+     "2. Refine the scratch. Follow with P2000, then P3000 (disc or sheet, damp), each step slightly wider than the last, until the sanding scratch is uniform and fine. Skipping from P1500 straight to compound is why panels come back hazy: compound cannot remove a P1500 scratch, it can only round it off and hide it until the first wash.",
+     "3. Compound. Use a cutting compound on a firm foam or wool pad. Machine speed moderate — roughly 1,200–1,800 rpm on a rotary, or the middle settings on a DA polisher. Let the compound do the work: light pressure, slow passes, keep the pad flat and moving. Heavy pressure and high speed build heat, and heat in clear means haze, burn-through, or a panel that swells and dies back dull.",
+     "4. Respect the edges absolutely. Never run the pad over an edge, a swage line, or a panel corner under power — the film is thinnest there and the pad cuts fastest there. Polish *up to* edges, tape them if the panel allows, and finish the last centimetres by hand. More paint is polished through on edges in five careless seconds than in an hour of flat-panel work.",
+     "5. Refine and finish. Follow the cutting stage with a fine finishing polish on a soft pad to remove the compound's own marks. Wipe down with a clean microfibre and a panel wipe to strip polishing oils — oils fill swirls and lie to you; the panel must be judged clean."
+    ]
+   },
+   {
+    "h": "Swirls, Holograms, and the Final Inspection",
+    "paras": [
+     "Swirl marks and holograms are the polisher's own scratches: circular patterns from a rotary pad, compound residue, or a dirty pad. They hide under booth light and explode under sunlight and petrol-station lighting — exactly where the owner will see them. The fix is the finishing stage done properly: fine polish, soft pad, clean pads (a pad loaded with old compound is a scratching tool), and for dark colours a final DA pass, because a DA's random orbit leaves no directional pattern to catch the light.",
+     "Then inspect the way the customer will. Not under the booth lights — roll the car into daylight. Look along the panels at a low angle, look straight on, and check the reflections: a clean panel shows a sharp, unbroken reflection; holograms smear it, swirls spider-web it under direct sun. Run the same three-angle check you would use for colour. The owner will stand in his driveway tomorrow morning, coffee in hand, sun at an angle, and look at his car with fresh eyes. Whatever that light would show him, find it first — while the fix is still a pad and five minutes, not a respray and an apology."
+    ]
+   }
   ],
-  "cover": "/media/news/post-12.jpg",
-  "title": "Dust & Polishing: Dust nibs happen — removing them is the craft",
-  "titleZh": "尘点与抛光：清漆没干透别急着处理"
+  "cover": "/media/news/post-12.jpg"
  }
 ]
 

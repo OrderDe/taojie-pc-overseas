@@ -18,7 +18,7 @@
    {
     "h": "O que o metamerismo realmente é",
     "paras": [
-     "Toda cor que você vê é o resultado de três coisas multiplicadas: a luz que incide sobre a peça, a maneira como a tinta reflete cada comprimento de onda dessa luz (sua curva espectral) e o seu olho. Duas tintas podem ter curvas espectrais completamente diferentes — porque são feitas de pigmentos diferentes — e ainda assim produzir o mesmo sinal no seu olho sob uma determinada luz. Mude a luz, e as duas curvas diferentes são multiplicadas por um espectro diferente. O acordo desmorona. Isso é metamerismo, em uma frase: **mesma cor sob esta luz, cores diferentes sob aquela luz, porque as receitas são diferentes.**",
+     "Toda cor que você vê é o resultado de três coisas multiplicadas: a luz que incide sobre a peça, a maneira como a tinta reflete cada comprimento de onda dessa luz (sua curva espectral) e o seu olho. Duas tintas podem ter curvas espectrais completamente diferentes — porque são feitas de pigmentos diferentes — e ainda assim produzir o mesmo sinal no seu olho sob uma determinada luz. Mude a luz, e as duas curvas diferentes são multiplicadas por um espectro diferente. O acordo desmorona. Isso é metamerismo, em uma frase: mesma cor sob esta luz, cores diferentes sob aquela luz, porque as receitas são diferentes.",
      "A armadilha clássica é a substituição. A fórmula pede um corante específico e o seu acabou, ou o seu sistema de mistura usa o equivalente de outra marca. O substituto chega à mesma tonalidade sob as luzes da oficina — às vezes mais rápido do que o corante original chegaria. Mas você mudou a curva espectral da mistura inteira. O mesmo acontece quando uma cor é produzida de duas maneiras diferentes na fábrica ao longo da vida de um modelo, ou quando uma fórmula do mercado de reposição aproxima uma cor original com um conjunto de pigmentos mais barato. A tonalidade bate. A receita por baixo, não. Vermelhos e amarelos são os piores infratores: muitos pigmentos vermelhos e amarelos têm curvas espectrais agudas, cheias de picos, então dois vermelhos que concordam na luz do dia podem se separar feio sob a luz quente do fim da tarde ou sob tubos fluorescentes — um continua vermelho, o outro puxa para o marrom ou para o laranja."
     ]
    },
@@ -26,9 +26,9 @@
     "h": "Por que as luzes da sua cabine mentem para você",
     "paras": [
      "A iluminação da cabine foi projetada para enxergar defeitos, não para julgar cor. Três propriedades decidem se uma luz merece confiança para trabalho de cor:",
-     "**Temperatura de cor.** A luz do dia fica em torno de 5.500–6.500 K. Muitos tubos de oficina são de 4.000 K ou menos — visivelmente mais quentes, pobres em azul. Sob uma luz quente e pobre em azul, as diferenças na parte azul e verde do espectro simplesmente não aparecem. Duas tintas que diferem exatamente ali vão parecer idênticas.",
-     "**Índice de reprodução de cor (IRC).** Tubos fluorescentes baratos têm IRC de 70–80, o que significa que fatias inteiras do espectro estão faltando ou fracas. Um pigmento cujo caráter vive numa fatia que falta fica invisível — e o desencontro dele também. Para julgar cor, você precisa de fontes com IRC 90+.",
-     "**Ausência total de luz do dia.** Se a sua conferência do cartão de prova acontece inteiramente sob luz artificial, você testou o acerto sob exatamente um espectro: justamente aquele em que o cliente quase nunca vai ver o carro.",
+     "Temperatura de cor. A luz do dia fica em torno de 5.500–6.500 K. Muitos tubos de oficina são de 4.000 K ou menos — visivelmente mais quentes, pobres em azul. Sob uma luz quente e pobre em azul, as diferenças na parte azul e verde do espectro simplesmente não aparecem. Duas tintas que diferem exatamente ali vão parecer idênticas.",
+     "Índice de reprodução de cor (IRC). Tubos fluorescentes baratos têm IRC de 70–80, o que significa que fatias inteiras do espectro estão faltando ou fracas. Um pigmento cujo caráter vive numa fatia que falta fica invisível — e o desencontro dele também. Para julgar cor, você precisa de fontes com IRC 90+.",
+     "Ausência total de luz do dia. Se a sua conferência do cartão de prova acontece inteiramente sob luz artificial, você testou o acerto sob exatamente um espectro: justamente aquele em que o cliente quase nunca vai ver o carro.",
      "Uma lâmpada de correção de cor (uma luz de conferência de cor de verdade, em torno de 5.500–6.500 K, IRC alto) é um avanço grande em relação aos tubos da cabine e vale a pena tê-la na bancada de mistura. Mas trate-a como ferramenta de triagem, não como juiz final. Nenhuma lâmpada é o sol."
     ]
    },
@@ -36,18 +36,18 @@
     "h": "Como conferir uma cor do jeito certo",
     "paras": [
      "Incorpore isto a todo trabalho de cor, não só aos que te preocupam:",
-     "1. **Aplique o cartão do jeito certo.** Cobertura total, número correto de demãos, verniz se o trabalho leva verniz, e deixe secar por completo. Um cartão úmido ou sem verniz é uma cor diferente da peça acabada.",
-     "2. **Luz do dia primeiro.** Leve o cartão e o carro (ou a peça) para fora, ou pelo menos para a luz do dia aberta na porta — não sob a faixa fluorescente do toldo. A luz de um meio-dia nublado é, na verdade, o juiz mais neutro; o sol direto e forte pode desbotar a sua percepção, então a luz do dia na sombra é o ideal.",
-     "3. **Confira em três ângulos.** De frente, a 45° e quase rasante. O metamerismo aparece primeiro na vista de frente, mas cores metálicas e perolizadas também podem se separar no flop se o pigmento de efeito for diferente.",
-     "4. **Depois confirme sob mais duas fontes.** De volta às luzes da cabine e sob uma fonte quente (tungstênio ou LED quente, em torno de 3.000 K), se tiver uma. Um acerto que sobrevive à luz do dia, à luz da cabine e à luz quente é um acerto que você pode entregar. Um acerto que só sobrevive a uma delas é uma reclamação com data marcada.",
-     "5. **Compare com o carro, não com o catálogo de cores.** O catálogo te diz qual era a cor na fábrica. O carro te diz qual ela é hoje, depois de anos de UV. Você está acertando com o carro."
+     "1. Aplique o cartão do jeito certo. Cobertura total, número correto de demãos, verniz se o trabalho leva verniz, e deixe secar por completo. Um cartão úmido ou sem verniz é uma cor diferente da peça acabada.",
+     "2. Luz do dia primeiro. Leve o cartão e o carro (ou a peça) para fora, ou pelo menos para a luz do dia aberta na porta — não sob a faixa fluorescente do toldo. A luz de um meio-dia nublado é, na verdade, o juiz mais neutro; o sol direto e forte pode desbotar a sua percepção, então a luz do dia na sombra é o ideal.",
+     "3. Confira em três ângulos. De frente, a 45° e quase rasante. O metamerismo aparece primeiro na vista de frente, mas cores metálicas e perolizadas também podem se separar no flop se o pigmento de efeito for diferente.",
+     "4. Depois confirme sob mais duas fontes. De volta às luzes da cabine e sob uma fonte quente (tungstênio ou LED quente, em torno de 3.000 K), se tiver uma. Um acerto que sobrevive à luz do dia, à luz da cabine e à luz quente é um acerto que você pode entregar. Um acerto que só sobrevive a uma delas é uma reclamação com data marcada.",
+     "5. Compare com o carro, não com o catálogo de cores. O catálogo te diz qual era a cor na fábrica. O carro te diz qual ela é hoje, depois de anos de UV. Você está acertando com o carro."
     ]
    },
    {
     "h": "Quando uma fórmula apresenta metamerismo: corrija a receita, não a tonalidade",
     "paras": [
      "É aqui que a maioria dos pintores erra, porque todo instinto diz \"ajusta a cor\". Se um cartão de prova bate na cabine e falha na luz do dia, a tonalidade — sob aquela única luz — já está certa. Adicionar um toque disto ou daquilo para correr atrás da aparência na luz do dia vai consertar a luz do dia e quebrar o acerto na cabine, ou consertar os dois e quebrá-lo sob a iluminação da rua. Você está deslizando o desencontro de um lado para o outro, não removendo-o.",
-     "A correção de verdade é mudar **quais corantes constroem a cor**, para que a curva espectral da sua mistura se aproxime da curva espectral da tinta original:",
+     "A correção de verdade é mudar quais corantes constroem a cor, para que a curva espectral da sua mistura se aproxime da curva espectral da tinta original:",
      "1. Identifique a direção da separação. Na luz do dia, a sua mistura puxa para o verde, para o vermelho, fica mais suja ou mais limpa do que a peça? Isso te diz qual família de pigmento está se comportando diferente.",
      "2. Olhe a fórmula e encontre o corante mais provavelmente responsável — muitas vezes um substituto, um \"equivalente próximo\", ou um pigmento forte fazendo sozinho um trabalho que deveria ser de uma combinação.",
      "3. Refaça a mistura usando o corante original especificado, ou divida o trabalho entre dois corantes cuja curva combinada seja mais suave, e faça um novo cartão de prova.",
@@ -58,7 +58,7 @@
    {
     "h": "A conversa com o dono",
     "paras": [
-     "Quando um acerto perfeito sob todas as luzes realmente não é possível — um carro velho, desbotado, já reparado antes, num vermelho difícil, por exemplo — diga isso antes de pintar, não depois que ele perceber. Os donos aceitam limitações das quais foram avisados; não aceitam surpresas. Mantenha a explicação simples e física: \"Esta cor foi feita com uma combinação de pigmentos que muda de caráter entre a luz do dia e a luz artificial. Vou acertá-la para a luz do dia, que é onde você vai ver o carro — sob as luzes da garagem à noite, ela pode parecer discretamente diferente. Isso é uma propriedade da própria cor, não do reparo.\" E então faça exatamente isso: **quando for preciso escolher uma luz para estar certo, escolha a luz do dia.** Os carros são entregues, dirigidos e julgados na luz do dia. Um acerto perfeito na sua cabine e errado no sol está ao contrário, sempre."
+     "Quando um acerto perfeito sob todas as luzes realmente não é possível — um carro velho, desbotado, já reparado antes, num vermelho difícil, por exemplo — diga isso antes de pintar, não depois que ele perceber. Os donos aceitam limitações das quais foram avisados; não aceitam surpresas. Mantenha a explicação simples e física: \"Esta cor foi feita com uma combinação de pigmentos que muda de caráter entre a luz do dia e a luz artificial. Vou acertá-la para a luz do dia, que é onde você vai ver o carro — sob as luzes da garagem à noite, ela pode parecer discretamente diferente. Isso é uma propriedade da própria cor, não do reparo.\" E então faça exatamente isso: quando for preciso escolher uma luz para estar certo, escolha a luz do dia. Os carros são entregues, dirigidos e julgados na luz do dia. Um acerto perfeito na sua cabine e errado no sol está ao contrário, sempre."
     ]
    }
   ]
@@ -81,25 +81,25 @@
    {
     "h": "O que a casca de laranja realmente é",
     "paras": [
-     "A tinta fresca chega à peça como gotículas que se sobrepõem. Por alguns segundos, o filme está líquido o bastante para que a tensão superficial junte essas gotículas numa camada única e nivelada. Qualquer coisa que encurte essa janela líquida — ou que torne a tinta grossa demais para se mover no tempo que ela tem — congela o padrão das gotículas no lugar. Esse padrão congelado é a casca de laranja. Portanto, toda causa de casca de laranja é uma de duas coisas: **a tinta chegou seca demais, ou estava viscosa demais para fluir.** Tenha essas duas famílias em mente e o diagnóstico fica simples.",
+     "A tinta fresca chega à peça como gotículas que se sobrepõem. Por alguns segundos, o filme está líquido o bastante para que a tensão superficial junte essas gotículas numa camada única e nivelada. Qualquer coisa que encurte essa janela líquida — ou que torne a tinta grossa demais para se mover no tempo que ela tem — congela o padrão das gotículas no lugar. Esse padrão congelado é a casca de laranja. Portanto, toda causa de casca de laranja é uma de duas coisas: a tinta chegou seca demais, ou estava viscosa demais para fluir. Tenha essas duas famílias em mente e o diagnóstico fica simples.",
      "Os culpados de sempre, na ordem em que realmente acontecem nas oficinas de verdade:",
-     "**Viscosidade alta demais.** Tinta misturada grossa, ou misturada certa e depois deixada parada enquanto o solvente evaporava no copo. Um verniz 2K que deveria ser aplicado a aproximadamente 18–22 segundos (copo DIN 4 a 20 °C) e é aplicado a 26 segundos não consegue fluir — chega como textura.",
-     "**Diluente rápido demais para a temperatura.** Num dia de 30 °C com diluente rápido, o solvente some antes de as gotículas se fundirem. A graduação do diluente deve seguir a temperatura da peça, não o calendário nem o hábito.",
-     "**Pistola longe demais.** A 25–30 cm em vez de 15–20 cm, as gotículas perdem solvente em voo e chegam meio secas. Essa é a causa mais comum de todas, especialmente em peças grandes, onde a pistola vai se afastando.",
-     "**Pressão alta demais.** Pressão de atomização excessiva expulsa o solvente das gotículas em voo e rebate material da peça — chegada seca de novo.",
-     "**Demãos secas ou finas demais.** Uma demão empoeirada que deveria ter sido uma demão fluida nunca constrói um filme líquido.",
-     "**Temperatura da peça errada.** Uma peça cozinhando no sol ou ainda quente do ciclo da cabine faz a tinta secar ao contato; uma peça fria no inverno engrossa a tinta quando ela chega.",
-     "**Especificidades do verniz.** O verniz é onde a casca mais aparece, porque é a camada que a luz lê. Vernizes de alto sólidos são mais viscosos por projeto e menos tolerantes: precisam do diluente correto, da demão molhada completa e dos tempos de evaporação especificados. Esticar o verniz com diluente extra para ele \"fluir melhor\" troca casca de laranja por perda de brilho e fosqueamento mais tarde."
+     "Viscosidade alta demais. Tinta misturada grossa, ou misturada certa e depois deixada parada enquanto o solvente evaporava no copo. Um verniz 2K que deveria ser aplicado a aproximadamente 18–22 segundos (copo DIN 4 a 20 °C) e é aplicado a 26 segundos não consegue fluir — chega como textura.",
+     "Diluente rápido demais para a temperatura. Num dia de 30 °C com diluente rápido, o solvente some antes de as gotículas se fundirem. A graduação do diluente deve seguir a temperatura da peça, não o calendário nem o hábito.",
+     "Pistola longe demais. A 25–30 cm em vez de 15–20 cm, as gotículas perdem solvente em voo e chegam meio secas. Essa é a causa mais comum de todas, especialmente em peças grandes, onde a pistola vai se afastando.",
+     "Pressão alta demais. Pressão de atomização excessiva expulsa o solvente das gotículas em voo e rebate material da peça — chegada seca de novo.",
+     "Demãos secas ou finas demais. Uma demão empoeirada que deveria ter sido uma demão fluida nunca constrói um filme líquido.",
+     "Temperatura da peça errada. Uma peça cozinhando no sol ou ainda quente do ciclo da cabine faz a tinta secar ao contato; uma peça fria no inverno engrossa a tinta quando ela chega.",
+     "Especificidades do verniz. O verniz é onde a casca mais aparece, porque é a camada que a luz lê. Vernizes de alto sólidos são mais viscosos por projeto e menos tolerantes: precisam do diluente correto, da demão molhada completa e dos tempos de evaporação especificados. Esticar o verniz com diluente extra para ele \"fluir melhor\" troca casca de laranja por perda de brilho e fosqueamento mais tarde."
     ]
    },
    {
     "h": "Lendo a casca: fina versus grossa",
     "paras": [
      "Antes de mudar qualquer coisa, olhe o que você tem, de preferência sob luz rasante:",
-     "**Casca fina, apertada e uniforme** — covinhas pequenas e próximas, como a casca de um limão. Isso é problema de fluidez: viscosidade um pouco alta, diluente um pouco rápido, ou filme um pouco fino. A tinta quase nivelou. Correções pequenas resolvem.",
-     "**Casca grossa e aberta** — calombos grandes, profundos e bem espaçados, às vezes quase secos e ásperos ao toque. Isso é tinta chegando morta: pistola longe demais, pressão alta demais, diluente rápido demais para o calor, ou peça quente o bastante para secar a tinta na chegada.",
-     "**Casca só nas peças horizontais** geralmente significa distância da pistola — você segura a pistola mais longe de um teto ou capô do que de uma porta.",
-     "**Casca que piora ao longo do serviço** aponta para o copo: a tinta engrossando conforme o solvente evapora, ou a temperatura da cabine subindo durante o ciclo.",
+     "Casca fina, apertada e uniforme — covinhas pequenas e próximas, como a casca de um limão. Isso é problema de fluidez: viscosidade um pouco alta, diluente um pouco rápido, ou filme um pouco fino. A tinta quase nivelou. Correções pequenas resolvem.",
+     "Casca grossa e aberta — calombos grandes, profundos e bem espaçados, às vezes quase secos e ásperos ao toque. Isso é tinta chegando morta: pistola longe demais, pressão alta demais, diluente rápido demais para o calor, ou peça quente o bastante para secar a tinta na chegada.",
+     "Casca só nas peças horizontais geralmente significa distância da pistola — você segura a pistola mais longe de um teto ou capô do que de uma porta.",
+     "Casca que piora ao longo do serviço aponta para o copo: a tinta engrossando conforme o solvente evapora, ou a temperatura da cabine subindo durante o ciclo.",
      "Combine a correção com a leitura. Afinar a regulagem de um conjunto que produz casca grossa não vai salvá-lo, e reconstruir toda a regulagem da pistola por causa de uma viscosidade de casca fina desperdiça uma manhã."
     ]
    },
@@ -108,11 +108,11 @@
     "paras": [
      "Se você pegar uma casca pesada enquanto a tinta ainda está na janela de repintura, a correção honesta é outra demão aplicada do jeito certo — viscosidade correta, diluente correto, distância correta — sobre o filme já evaporado. Uma demão mais molhada e bem regulada consegue renivelar a superfície. Não tente enterrar casca ruim sob verniz extra; o verniz segue a superfície que está embaixo e a transmite para cima.",
      "Depois de curada, a casca é removida mecanicamente, e o procedimento é uma sequência controlada, não \"lixa até ficar liso e pule\":",
-     "1. **Confirme que você tem filme para gastar.** O verniz de produção tem aproximadamente 40–60 µm no total. Lixar a casca pode remover 10–20 µm. Numa repintura desconhecida, meça primeiro; em tinta fina ou original, nivelar por completo pode significar polir até atravessar no ano que vem.",
-     "2. **Lixe com água usando P1500** num taco rígido para cortar os picos da textura — o taco cavalga os picos e deixa os vales, que é exatamente o que você quer. Trabalhe até a superfície ficar uniformemente fosca, sem nenhum ponto brilhante; pontos brilhantes são vales não nivelados.",
-     "3. **Refine com P2000 e depois P3000** (úmido, numa esponja macia) para remover os riscos do P1500. Pular etapas não economiza tempo — a politriz paga por cada risco que você deixar.",
-     "4. **Pula em etapas**: massa de corte numa boina firme para restaurar o brilho, depois um lustrador de acabamento numa boina macia. Confira sob luz rasante, não sob a luz da cabine.",
-     "5. **Respeite as bordas.** A remoção de casca perto de vincos e bordas de peça é onde o verniz é polido até atravessar. Proteja as bordas com fita ou fique longe delas com o taco.",
+     "1. Confirme que você tem filme para gastar. O verniz de produção tem aproximadamente 40–60 µm no total. Lixar a casca pode remover 10–20 µm. Numa repintura desconhecida, meça primeiro; em tinta fina ou original, nivelar por completo pode significar polir até atravessar no ano que vem.",
+     "2. Lixe com água usando P1500 num taco rígido para cortar os picos da textura — o taco cavalga os picos e deixa os vales, que é exatamente o que você quer. Trabalhe até a superfície ficar uniformemente fosca, sem nenhum ponto brilhante; pontos brilhantes são vales não nivelados.",
+     "3. Refine com P2000 e depois P3000 (úmido, numa esponja macia) para remover os riscos do P1500. Pular etapas não economiza tempo — a politriz paga por cada risco que você deixar.",
+     "4. Pula em etapas: massa de corte numa boina firme para restaurar o brilho, depois um lustrador de acabamento numa boina macia. Confira sob luz rasante, não sob a luz da cabine.",
+     "5. Respeite as bordas. A remoção de casca perto de vincos e bordas de peça é onde o verniz é polido até atravessar. Proteja as bordas com fita ou fique longe delas com o taco.",
      "O nivelamento parcial é uma escolha legítima: derrubar 70% da casca para igualar as peças vizinhas costuma ser o acabamento correto, o que nos leva ao ponto em que a maioria dos trabalhos de repintura erra."
     ]
    },
@@ -120,7 +120,7 @@
     "h": "A textura de fábrica é o alvo, não textura zero",
     "paras": [
      "A tinta original é aplicada por robôs com materiais de alto sólidos e tem uma casca de laranja fina, deliberada e consistente. Ela faz parte da aparência do carro. Um reparo polido até virar espelho de carro de exposição vai se destacar contra as peças vizinhas com textura de fábrica quase tão claramente quanto um reparo com casca grossa — o reflexo na sua peça será visivelmente mais nítido e mais liso do que em todas as peças ao redor, e os donos percebem, mesmo sem saber nomear.",
-     "Portanto, o padrão de aceitação não é \"liso\". É **\"igual à peça ao lado\".** Antes de terminar, compare a sua peça com a peça original vizinha sob a mesma luz rasante, à mesma distância em que o dono vai ficar. Mesmo tamanho de covinha, mesma nitidez de reflexo — isso é aprovação. Numa repintura completa você tem liberdade; num reparo de uma peça só, a fábrica já escolheu o seu acabamento por você."
+     "Portanto, o padrão de aceitação não é \"liso\". É \"igual à peça ao lado\". Antes de terminar, compare a sua peça com a peça original vizinha sob a mesma luz rasante, à mesma distância em que o dono vai ficar. Mesmo tamanho de covinha, mesma nitidez de reflexo — isso é aprovação. Numa repintura completa você tem liberdade; num reparo de uma peça só, a fábrica já escolheu o seu acabamento por você."
     ]
    },
    {
@@ -155,20 +155,20 @@
     "h": "De onde a contaminação realmente vem",
     "paras": [
      "O silicone é o vilão principal porque está em toda parte numa oficina que trabalha e é eficaz em quantidades quase homeopáticas — o equivalente a uma impressão digital pode abrir crateras numa peça inteira. Conheça as suas fontes:",
-     "**Sprays e revitalizadores de silicone.** Pretinho de pneu, spray de painel, lubrificante de silicone, desmoldante, algumas massas de polir e ceras. Uma pessoa aplicando pretinho nos pneus na baia ao lado pode contaminar o ar da sua cabine pela sessão inteira.",
-     "**A própria história da peça.** Anos de polimento com silicone impregnado na pintura, cera em lascas de pedra e emendas, um reparo anterior feito em algum lugar com pouca disciplina. Sobrevive à lavagem. Muitas vezes sobrevive a um desengraxe casual.",
-     "**A sua linha de ar.** Um compressor passando óleo, um purgador que não foi drenado, uma mangueira velha se desmanchando por dentro — esse abre crateras em todas as peças, no mesmo padrão, serviço após serviço, até você encontrá-lo.",
-     "**As suas mãos e panos.** Cremes para as mãos, cremes de barreira, um pano que foi usado em frisos ou vidros, um pano pega-pó guardado solto num bolso sujo. Só a oleosidade da pele pode fazer isso numa peça já no limite.",
-     "**Umidade.** Gotículas de água cuspidas da linha para dentro da demão também fazem pequenas crateras — geralmente mais ásperas e menos perfeitamente redondas, mas pertencem à lista de suspeitos."
+     "Sprays e revitalizadores de silicone. Pretinho de pneu, spray de painel, lubrificante de silicone, desmoldante, algumas massas de polir e ceras. Uma pessoa aplicando pretinho nos pneus na baia ao lado pode contaminar o ar da sua cabine pela sessão inteira.",
+     "A própria história da peça. Anos de polimento com silicone impregnado na pintura, cera em lascas de pedra e emendas, um reparo anterior feito em algum lugar com pouca disciplina. Sobrevive à lavagem. Muitas vezes sobrevive a um desengraxe casual.",
+     "A sua linha de ar. Um compressor passando óleo, um purgador que não foi drenado, uma mangueira velha se desmanchando por dentro — esse abre crateras em todas as peças, no mesmo padrão, serviço após serviço, até você encontrá-lo.",
+     "As suas mãos e panos. Cremes para as mãos, cremes de barreira, um pano que foi usado em frisos ou vidros, um pano pega-pó guardado solto num bolso sujo. Só a oleosidade da pele pode fazer isso numa peça já no limite.",
+     "Umidade. Gotículas de água cuspidas da linha para dentro da demão também fazem pequenas crateras — geralmente mais ásperas e menos perfeitamente redondas, mas pertencem à lista de suspeitos."
     ]
    },
    {
     "h": "Saiba o que você está olhando antes de reagir",
     "paras": [
      "Três defeitos são chamados de \"olho de peixe\" e não são o mesmo problema:",
-     "**Crateras de silicone** são redondas, de bordas lisas, muitas vezes com um pontinho ou grãozinho elevado no centro — o próprio contaminante. Elas aparecem no instante em que a tinta pousa e o filme visivelmente se retrai. Distribuição aleatória, ou concentrada onde uma mão ou um pano tocou.",
-     "**Fervura de solvente** são furinhos e minúsculas bolhas estouradas, que aparecem conforme o filme seca, piores nas áreas grossas — é solvente aprisionado escapando, um problema de tempo de evaporação e de espessura de filme. Sem pontinho central, sem filme se retraindo. Lixar e repintar sobre uma superfície selada resolve; aditivo antissilicone não faz nada por ela.",
-     "**Pontos de sujeira** são calombos elevados, não crateras — algo pousou *dentro* da tinta em vez de repeli-la. Eles saem com P1500–P2000 e polimento.",
+     "Crateras de silicone são redondas, de bordas lisas, muitas vezes com um pontinho ou grãozinho elevado no centro — o próprio contaminante. Elas aparecem no instante em que a tinta pousa e o filme visivelmente se retrai. Distribuição aleatória, ou concentrada onde uma mão ou um pano tocou.",
+     "Fervura de solvente são furinhos e minúsculas bolhas estouradas, que aparecem conforme o filme seca, piores nas áreas grossas — é solvente aprisionado escapando, um problema de tempo de evaporação e de espessura de filme. Sem pontinho central, sem filme se retraindo. Lixar e repintar sobre uma superfície selada resolve; aditivo antissilicone não faz nada por ela.",
+     "Pontos de sujeira são calombos elevados, não crateras — algo pousou *dentro* da tinta em vez de repeli-la. Eles saem com P1500–P2000 e polimento.",
      "Diagnóstico errado desperdiça horas. Crateras com pontinho central, abrindo-se enquanto você pinta: contaminação. Reaja da seguinte forma."
     ]
    },
@@ -176,12 +176,12 @@
     "h": "O resgate no meio da demão — quando são poucas crateras",
     "paras": [
      "Se as crateras forem poucas e localizadas, muitas vezes dá para salvar a demão. A disciplina é parar de piorar:",
-     "1. **Pare de pintar aquela peça.** Cada demão molhada adicional espalha o contaminante e aprofunda as crateras. Largue a pistola.",
-     "2. **Deixe o filme evaporar por completo** — 15–20 minutos, até ficar seco ao toque. O contaminante agora está preso num filme seco em vez de flutuando num filme molhado.",
-     "3. **Não lixe as crateras ainda** e não as toque com um pano — você vai espalhar silicone sobre tinta limpa.",
-     "4. **Aplique demãos leves em névoa.** Baixe a pressão, afaste a pistola para 25–30 cm e aplique duas ou três demãos secas e empoeiradas sobre a área, deixando cada uma evaporar. Você está construindo pequenas pontes de tinta sobre os pontos contaminados em vez de inundá-los. Uma demão inundada vai abrir crateras de novo; uma demão em névoa costuma segurar.",
-     "5. **Quando as demãos em névoa segurarem, continue com uma demão normal.** Depois inspecione. Se as crateras fecharam, prossiga — a área geralmente some no polimento sob o verniz.",
-     "6. **Aditivo antissilicone (eliminador de olho de peixe), se for usar, entra agora** — algumas gotas por litro de tinta misturada, exatamente como o fabricante especifica, bem mexido. Entenda o que ele faz: reduz a tensão superficial da tinta para que o filme consiga molhar sobre a contaminação. Ele não remove a contaminação, pode afetar a aderência entre demãos e a repinturabilidade, e tinta misturada com ele nunca deve voltar para um copo ou pote compartilhado. É um torniquete, não uma cura — veja a última seção."
+     "1. Pare de pintar aquela peça. Cada demão molhada adicional espalha o contaminante e aprofunda as crateras. Largue a pistola.",
+     "2. Deixe o filme evaporar por completo — 15–20 minutos, até ficar seco ao toque. O contaminante agora está preso num filme seco em vez de flutuando num filme molhado.",
+     "3. Não lixe as crateras ainda e não as toque com um pano — você vai espalhar silicone sobre tinta limpa.",
+     "4. Aplique demãos leves em névoa. Baixe a pressão, afaste a pistola para 25–30 cm e aplique duas ou três demãos secas e empoeiradas sobre a área, deixando cada uma evaporar. Você está construindo pequenas pontes de tinta sobre os pontos contaminados em vez de inundá-los. Uma demão inundada vai abrir crateras de novo; uma demão em névoa costuma segurar.",
+     "5. Quando as demãos em névoa segurarem, continue com uma demão normal. Depois inspecione. Se as crateras fecharam, prossiga — a área geralmente some no polimento sob o verniz.",
+     "6. Aditivo antissilicone (eliminador de olho de peixe), se for usar, entra agora — algumas gotas por litro de tinta misturada, exatamente como o fabricante especifica, bem mexido. Entenda o que ele faz: reduz a tensão superficial da tinta para que o filme consiga molhar sobre a contaminação. Ele não remove a contaminação, pode afetar a aderência entre demãos e a repinturabilidade, e tinta misturada com ele nunca deve voltar para um copo ou pote compartilhado. É um torniquete, não uma cura — veja a última seção."
     ]
    },
    {
@@ -199,11 +199,11 @@
     "h": "O sistema de prevenção — esta é a cura de verdade",
     "paras": [
      "Oficinas que \"têm olho de peixe o tempo todo\" não têm azar; não têm sistema de contaminação. Monte um:",
-     "**Suprimento de ar.** Drene o tanque do compressor e os purgadores diariamente. Use um filtro coalescente na cabine e um filtro/regulador final na pistola. Se crateras aparecerem em todo serviço no mesmo padrão, teste o ar: sopre a linha sobre um pedaço de vidro limpo ou uma mão com luva por 30 segundos e inspecione procurando névoa de óleo ou água.",
-     "**Desengraxe, dois panos, toda peça.** Um pano molhado com removedor de silicone o aplica; um segundo pano, limpo e seco, o retira *enquanto ainda está molhado*. Passar um pano só apenas move a contaminação de lugar e a deixa secar de volta na peça. Trabalhe peça por peça, vire e troque os panos constantemente, e desengraxe *antes* do lixamento final, além de depois — lixar sobre cera a enterra nos riscos.",
-     "**Disciplina de produtos.** Nenhum produto com silicone na área de preparação ou pintura, ponto final: pretinho de pneu, revitalizador de interior, lubrificante de silicone, polidor em spray. Mantenha-os na área de lavagem, fisicamente separados. Essa regra tem que valer para todo mundo, incluindo o polidor e o cliente cujo carro está sendo revitalizado na baia ao lado.",
-     "**Panos e luvas dedicados.** Os panos de preparação vivem na área de pintura e nunca tocam frisos, vidros ou pneus. Use luvas de nitrila limpas do desengraxe em diante — e depois de tocar o rosto, o telefone ou uma maçaneta, troque-as.",
-     "**Histórico da peça.** Em qualquer carro com histórico pesado de polimento ou passado desconhecido, presuma contaminação: uma passada extra de desengraxe antes do lixamento, e outra depois, custa cinco minutos. Uma demão cheia de crateras custa um dia."
+     "Suprimento de ar. Drene o tanque do compressor e os purgadores diariamente. Use um filtro coalescente na cabine e um filtro/regulador final na pistola. Se crateras aparecerem em todo serviço no mesmo padrão, teste o ar: sopre a linha sobre um pedaço de vidro limpo ou uma mão com luva por 30 segundos e inspecione procurando névoa de óleo ou água.",
+     "Desengraxe, dois panos, toda peça. Um pano molhado com removedor de silicone o aplica; um segundo pano, limpo e seco, o retira *enquanto ainda está molhado*. Passar um pano só apenas move a contaminação de lugar e a deixa secar de volta na peça. Trabalhe peça por peça, vire e troque os panos constantemente, e desengraxe *antes* do lixamento final, além de depois — lixar sobre cera a enterra nos riscos.",
+     "Disciplina de produtos. Nenhum produto com silicone na área de preparação ou pintura, ponto final: pretinho de pneu, revitalizador de interior, lubrificante de silicone, polidor em spray. Mantenha-os na área de lavagem, fisicamente separados. Essa regra tem que valer para todo mundo, incluindo o polidor e o cliente cujo carro está sendo revitalizado na baia ao lado.",
+     "Panos e luvas dedicados. Os panos de preparação vivem na área de pintura e nunca tocam frisos, vidros ou pneus. Use luvas de nitrila limpas do desengraxe em diante — e depois de tocar o rosto, o telefone ou uma maçaneta, troque-as.",
+     "Histórico da peça. Em qualquer carro com histórico pesado de polimento ou passado desconhecido, presuma contaminação: uma passada extra de desengraxe antes do lixamento, e outra depois, custa cinco minutos. Uma demão cheia de crateras custa um dia."
     ]
    },
    {
@@ -240,29 +240,29 @@
    {
     "h": "Cada causa, rastreada de volta à física",
     "paras": [
-     "**Molhado demais, perto demais, lento demais.** Distância da pistola abaixo de 15 cm, mão lenta ou agulha de fluido aberta demais fazem a mesma coisa: mais material por centímetro quadrado do que a peça consegue segurar.",
-     "**Tempo de evaporação cortado.** Se a primeira demão não evaporou — tipicamente 5–10 minutos a 20 °C para o verniz, até virar de brilhante-molhado para um acetinado uniforme e filar levemente num dedo com luva — a segunda demão pousa sobre um líquido, não sobre um filme. Duas camadas líquidas se comportam como uma única camada líquida grossa, e grosso é exatamente o que desliza.",
-     "**Peça fria.** Um carro que veio de um pátio de inverno tem peças a 8–10 °C mesmo que o ar da cabine marque 20 °C. O substrato frio retarda dramaticamente a evaporação do solvente, então o filme fica móvel por muito mais tempo. Os pintores também tendem a afinar demais a tinta fria e viscosa para compensar — aí ela evapora devagar e escorre.",
-     "**Diluente errado para o dia.** Diluente lento num dia frio é o fabricante de escorrimentos: mantém o filme aberto e fluindo muito além do ponto em que a gravidade vence.",
-     "**Ângulo da pistola em peças verticais.** A pistola deve ficar perpendicular, a 15–20 cm, movendo-se paralela à superfície. Incline-a para cima no fim de uma passada e você deposita material extra exatamente onde a passada desacelera e vira — o berço clássico de uma barriga logo acima de um vinco.",
-     "**Bordas e vincos: onde o filme dobra.** Em qualquer lugar onde duas faces pintadas se encontram — uma borda de porta, um lábio de para-lama, uma linha de caráter — o leque cobre o ponto nas duas passadas, então a espessura ali é quase o dobro da área plana ao lado. É por isso que escorrimentos nascem nas bordas, não no meio da peça.",
-     "**Aderência de menos.** Uma primeira demão aplicada seca e empoeirada demais não dá à segunda demão nada em que se ancorar; uma limpeza gordurosa faz o mesmo. O filme não está pesado demais — está sobre gelo."
+     "Molhado demais, perto demais, lento demais. Distância da pistola abaixo de 15 cm, mão lenta ou agulha de fluido aberta demais fazem a mesma coisa: mais material por centímetro quadrado do que a peça consegue segurar.",
+     "Tempo de evaporação cortado. Se a primeira demão não evaporou — tipicamente 5–10 minutos a 20 °C para o verniz, até virar de brilhante-molhado para um acetinado uniforme e filar levemente num dedo com luva — a segunda demão pousa sobre um líquido, não sobre um filme. Duas camadas líquidas se comportam como uma única camada líquida grossa, e grosso é exatamente o que desliza.",
+     "Peça fria. Um carro que veio de um pátio de inverno tem peças a 8–10 °C mesmo que o ar da cabine marque 20 °C. O substrato frio retarda dramaticamente a evaporação do solvente, então o filme fica móvel por muito mais tempo. Os pintores também tendem a afinar demais a tinta fria e viscosa para compensar — aí ela evapora devagar e escorre.",
+     "Diluente errado para o dia. Diluente lento num dia frio é o fabricante de escorrimentos: mantém o filme aberto e fluindo muito além do ponto em que a gravidade vence.",
+     "Ângulo da pistola em peças verticais. A pistola deve ficar perpendicular, a 15–20 cm, movendo-se paralela à superfície. Incline-a para cima no fim de uma passada e você deposita material extra exatamente onde a passada desacelera e vira — o berço clássico de uma barriga logo acima de um vinco.",
+     "Bordas e vincos: onde o filme dobra. Em qualquer lugar onde duas faces pintadas se encontram — uma borda de porta, um lábio de para-lama, uma linha de caráter — o leque cobre o ponto nas duas passadas, então a espessura ali é quase o dobro da área plana ao lado. É por isso que escorrimentos nascem nas bordas, não no meio da peça.",
+     "Aderência de menos. Uma primeira demão aplicada seca e empoeirada demais não dá à segunda demão nada em que se ancorar; uma limpeza gordurosa faz o mesmo. O filme não está pesado demais — está sobre gelo."
     ]
    },
    {
     "h": "Como pintar para nunca começar",
     "paras": [
-     "1. **Bordas primeiro.** Antes das demãos principais, faça uma passada leve de contorno ao longo de bordas de porta, lábios de para-lama e vincos — estreita, um pouco mais seca, em velocidade normal. Depois pinte a peça inteira e passe sobre esses detalhes rapidamente, nunca desacelerando neles. O contorno dá a eles o seu filme; as demãos principais só conectam tudo.",
-     "2. **A primeira demão é uma demão de aderência.** Especialmente no verniz: uma demão média e uniforme — fechada e brilhante, mas não inundada. A maioria dos escorrimentos são escorrimentos da segunda demão sobre uma primeira demão que já estava molhada demais.",
-     "3. **Respeite a evaporação, pelo toque, não pela esperança.** Espere até o brilho molhado morrer num acetinado uniforme e a superfície filar levemente num dedo encostado no overspray. A 20 °C isso é aproximadamente 5–10 minutos para o verniz; mais frio ou diluente mais lento significa mais tempo. Encurte muitas coisas num serviço, se precisar — o tempo de evaporação não é uma delas.",
-     "4. **Disciplina de distância e velocidade.** 15–20 cm, velocidade de caminhada constante, sobreposição de 50–75%, gatilho solto além da borda da peça — nunca sobre a peça. Se um ponto parecer fino, a correção é a próxima demão, não uma passada mais lenta agora.",
-     "5. **Aqueça o serviço, não só a cabine.** Deixe um carro frio parado na cabine até as peças parecerem neutras ao dorso da mão, e mantenha a tinta armazenada perto de 20 °C."
+     "1. Bordas primeiro. Antes das demãos principais, faça uma passada leve de contorno ao longo de bordas de porta, lábios de para-lama e vincos — estreita, um pouco mais seca, em velocidade normal. Depois pinte a peça inteira e passe sobre esses detalhes rapidamente, nunca desacelerando neles. O contorno dá a eles o seu filme; as demãos principais só conectam tudo.",
+     "2. A primeira demão é uma demão de aderência. Especialmente no verniz: uma demão média e uniforme — fechada e brilhante, mas não inundada. A maioria dos escorrimentos são escorrimentos da segunda demão sobre uma primeira demão que já estava molhada demais.",
+     "3. Respeite a evaporação, pelo toque, não pela esperança. Espere até o brilho molhado morrer num acetinado uniforme e a superfície filar levemente num dedo encostado no overspray. A 20 °C isso é aproximadamente 5–10 minutos para o verniz; mais frio ou diluente mais lento significa mais tempo. Encurte muitas coisas num serviço, se precisar — o tempo de evaporação não é uma delas.",
+     "4. Disciplina de distância e velocidade. 15–20 cm, velocidade de caminhada constante, sobreposição de 50–75%, gatilho solto além da borda da peça — nunca sobre a peça. Se um ponto parecer fino, a correção é a próxima demão, não uma passada mais lenta agora.",
+     "5. Aqueça o serviço, não só a cabine. Deixe um carro frio parado na cabine até as peças parecerem neutras ao dorso da mão, e mantenha a tinta armazenada perto de 20 °C."
     ]
    },
    {
     "h": "O momento em que um escorrimento começa: a decisão de verdade",
     "paras": [
-     "Você vê uma barriga se formando enquanto a demão ainda está molhada. Dois instintos brigam: parar e consertar agora, ou continuar. A regra que os pintores experientes usam: **não toque nele enquanto estiver molhado.** Tamponar, pincelar ou soprar um escorrimento molhado o espalha numa bagunça cheia de crateras, dez vezes mais difícil de reparar do que o próprio escorrimento.",
+     "Você vê uma barriga se formando enquanto a demão ainda está molhada. Dois instintos brigam: parar e consertar agora, ou continuar. A regra que os pintores experientes usam: não toque nele enquanto estiver molhado. Tamponar, pincelar ou soprar um escorrimento molhado o espalha numa bagunça cheia de crateras, dez vezes mais difícil de reparar do que o próprio escorrimento.",
      "Em vez disso: termine a peça com calma, mantenha as passadas restantes normais e deixe o escorrimento curar por completo. Um escorrimento é apenas um excesso local de tinta e, curado, é um dos defeitos mais reparáveis que existem. A única exceção é um escorrimento pingando fisicamente de uma borda inferior — retire a gota pendurada com o canto de uma borda de papel de mascaramento dobrado, nada mais."
     ]
    },
@@ -270,12 +270,12 @@
     "h": "Corrigindo um escorrimento curado: raspe-o, não o lixe",
     "paras": [
      "A correção do amador é lixar o escorrimento com taco e lixa grossa até nivelar. Isso corta também o verniz bom ao redor, deixa um remendo fino e com anéis-testemunha, e muitas vezes termina em repintura. A correção profissional remove só o excesso:",
-     "1. **Cure-o por completo primeiro.** O escorrimento é a tinta mais grossa do carro; dê ao verniz pelo menos uma noite a 20 °C, mais se o tempo estiver frio.",
-     "2. **Raspe o pico.** Uma lâmina de barbear de um fio só, segurada quase plana e curvada bem de leve, ou uma lima de escorrimento dedicada, raspa o topo do escorrimento em cachos finos até quase nivelar.",
-     "3. **Nivele a última fração com o taco.** Taco úmido com P1200–P1500 num taco rígido, conferindo constantemente — você está nivelando os últimos mícrons, e a tinta ao redor voltou à espessura total, então o risco do anel-testemunha sumiu.",
-     "4. **Suba as granas e pula.** P2000, depois P3000 se o seu sistema gostar, depois massa de corte e lustrador de acabamento, como de costume. No verniz, um escorrimento raspado do jeito certo desaparece por completo.",
-     "**Barrigas na base são diferentes.** Sob o verniz, uma barriga na base é um problema de cor, não só de nível: o ponto pesado tem orientação diferente dos flocos metálicos e lê mais escuro, e raspar não é mais opção. Pegada antes do verniz, deixe secar por completo, nivele com taco P800–P1000, reaplique a cor uniformemente em névoa e então envernize. Já sob o verniz e visível, o reparo honesto é lixar de volta e refazer a peça.",
-     "**Escorrimentos no verniz perto de bordas** são os mais comuns e os mais tolerantes: raspe seguindo a curva da borda, pressão sobre o escorrimento, não sobre a própria borda — as bordas carregam a tinta mais fina do carro, e atravessar ali transforma um conserto de dez minutos num reparo de cor.",
+     "1. Cure-o por completo primeiro. O escorrimento é a tinta mais grossa do carro; dê ao verniz pelo menos uma noite a 20 °C, mais se o tempo estiver frio.",
+     "2. Raspe o pico. Uma lâmina de barbear de um fio só, segurada quase plana e curvada bem de leve, ou uma lima de escorrimento dedicada, raspa o topo do escorrimento em cachos finos até quase nivelar.",
+     "3. Nivele a última fração com o taco. Taco úmido com P1200–P1500 num taco rígido, conferindo constantemente — você está nivelando os últimos mícrons, e a tinta ao redor voltou à espessura total, então o risco do anel-testemunha sumiu.",
+     "4. Suba as granas e pula. P2000, depois P3000 se o seu sistema gostar, depois massa de corte e lustrador de acabamento, como de costume. No verniz, um escorrimento raspado do jeito certo desaparece por completo.",
+     "Barrigas na base são diferentes. Sob o verniz, uma barriga na base é um problema de cor, não só de nível: o ponto pesado tem orientação diferente dos flocos metálicos e lê mais escuro, e raspar não é mais opção. Pegada antes do verniz, deixe secar por completo, nivele com taco P800–P1000, reaplique a cor uniformemente em névoa e então envernize. Já sob o verniz e visível, o reparo honesto é lixar de volta e refazer a peça.",
+     "Escorrimentos no verniz perto de bordas são os mais comuns e os mais tolerantes: raspe seguindo a curva da borda, pressão sobre o escorrimento, não sobre a própria borda — as bordas carregam a tinta mais fina do carro, e atravessar ali transforma um conserto de dez minutos num reparo de cor.",
      "No fim, olhe para qualquer escorrimento e ele foi um dos mesmos quatro: uma evaporação apressada, uma primeira demão inundada, uma borda dobrada ou uma peça fria. Nenhum deles é sobre habilidade manual — são hábitos, e hábitos se constroem."
     ]
    }
@@ -307,42 +307,42 @@
    {
     "h": "As causas, uma por uma",
     "paras": [
-     "**Aprisionamento de solvente — a maior de todas.** Qualquer coisa que sele a superfície enquanto ainda há solvente embaixo prepara o dieback. Demãos grossas são a principal infratora: uma demão pesada forma pele por cima enquanto o fundo ainda está carregado de solvente, que então escapa lentamente através da pele por dias, encolhendo o filme no caminho. Duas demãos inundadas com evaporação curta entre elas são a receita clássica. Filme seco total muito além de 60–70 mícrons de verniz não é proteção extra; é armazenamento extra de solvente.",
-     "**Diluente rápido demais para o serviço.** Um diluente rápido evapora da superfície depressa e pode formar pele no filme ainda mais cedo, aprisionando os solventes mais lentos embaixo.",
-     "**Polir cedo demais.** Essa dói, porque parece bom atendimento: pintado de manhã, polido à tarde, entregue brilhando na mesma noite. Mas você poliu um filme que ainda estava encolhendo — nivelou uma superfície que não tinha terminado de se mover. O brilho era real; só pertencia a um filme que continuou assentando embaixo das suas linhas de polimento. Marcas de holograma e riscos de lixamento invisíveis na entrega também podem \"voltar\" do mesmo jeito: o filme afundou ao redor deles.",
-     "**Velatura por umidade — um defeito diferente, muitas vezes confundido com dieback.** Em dias úmidos, a evaporação rápida do solvente resfria o filme molhado, a umidade se condensa dentro dele e o verniz fica leitoso ou nebuloso, às vezes em manchas. A velatura está presente imediatamente ou em poucas horas e parece branca ou turva, em vez de apenas fosca; é pior com diluentes rápidos em ar úmido. O dieback chega dias depois e é uma perda uniforme de profundidade, não um aspecto leitoso.",
-     "**Fosqueamento vindo do próprio filme.** Alguns vernizes de baixo custo são feitos com baixo sólidos e resinas que não conseguem sustentar um filme duro e de alto brilho: eles pulem lindamente e relaxam de volta em dias, toda vez. Se o dieback segue um produto pela sua oficina enquanto o seu processo é idêntico em todo o resto, acredite no padrão.",
-     "**UV e lavagem — as causas lentas de fundo.** A luz do sol degrada qualquer verniz ao longo de anos; vernizes baratos com pacotes UV fracos gizam e fosqueiam em meses sob sol forte. Um filme fresco na primeira semana também ainda está tenro: detergentes agressivos, limpezas com solvente ou uma lavadora de alta pressão quente nessa janela podem arrancar o topo do brilho para sempre."
+     "Aprisionamento de solvente — a maior de todas. Qualquer coisa que sele a superfície enquanto ainda há solvente embaixo prepara o dieback. Demãos grossas são a principal infratora: uma demão pesada forma pele por cima enquanto o fundo ainda está carregado de solvente, que então escapa lentamente através da pele por dias, encolhendo o filme no caminho. Duas demãos inundadas com evaporação curta entre elas são a receita clássica. Filme seco total muito além de 60–70 mícrons de verniz não é proteção extra; é armazenamento extra de solvente.",
+     "Diluente rápido demais para o serviço. Um diluente rápido evapora da superfície depressa e pode formar pele no filme ainda mais cedo, aprisionando os solventes mais lentos embaixo.",
+     "Polir cedo demais. Essa dói, porque parece bom atendimento: pintado de manhã, polido à tarde, entregue brilhando na mesma noite. Mas você poliu um filme que ainda estava encolhendo — nivelou uma superfície que não tinha terminado de se mover. O brilho era real; só pertencia a um filme que continuou assentando embaixo das suas linhas de polimento. Marcas de holograma e riscos de lixamento invisíveis na entrega também podem \"voltar\" do mesmo jeito: o filme afundou ao redor deles.",
+     "Velatura por umidade — um defeito diferente, muitas vezes confundido com dieback. Em dias úmidos, a evaporação rápida do solvente resfria o filme molhado, a umidade se condensa dentro dele e o verniz fica leitoso ou nebuloso, às vezes em manchas. A velatura está presente imediatamente ou em poucas horas e parece branca ou turva, em vez de apenas fosca; é pior com diluentes rápidos em ar úmido. O dieback chega dias depois e é uma perda uniforme de profundidade, não um aspecto leitoso.",
+     "Fosqueamento vindo do próprio filme. Alguns vernizes de baixo custo são feitos com baixo sólidos e resinas que não conseguem sustentar um filme duro e de alto brilho: eles pulem lindamente e relaxam de volta em dias, toda vez. Se o dieback segue um produto pela sua oficina enquanto o seu processo é idêntico em todo o resto, acredite no padrão.",
+     "UV e lavagem — as causas lentas de fundo. A luz do sol degrada qualquer verniz ao longo de anos; vernizes baratos com pacotes UV fracos gizam e fosqueiam em meses sob sol forte. Um filme fresco na primeira semana também ainda está tenro: detergentes agressivos, limpezas com solvente ou uma lavadora de alta pressão quente nessa janela podem arrancar o topo do brilho para sempre."
     ]
    },
    {
     "h": "Distinguindo os três antes de tocar em qualquer coisa",
     "paras": [
-     "**Dieback**: brilhante na entrega, fosco 3–10 dias depois, uniforme em toda a peça, superfície ainda lisa, profundidade de cor reduzida. Causa: movimento do filme depois do polimento.",
-     "**Velatura**: manchas leitosas e turvas, visíveis no mesmo dia, muitas vezes piores em peças horizontais e dias úmidos. Causa: umidade no filme molhado.",
-     "**Fosqueamento / limite do produto**: o fosco volta depois de cada polimento em poucos dias, em todo serviço com aquele produto, muitas vezes com um filme levemente macio."
+     "Dieback: brilhante na entrega, fosco 3–10 dias depois, uniforme em toda a peça, superfície ainda lisa, profundidade de cor reduzida. Causa: movimento do filme depois do polimento.",
+     "Velatura: manchas leitosas e turvas, visíveis no mesmo dia, muitas vezes piores em peças horizontais e dias úmidos. Causa: umidade no filme molhado.",
+     "Fosqueamento / limite do produto: o fosco volta depois de cada polimento em poucos dias, em todo serviço com aquele produto, muitas vezes com um filme levemente macio."
     ]
    },
    {
     "h": "O resgate: espere, depois pula uma vez, do jeito certo",
     "paras": [
      "Para dieback genuíno, não pegue a politriz no dia em que o cliente reclama — o filme ainda está se movendo, e polir agora agenda a mesma reclamação para a semana que vem. A sequência correta:",
-     "1. **Espere até a cura terminar.** Pelo menos 7 dias da aplicação em temperaturas normais, mais no tempo frio. O brilho não vai voltar sozinho — mas vai parar de piorar, e só então a superfície está estável o bastante para segurar um polimento.",
-     "2. **Teste uma área pequena.** Lustrador de acabamento numa boina macia, algumas passadas, limpe e inspecione em boa luz e na luz do dia. Num filme totalmente curado e com dieback, o brilho normalmente volta por completo — porque desta vez o chão não está se movendo.",
-     "3. **Depois faça a peça inteira uma vez, por completo.** Massa de acabamento fina, velocidade moderada, nada de corte pesado, a menos que haja riscos para remover.",
-     "4. **Não encere nem sele imediatamente como \"reforço\".** Cera sobre um filme ainda assentando esconde o problema por quinze dias e o devolve.",
-     "**Quando reaplicar verniz é a única correção honesta:** se o teste não voltar — o filme continua cinzento e sem vida, parece macio, ou o aspecto leitoso da velatura atravessa o filme inteiro — polir é decoração sobre um filme falhado. Diga isso claramente, lixe o verniz de volta (P600–P800 depois de totalmente curado) e reaplique o verniz com tempos de evaporação e pesos de demão corretos. Um dia ruim na cabine é melhor do que um cliente contando a história por um ano. A velatura só de superfície às vezes responde a uma estufagem suave ou a uma demão em névoa de diluente lento que renivela o topo do filme — vale uma tentativa numa área pequena, com expectativas honestas."
+     "1. Espere até a cura terminar. Pelo menos 7 dias da aplicação em temperaturas normais, mais no tempo frio. O brilho não vai voltar sozinho — mas vai parar de piorar, e só então a superfície está estável o bastante para segurar um polimento.",
+     "2. Teste uma área pequena. Lustrador de acabamento numa boina macia, algumas passadas, limpe e inspecione em boa luz e na luz do dia. Num filme totalmente curado e com dieback, o brilho normalmente volta por completo — porque desta vez o chão não está se movendo.",
+     "3. Depois faça a peça inteira uma vez, por completo. Massa de acabamento fina, velocidade moderada, nada de corte pesado, a menos que haja riscos para remover.",
+     "4. Não encere nem sele imediatamente como \"reforço\". Cera sobre um filme ainda assentando esconde o problema por quinze dias e o devolve.",
+     "Quando reaplicar verniz é a única correção honesta: se o teste não voltar — o filme continua cinzento e sem vida, parece macio, ou o aspecto leitoso da velatura atravessa o filme inteiro — polir é decoração sobre um filme falhado. Diga isso claramente, lixe o verniz de volta (P600–P800 depois de totalmente curado) e reaplique o verniz com tempos de evaporação e pesos de demão corretos. Um dia ruim na cabine é melhor do que um cliente contando a história por um ano. A velatura só de superfície às vezes responde a uma estufagem suave ou a uma demão em névoa de diluente lento que renivela o topo do filme — vale uma tentativa numa área pequena, com expectativas honestas."
     ]
    },
    {
     "h": "Prevenção: construa a cura dentro do serviço",
     "paras": [
-     "1. **Disciplina de peso de demão.** Duas demãos normais de verniz, 50–60 mícrons de filme seco no total. Se um serviço precisa de mais brilho, precisa de demãos melhores, não de mais demãos.",
-     "2. **Evaporação entre demãos até a superfície virar.** 5–10 minutos a 20 °C no mínimo, até o aspecto molhado assentar num acetinado uniforme no papel de overspray.",
-     "3. **Diluente combinado com a temperatura e o tamanho da peça.** Diluente standard ou lento em dias quentes e peças grandes; reserve o diluente rápido para peças pequenas e oficinas frias.",
-     "4. **Estufe se tiver estufa, respeite a secagem ao ar se não tiver.** Um ciclo de estufagem adequado (a temperatura de peça e o tempo declarados do produto) expulsa o solvente no seu cronograma, em vez de no do filme.",
-     "5. **Pula no cronograma da cura, não no do cliente.** Polir no dia seguinte um filme construído corretamente é trabalho normal. Polir e entregar no mesmo dia sobre demãos pesadas é tomar brilho emprestado da semana que vem — quando o cliente estiver mostrando o carro aos amigos.",
-     "6. **Diga duas frases ao cliente na entrega.** Nada de cera, nada de selante, nada de produtos químicos fortes nas primeiras semanas; lavar à mão com suavidade, se precisar lavar. Os clientes raramente estragam tinta fresca por maldade — estragam porque ninguém lhes disse que a tinta ainda estava curando na garagem deles.",
+     "1. Disciplina de peso de demão. Duas demãos normais de verniz, 50–60 mícrons de filme seco no total. Se um serviço precisa de mais brilho, precisa de demãos melhores, não de mais demãos.",
+     "2. Evaporação entre demãos até a superfície virar. 5–10 minutos a 20 °C no mínimo, até o aspecto molhado assentar num acetinado uniforme no papel de overspray.",
+     "3. Diluente combinado com a temperatura e o tamanho da peça. Diluente standard ou lento em dias quentes e peças grandes; reserve o diluente rápido para peças pequenas e oficinas frias.",
+     "4. Estufe se tiver estufa, respeite a secagem ao ar se não tiver. Um ciclo de estufagem adequado (a temperatura de peça e o tempo declarados do produto) expulsa o solvente no seu cronograma, em vez de no do filme.",
+     "5. Pula no cronograma da cura, não no do cliente. Polir no dia seguinte um filme construído corretamente é trabalho normal. Polir e entregar no mesmo dia sobre demãos pesadas é tomar brilho emprestado da semana que vem — quando o cliente estiver mostrando o carro aos amigos.",
+     "6. Diga duas frases ao cliente na entrega. Nada de cera, nada de selante, nada de produtos químicos fortes nas primeiras semanas; lavar à mão com suavidade, se precisar lavar. Os clientes raramente estragam tinta fresca por maldade — estragam porque ninguém lhes disse que a tinta ainda estava curando na garagem deles.",
      "O brilho não é algo que você aplica de manhã — é algo que o filme mantém ou devolve ao longo da semana seguinte. Construa o filme fino, evapore com honestidade, pula quando ele tiver terminado de se mover, e o brilho que você entregar é o brilho que fica."
     ]
    }
@@ -390,10 +390,10 @@
     "h": "Retornos: a conta que chega com o seu nome",
     "paras": [
      "As cobranças acima são irritantes. Esta é perigosa. Um retorno — descascando numa borda oito meses depois, um capô desbotado dois tons mais claro que os para-lamas depois de um verão, verniz ficando leitoso num carro que você pintou no inverno passado — custa quatro coisas de uma vez:",
-     "1. **O próprio reparo**, feito de graça: remover, repreparar, repintar. Um dia inteiro de cabine e mão de obra, no mínimo, por um serviço pelo qual você foi pago uma vez.",
-     "2. **O buraco na agenda**: esse dia grátis empurra o trabalho pagante para trás, e outros clientes esperam e resmungam.",
-     "3. **A conversa**: você explicando a um cliente por que a tinta que você escolheu falhou, num tom que decide se ele algum dia voltará a confiar em você.",
-     "4. **A história que ele conta**: as pessoas repetem uma história de falha de tinta por anos, com o nome da sua oficina nela.",
+     "1. O próprio reparo, feito de graça: remover, repreparar, repintar. Um dia inteiro de cabine e mão de obra, no mínimo, por um serviço pelo qual você foi pago uma vez.",
+     "2. O buraco na agenda: esse dia grátis empurra o trabalho pagante para trás, e outros clientes esperam e resmungam.",
+     "3. A conversa: você explicando a um cliente por que a tinta que você escolheu falhou, num tom que decide se ele algum dia voltará a confiar em você.",
+     "4. A história que ele conta: as pessoas repetem uma história de falha de tinta por anos, com o nome da sua oficina nela.",
      "Aderência e durabilidade UV são exatamente as propriedades em que as formulações baratas economizam, porque são invisíveis no dia do cartão de prova. A tinta não sabe que você economizou dinheiro. Ela só sabe do que é feita, e vai anunciar isso no carro do cliente, na rua do cliente, numa linha do tempo que você não controla.",
      "Tinta não é um produto só — é base, endurecedor, diluente, verniz e primer projetados para tolerar uns aos outros. Misturar um verniz econômico sobre a base de outra marca, ou esticar um endurecedor barato por vários produtos, geralmente funciona — até o dia em que não funciona: uma borda levantando, uma peça com dieback, um brilho que não se mantém. Quando esse serviço falha, nenhum fornecedor assume a responsabilidade, porque tecnicamente você montou o sistema sozinho. A economia comprou para você o risco de garantia que um sistema casado teria carregado."
     ]
@@ -402,15 +402,15 @@
     "h": "Onde a tinta barata é honestamente adequada",
     "paras": [
      "Nada disso torna a tinta econômica inútil. Torna-a uma ferramenta com uma lista correta de serviços:",
-     "**Veículos de trabalho velhos e caminhões de obra**, onde o padrão é \"uma cor, apresentável, protegido\" e ninguém inspeciona o ângulo do flop.",
-     "**Peças internas e escondidas** — painéis internos, bordas do cofre do motor, interiores de porta-malas — onde UV e aparência mal importam.",
-     "**Para-choques e frisos de carros de revenda** sendo arrumados para venda a um preço que não comporta materiais premium.",
-     "**Etapa de primer e trabalho não crítico** onde a fraqueza do produto não alcança a superfície visível.",
+     "Veículos de trabalho velhos e caminhões de obra, onde o padrão é \"uma cor, apresentável, protegido\" e ninguém inspeciona o ângulo do flop.",
+     "Peças internas e escondidas — painéis internos, bordas do cofre do motor, interiores de porta-malas — onde UV e aparência mal importam.",
+     "Para-choques e frisos de carros de revenda sendo arrumados para venda a um preço que não comporta materiais premium.",
+     "Etapa de primer e trabalho não crítico onde a fraqueza do produto não alcança a superfície visível.",
      "Nesses serviços, tinta premium é dinheiro gasto onde ninguém jamais verá o benefício, e um bom dono de oficina sabe disso.",
      "A armadilha é a lista oposta:",
-     "**Cores perolizadas e metálicas em carros de clientes**, onde cobertura, controle de flop e precisão de cor decidem se o serviço bate ou não.",
-     "**Repinturas completas**, onde cada fraqueza é multiplicada pelo maior volume de material que você jamais aplicará — e o cliente vai olhar para aquele carro todos os dias por anos.",
-     "**Qualquer serviço que você garanta**, formalmente ou por reputação. Se o seu nome é a garantia, o material tem que ser capaz de manter a sua promessa.",
+     "Cores perolizadas e metálicas em carros de clientes, onde cobertura, controle de flop e precisão de cor decidem se o serviço bate ou não.",
+     "Repinturas completas, onde cada fraqueza é multiplicada pelo maior volume de material que você jamais aplicará — e o cliente vai olhar para aquele carro todos os dias por anos.",
+     "Qualquer serviço que você garanta, formalmente ou por reputação. Se o seu nome é a garantia, o material tem que ser capaz de manter a sua promessa.",
      "A linha divisória é simples: se uma falha voltaria à sua porta com o seu nome, o preço da lata é o lugar errado para economizar."
     ]
    },
@@ -441,12 +441,12 @@
    {
     "h": "Anatomia e tamanho do bico: a regulagem segue o material",
     "paras": [
-     "O que importa é o caminho do fluido e a capa de ar. O **bico de fluido** é o furo por onde a tinta sai, com o tamanho estampado nele — 1,3, 1,4, 1,8. A **agulha** fica dentro dele e abre ou fecha o fluxo; são um par casado, e uma agulha gasta ou sede riscada vai gotejar e cuspir. A **capa de ar** faz o trabalho real de atomização: seus furos centrais quebram o fluxo de fluido em gotículas, e os dois furos dos \"chifres\" comprimem essa nuvem num leque. Um furo de chifre meio entupido de tinta seca aplica um leque torto o dia inteiro, e você vai correr atrás dele com a técnica e nunca encontrá-lo.",
+     "O que importa é o caminho do fluido e a capa de ar. O bico de fluido é o furo por onde a tinta sai, com o tamanho estampado nele — 1,3, 1,4, 1,8. A agulha fica dentro dele e abre ou fecha o fluxo; são um par casado, e uma agulha gasta ou sede riscada vai gotejar e cuspir. A capa de ar faz o trabalho real de atomização: seus furos centrais quebram o fluxo de fluido em gotículas, e os dois furos dos \"chifres\" comprimem essa nuvem num leque. Um furo de chifre meio entupido de tinta seca aplica um leque torto o dia inteiro, e você vai correr atrás dele com a técnica e nunca encontrá-lo.",
      "Trate bico, agulha e capa como um sistema único, dimensionado para o material, não pelo hábito. O primer é grosso e carregado de sólidos; precisa de um furo grande, não de atomização fina — você vai lixá-lo até ficar liso de qualquer jeito. A base é fina, e seus flocos precisam de espaço para passar e se orientar. O verniz é sobre fluidez e nivelamento: um leque controlado e uniforme, não o máximo de fluido.",
-     "**Primer / primer de enchimento: 1,6–1,8 mm.** 1,8 para alto enchimento, 1,6 para molhado-sobre-molhado ou selador.",
-     "**Base: 1,3–1,4 mm.** Um 1,2 funciona para retoques pequenos, mas passa fome com cores finas em peças grandes.",
-     "**Verniz: 1,3–1,5 mm.** 1,3 para controle em peças verticais, 1,4–1,5 para fluidez em peças planas grandes em tempo quente.",
-     "O tipo de pistola também importa. Uma pistola **HVLP** trabalha com pressão baixa na capa (cerca de 0,7 bar / 10 psi na capa), coloca mais tinta na peça com menos overspray, mas bebe volume de ar. Uma pistola **RP (pressão reduzida)** atomiza mais fino, aplica mais rápido e mais molhado, e muitas vezes é a pistola mais fácil para o verniz. Uma HVLP alimentada por um compressor pequeno é pior do que qualquer uma das duas, porque passa fome."
+     "Primer / primer de enchimento: 1,6–1,8 mm. 1,8 para alto enchimento, 1,6 para molhado-sobre-molhado ou selador.",
+     "Base: 1,3–1,4 mm. Um 1,2 funciona para retoques pequenos, mas passa fome com cores finas em peças grandes.",
+     "Verniz: 1,3–1,5 mm. 1,3 para controle em peças verticais, 1,4–1,5 para fluidez em peças planas grandes em tempo quente.",
+     "O tipo de pistola também importa. Uma pistola HVLP trabalha com pressão baixa na capa (cerca de 0,7 bar / 10 psi na capa), coloca mais tinta na peça com menos overspray, mas bebe volume de ar. Uma pistola RP (pressão reduzida) atomiza mais fino, aplica mais rápido e mais molhado, e muitas vezes é a pistola mais fácil para o verniz. Uma HVLP alimentada por um compressor pequeno é pior do que qualquer uma das duas, porque passa fome."
     ]
    },
    {
@@ -455,7 +455,7 @@
      "Esta é a regulagem mais mal compreendida da cabine. O número do regulador da parede não é a pressão que a sua pistola vê: o ar perde pressão a cada metro de mangueira e conexão, e cai ainda mais no momento em que você puxa o gatilho. Regular 2,5 bar na parede é como peças são pintadas a 1,6 bar sem ninguém saber.",
      "1. Instale um manômetro na entrada da pistola, ou use uma pistola com manômetro embutido.",
      "2. Puxe o gatilho totalmente aberto — ar fluindo — e leia o manômetro nesse estado. Essa é a sua verdadeira pressão de entrada.",
-     "3. Regule-a para o material: como faixa de trabalho, **base HVLP em torno de 2,0 bar (29 psi) de entrada, verniz HVLP 2,0–2,2 bar, pistolas RP 2,2–2,5 bar**. O primer pode trabalhar a 2,2–2,8 bar.",
+     "3. Regule-a para o material: como faixa de trabalho, base HVLP em torno de 2,0 bar (29 psi) de entrada, verniz HVLP 2,0–2,2 bar, pistolas RP 2,2–2,5 bar. O primer pode trabalhar a 2,2–2,8 bar.",
      "Alta demais é tão ruim quanto baixa demais. Pressão excessiva explode o leque e seca as gotículas antes de pousarem — base granulada, verniz seco, orientação metálica ruim — e desperdiça um terço da sua tinta como overspray. Baixa demais dá gotículas grandes, casca de laranja, metálicos manchados e escorrimentos. Reconfira quando trocar de mangueira ou dividir a linha."
     ]
    },
@@ -463,29 +463,29 @@
     "h": "Leia o leque antes de ler a peça",
     "paras": [
      "Nunca faça do carro a sua peça de teste. Cole papel de mascaramento na parede, segure a pistola à distância normal de aplicação e dispare uma rajada de gatilho total de cerca de um segundo. Leia-o como um boletim:",
-     "**Leque bom:** uma elipse alta e uniforme, molhada no meio, esmaecendo por igual nas duas pontas.",
-     "**Pesado nas duas pontas, leve no meio (dividido):** pressão alta demais para o fluxo de fluido, ou leque aberto demais. Feche um pouco o fluido ou baixe a pressão.",
-     "**Pesado no centro, bordas fracas:** pressão baixa demais, fluido aberto demais, ou material grosso demais.",
-     "**Curvado como uma meia-lua:** um furo de chifre está entupido ou danificado. Limpe a capa; se continuar curvado, a capa está danificada.",
-     "**Mais pesado de um lado:** uma porta lateral está entupida, ou a capa não está assentada reta.",
-     "**Cuspindo ou pulsando:** ar entrando no caminho do fluido — bico solto, gaxeta da agulha danificada, vedação do copo rachada.",
+     "Leque bom: uma elipse alta e uniforme, molhada no meio, esmaecendo por igual nas duas pontas.",
+     "Pesado nas duas pontas, leve no meio (dividido): pressão alta demais para o fluxo de fluido, ou leque aberto demais. Feche um pouco o fluido ou baixe a pressão.",
+     "Pesado no centro, bordas fracas: pressão baixa demais, fluido aberto demais, ou material grosso demais.",
+     "Curvado como uma meia-lua: um furo de chifre está entupido ou danificado. Limpe a capa; se continuar curvado, a capa está danificada.",
+     "Mais pesado de um lado: uma porta lateral está entupida, ou a capa não está assentada reta.",
+     "Cuspindo ou pulsando: ar entrando no caminho do fluido — bico solto, gaxeta da agulha danificada, vedação do copo rachada.",
      "Ajuste numa ordem fixa: pressão primeiro, depois a largura do leque, depois o fluxo de fluido. Leque total — aproximadamente 25–30 cm de altura à distância de aplicação — para portas e capôs; feche-o para colunas e peças pequenas. Regule o botão de fluido para que um gatilho total dê uma demão molhada e uniforme no seu ritmo normal, e então deixe-o quieto."
     ]
    },
    {
     "h": "Distância, velocidade e a regra dos 50%",
     "paras": [
-     "**Distância: 15–20 cm (6–8 polegadas)** da capa à peça para base e verniz. Mantenha a pistola perpendicular à peça e mova o braço inteiro, não o pulso, para que a distância fique constante ao longo da passada.",
-     "**Velocidade: constante, aproximadamente uma peça de um metro de largura em um segundo e meio.** Mais lento constrói molhado e escorre; mais rápido vai seco e fino.",
-     "**Sobreposição: 50% no mínimo, 60–75% para verniz e metálicos.** Menos sobreposição deixa faixas de espessura diferente — bandas nos metálicos, diferenças de brilho no verniz que nenhum polimento iguala.",
+     "Distância: 15–20 cm (6–8 polegadas) da capa à peça para base e verniz. Mantenha a pistola perpendicular à peça e mova o braço inteiro, não o pulso, para que a distância fique constante ao longo da passada.",
+     "Velocidade: constante, aproximadamente uma peça de um metro de largura em um segundo e meio. Mais lento constrói molhado e escorre; mais rápido vai seco e fino.",
+     "Sobreposição: 50% no mínimo, 60–75% para verniz e metálicos. Menos sobreposição deixa faixas de espessura diferente — bandas nos metálicos, diferenças de brilho no verniz que nenhum polimento iguala.",
      "Comece cada passada fora da peça com o gatilho já puxado, e solte antes do fim ainda em movimento. Acionar o gatilho parado despeja um ponto pesado que vira um escorrimento ou uma mancha escura num metálico."
     ]
    },
    {
     "h": "Suprimento de ar e limpeza: o sistema por trás da pistola",
     "paras": [
-     "Uma pistola faminta de ar não consegue atomizar, não importa como você a regule. Pistolas HVLP comumente precisam de **350–450 litros por minuto (12–16 cfm)** de ar livre na pistola. Um compressor pequeno cuja placa promete esse número muitas vezes entrega bem menos em uso contínuo, e o tanque esvazia no meio da peça — é por isso que a primeira metade de um capô parece ótima e a segunda metade vira casca.",
-     "Três coisas decidem se o seu ar é utilizável. **Ar seco:** instale um filtro/purgador de água na cabine e drene-o diariamente; água pela pistola aparece como olhos de peixe, bolhas e cuspidas que imitam uma pistola suja. **Diâmetro da mangueira:** um trecho longo de mangueira estreita de 6 mm pode derrubar um bar inteiro antes da pistola — use **8–10 mm de diâmetro interno**, o mais curta que for prático, com conexões de alto fluxo. Se a pressão da pistola cair mais de aproximadamente 0,3–0,5 bar entre gatilho solto e gatilho puxado, a linha está estrangulando a pistola. **Capacidade com folga:** dimensione o compressor para a demanda da pistola mais pelo menos 30%. Se o motor funciona constantemente enquanto você pinta, ele já é pequeno demais.",
+     "Uma pistola faminta de ar não consegue atomizar, não importa como você a regule. Pistolas HVLP comumente precisam de 350–450 litros por minuto (12–16 cfm) de ar livre na pistola. Um compressor pequeno cuja placa promete esse número muitas vezes entrega bem menos em uso contínuo, e o tanque esvazia no meio da peça — é por isso que a primeira metade de um capô parece ótima e a segunda metade vira casca.",
+     "Três coisas decidem se o seu ar é utilizável. Ar seco: instale um filtro/purgador de água na cabine e drene-o diariamente; água pela pistola aparece como olhos de peixe, bolhas e cuspidas que imitam uma pistola suja. Diâmetro da mangueira: um trecho longo de mangueira estreita de 6 mm pode derrubar um bar inteiro antes da pistola — use 8–10 mm de diâmetro interno, o mais curta que for prático, com conexões de alto fluxo. Se a pressão da pistola cair mais de aproximadamente 0,3–0,5 bar entre gatilho solto e gatilho puxado, a linha está estrangulando a pistola. Capacidade com folga: dimensione o compressor para a demanda da pistola mais pelo menos 30%. Se o motor funciona constantemente enquanto você pinta, ele já é pequeno demais.",
      "A limpeza é a outra metade. A maioria das falhas de leque remonta a tinta seca na capa de ar. Limpe a pistola no mesmo dia, todo dia: enxágue o copo, aplique o limpador pelo caminho do fluido, deixe a capa de molho e limpe seus furos com escovas macias ou palitos de madeira — nunca arame de aço, que alarga os furos além da medida e arruína o leque para sempre. Não deixe o corpo inteiro da pistola de molho durante a noite; isso destrói as vedações, e aí a pistola cospe por mais limpa que a capa esteja. Uma pistola suja também contamina a cor — um floco de prata velha num branco perolizado te custa a peça — e flocos de verniz seco da capa viram os \"pontos de sujeira\" que você culpa na cabine."
     ]
    },
@@ -525,21 +525,21 @@
     "h": "O que torna essas cores difíceis",
     "paras": [
      "Quatro coisas aparecem de novo e de novo.",
-     "**Construção em múltiplas camadas.** Muitas cores de lançamento são de três estágios ou mais: uma camada de fundo colorida, uma camada de efeito translúcida, depois o verniz. Algumas adicionam um verniz tingido por cima. Cada camada é uma variável — se a sua camada de fundo estiver levemente errada, nenhum ajuste na camada de efeito vai resgatar a cor final, porque você está olhando através de uma camada para outra.",
-     "**Pigmentos de efeito com viagem forte.** Pigmentos que mudam de cor (camaleão), alumínio muito fino e perolizados densos são comuns. Essas cores se movem muito entre a vista de frente e o flop — claras de frente, escuras ou acinzentadas em ângulo. Acertar só a vista de frente não é um acerto.",
-     "**Acabamentos foscos e acetinados de fábrica.** Fosco não é um problema de cor, é um problema de brilho, e não pode ser corrigido com polimento — o polimento só o deixa mais brilhante em manchas.",
-     "**Nenhum histórico de variantes.** Numa cor europeia de dez anos, o seu sistema oferece cinco variantes porque milhares de pintores reportaram de volta. Numa cor de dois anos do mercado chinês pode haver uma única fórmula standard e nada mais — nada de \"variante mais clara\", nada de \"flop mais grosso\". Trate a fórmula única como uma hipótese, não como uma resposta."
+     "Construção em múltiplas camadas. Muitas cores de lançamento são de três estágios ou mais: uma camada de fundo colorida, uma camada de efeito translúcida, depois o verniz. Algumas adicionam um verniz tingido por cima. Cada camada é uma variável — se a sua camada de fundo estiver levemente errada, nenhum ajuste na camada de efeito vai resgatar a cor final, porque você está olhando através de uma camada para outra.",
+     "Pigmentos de efeito com viagem forte. Pigmentos que mudam de cor (camaleão), alumínio muito fino e perolizados densos são comuns. Essas cores se movem muito entre a vista de frente e o flop — claras de frente, escuras ou acinzentadas em ângulo. Acertar só a vista de frente não é um acerto.",
+     "Acabamentos foscos e acetinados de fábrica. Fosco não é um problema de cor, é um problema de brilho, e não pode ser corrigido com polimento — o polimento só o deixa mais brilhante em manchas.",
+     "Nenhum histórico de variantes. Numa cor europeia de dez anos, o seu sistema oferece cinco variantes porque milhares de pintores reportaram de volta. Numa cor de dois anos do mercado chinês pode haver uma única fórmula standard e nada mais — nada de \"variante mais clara\", nada de \"flop mais grosso\". Trate a fórmula única como uma hipótese, não como uma resposta."
     ]
    },
    {
     "h": "Encontrando o código da tinta",
     "paras": [
      "Não misture a partir de um nome de cor de um folheto de vendas; nomes são marketing, e o mesmo nome pode cobrir construções diferentes em anos-modelo diferentes. Encontre o código no carro:",
-     "**Etiqueta de conformidade / VIN no batente da porta** — área da coluna B do lado do motorista ou do passageiro. Em muitas dessas marcas, o código da tinta está impresso nessa etiqueta, às vezes como um código alfanumérico curto depois de um título de tinta ou cor.",
-     "**Sob o capô e no porta-malas** — um adesivo separado da cor da carroceria às vezes vive na parte interna do para-lama, no painel frontal ou perto do alojamento do estepe.",
-     "**Área da tampa da porta de carregamento** — vale uma olhada nos EVs mais novos; algumas montadoras colocam etiquetas de informações de serviço ali.",
-     "**As telas e o aplicativo do próprio carro** — várias marcas enterram informações do veículo, incluindo a designação da cor externa, nos menus de serviço ou \"meu carro\" do sistema de infoentretenimento e do aplicativo do proprietário.",
-     "**O próprio VIN** — o seu fornecedor de tintas ou o canal de peças da marca muitas vezes consegue decodificar a cor de fábrica a partir do VIN quando a etiqueta falta.",
+     "Etiqueta de conformidade / VIN no batente da porta — área da coluna B do lado do motorista ou do passageiro. Em muitas dessas marcas, o código da tinta está impresso nessa etiqueta, às vezes como um código alfanumérico curto depois de um título de tinta ou cor.",
+     "Sob o capô e no porta-malas — um adesivo separado da cor da carroceria às vezes vive na parte interna do para-lama, no painel frontal ou perto do alojamento do estepe.",
+     "Área da tampa da porta de carregamento — vale uma olhada nos EVs mais novos; algumas montadoras colocam etiquetas de informações de serviço ali.",
+     "As telas e o aplicativo do próprio carro — várias marcas enterram informações do veículo, incluindo a designação da cor externa, nos menus de serviço ou \"meu carro\" do sistema de infoentretenimento e do aplicativo do proprietário.",
+     "O próprio VIN — o seu fornecedor de tintas ou o canal de peças da marca muitas vezes consegue decodificar a cor de fábrica a partir do VIN quando a etiqueta falta.",
      "Fotografe a etiqueta antes de começar. Se houver dois códigos, um geralmente é a cor da carroceria e o outro uma cor de friso ou de teto — tetos em dois tons são comuns nesses modelos, e aplicar a cor do teto numa porta é uma lição cara."
     ]
    },
@@ -560,10 +560,10 @@
     "h": "Fosco e acetinado: um livro de regras diferente",
     "paras": [
      "Tudo o que as suas mãos querem fazer num acabamento normal está errado no fosco.",
-     "**Sem polimento.** Uma mancha polida numa peça fosca é uma mancha brilhante para sempre; não existe esfumar o brilho de volta para baixo. Pontos de sujeira que você poliria para fora do verniz não podem ser polidos para fora do fosco — conviva com isso, ou refaça a peça.",
-     "**O nível de brilho faz parte da cor.** Vernizes foscos vêm em níveis de brilho diferentes, e o brilho errado lê como a cor errada mesmo que a base esteja perfeita. Faça o cartão de teste com o verniz fosco exato que você vai usar, compare o brilho ao lado da peça vizinha na luz do dia e julgue o cartão devidamente seco — o brilho muda conforme o filme cura.",
-     "**Lógica de peça inteira.** Como o brilho não pode ser esfumado localmente como o alto brilho pode, os reparos foscos te empurram para pintar a peça inteira, de borda a borda, numa aplicação uniforme. Diferenças de umidade viram diferenças de brilho, então distância e sobreposição têm que ser constantes como um metrônomo.",
-     "**A limpeza faz parte do acabamento.** O fosco mostra contaminação de graxa e cera como marcas brilhantes. Desengraxe perfeitamente antes de pintar, e avise o dono de que cera e produtos de lavagem comuns vão mudar o acabamento com o tempo."
+     "Sem polimento. Uma mancha polida numa peça fosca é uma mancha brilhante para sempre; não existe esfumar o brilho de volta para baixo. Pontos de sujeira que você poliria para fora do verniz não podem ser polidos para fora do fosco — conviva com isso, ou refaça a peça.",
+     "O nível de brilho faz parte da cor. Vernizes foscos vêm em níveis de brilho diferentes, e o brilho errado lê como a cor errada mesmo que a base esteja perfeita. Faça o cartão de teste com o verniz fosco exato que você vai usar, compare o brilho ao lado da peça vizinha na luz do dia e julgue o cartão devidamente seco — o brilho muda conforme o filme cura.",
+     "Lógica de peça inteira. Como o brilho não pode ser esfumado localmente como o alto brilho pode, os reparos foscos te empurram para pintar a peça inteira, de borda a borda, numa aplicação uniforme. Diferenças de umidade viram diferenças de brilho, então distância e sobreposição têm que ser constantes como um metrônomo.",
+     "A limpeza faz parte do acabamento. O fosco mostra contaminação de graxa e cera como marcas brilhantes. Desengraxe perfeitamente antes de pintar, e avise o dono de que cera e produtos de lavagem comuns vão mudar o acabamento com o tempo."
     ]
    },
    {
@@ -601,35 +601,35 @@
    {
     "h": "O que a vista de frente e o flop realmente são",
     "paras": [
-     "Uma base metálica ou perolizada é cheia de flocos planos minúsculos — plaquetas de alumínio num metálico, mica revestida num perolizado. Cada floco é um pequeno espelho. Olhe **de frente (a vista de frente)** e você vê a luz refletida direto de volta dos flocos deitados e voltados para você, misturada com a luz dos pigmentos. A vista de frente é clara, e é onde o matiz vive em sua maior parte.",
-     "Ande para o lado e olhe ao longo da peça num **ângulo raso (o flop)**. Agora os flocos planos refletem a luz para longe do seu olho, como um espelho inclinado para o lado errado. Você vê muito menos reflexo dos flocos e muito mais do pigmento embaixo, então o flop é mais escuro, e muitas vezes levemente diferente no matiz. A diferença entre a vista de frente e o flop se chama **viagem**. A prata viaja muito; um champanhe dourado fino viaja menos; um metálico grosso viaja dramaticamente.",
-     "Duas coisas determinam a viagem: **tamanho dos flocos** e **orientação dos flocos**. Flocos grossos dão brilho forte, vista de frente clara e um flop escuro e contrastante. Flocos finos dão uma vista de frente suave e acetinada e um flop mais próximo da vista de frente. A orientação é o quão deitados os flocos ficam: deitados e paralelos, agem como uma folha de espelhos — vista de frente clara, flop escuro. De pé em ângulos aleatórios, dispersam a luz para todo lado — vista de frente mais fosca e acinzentada, flop mais claro e leitoso. Quase tudo o que você faz com a pistola muda a orientação."
+     "Uma base metálica ou perolizada é cheia de flocos planos minúsculos — plaquetas de alumínio num metálico, mica revestida num perolizado. Cada floco é um pequeno espelho. Olhe de frente (a vista de frente) e você vê a luz refletida direto de volta dos flocos deitados e voltados para você, misturada com a luz dos pigmentos. A vista de frente é clara, e é onde o matiz vive em sua maior parte.",
+     "Ande para o lado e olhe ao longo da peça num ângulo raso (o flop). Agora os flocos planos refletem a luz para longe do seu olho, como um espelho inclinado para o lado errado. Você vê muito menos reflexo dos flocos e muito mais do pigmento embaixo, então o flop é mais escuro, e muitas vezes levemente diferente no matiz. A diferença entre a vista de frente e o flop se chama viagem. A prata viaja muito; um champanhe dourado fino viaja menos; um metálico grosso viaja dramaticamente.",
+     "Duas coisas determinam a viagem: tamanho dos flocos e orientação dos flocos. Flocos grossos dão brilho forte, vista de frente clara e um flop escuro e contrastante. Flocos finos dão uma vista de frente suave e acetinada e um flop mais próximo da vista de frente. A orientação é o quão deitados os flocos ficam: deitados e paralelos, agem como uma folha de espelhos — vista de frente clara, flop escuro. De pé em ângulos aleatórios, dispersam a luz para todo lado — vista de frente mais fosca e acinzentada, flop mais claro e leitoso. Quase tudo o que você faz com a pistola muda a orientação."
     ]
    },
    {
     "h": "Por que um reparo bate de frente e falha a 45 graus",
     "paras": [
      "O seu reparo e a peça de fábrica podem compartilhar a mesma fórmula e ainda assim viajar diferente, porque a viagem se constrói durante a aplicação, não na lata. A fábrica aplicou sob distância, velocidade e espessura de filme controladas por robô; você aplica à mão, e cada variável que você muda rearranja os flocos.",
-     "Aplique **mais molhado, mais perto ou mais devagar**, e os flocos têm tempo e solvente para afundar, flutuar e assentar, terminando aleatórios e afogados: a vista de frente escurece, o flop fica enlameado. Aplique **mais seco, de mais longe**, e as gotículas chegam meio secas; os flocos congelam onde pousam, numa camada mais plana e uniforme: a vista de frente clareia, o flop afia."
+     "Aplique mais molhado, mais perto ou mais devagar, e os flocos têm tempo e solvente para afundar, flutuar e assentar, terminando aleatórios e afogados: a vista de frente escurece, o flop fica enlameado. Aplique mais seco, de mais longe, e as gotículas chegam meio secas; os flocos congelam onde pousam, numa camada mais plana e uniforme: a vista de frente clareia, o flop afia."
     ]
    },
    {
     "h": "Lendo um cartão de prova em três ângulos",
     "paras": [
      "Nunca julgue uma cor de efeito pela lata, por um catálogo ou por um ângulo só. Aplique o cartão exatamente como você vai aplicar o serviço — mesmas demãos, regulagens e demão de efeito final — deixe-o secar, envernize se o serviço leva verniz, e então leia-o na luz do dia contra a peça ao lado do reparo:",
-     "1. **De frente (cerca de 90°):** cartão plano contra a peça, olhe direto para ele. Isso julga o matiz e a luminosidade.",
-     "2. **45 graus:** o ângulo que os donos veem ao se aproximar do carro, e onde vive a maioria dos desencontros.",
-     "3. **Quase rasante (quase ao longo da superfície):** o flop verdadeiro — o quão escuro ele fica, e se o seu matiz pende para cinza, marrom, azul ou verde contra a peça.",
+     "1. De frente (cerca de 90°): cartão plano contra a peça, olhe direto para ele. Isso julga o matiz e a luminosidade.",
+     "2. 45 graus: o ângulo que os donos veem ao se aproximar do carro, e onde vive a maioria dos desencontros.",
+     "3. Quase rasante (quase ao longo da superfície): o flop verdadeiro — o quão escuro ele fica, e se o seu matiz pende para cinza, marrom, azul ou verde contra a peça.",
      "Leia a luminosidade primeiro, depois o matiz, em cada ângulo separadamente. Um cartão pode estar certo na luminosidade e errado no matiz só no flop — essa combinação é informação, não fracasso. Ela te diz qual alavanca puxar."
     ]
    },
    {
     "h": "Ajustando o flop: as suas quatro alavancas",
     "paras": [
-     "**Alavanca 1 — Tamanho dos flocos na fórmula.** Flop escuro e contrastante demais com brilho grosso: o pigmento é grosso demais. Cor sem vida, flop próximo demais da vista de frente: fino demais. Isso é mudança de fórmula — troque para a variante mais fina ou mais grossa. Nenhuma técnica imita um tamanho de floco diferente.",
-     "**Alavanca 2 — Proporção de pérola.** Adicionar pérola fortalece o efeito e geralmente clareia e ilumina o flop; demais torna o flop leitoso e empalidece a vista de frente. Trabalhe em passos pequenos — alguns por cento de cada vez — e refaça o cartão depois de cada um.",
-     "**Alavanca 3 — A demão de queda (demão de efeito).** A sua alavanca de técnica mais forte. Depois que as demãos de cobertura evaporarem, termine com uma **demão de queda** leve e uniforme: distância ampliada para **25–30 cm**, pressão de entrada baixada levemente (em torno de **1,5–1,8 bar** numa HVLP), velocidade da pistola maior — uma névoa fina que pousa quase seca. Os flocos dessa última camada assentam planos e uniformes, e é essa camada que o olho mais lê. Uma demão de queda ausente, ou aplicada molhada, é a causa número um de desencontro de flop em cores que, de resto, estão corretas.",
-     "**Alavanca 4 — Velocidade do diluente.** Um diluente mais lento mantém o filme aberto por mais tempo: os flocos se orientam mais planos, mas podem flutuar e manchar em peças grandes. Um diluente mais rápido congela os flocos mais cedo — mais seguro contra manchas no frio, mas pode deixar a vista de frente granulada e o flop fraco. Combine o diluente com a temperatura e o tamanho da peça, idêntico entre o cartão e o carro, ou o cartão está mentindo para você."
+     "Alavanca 1 — Tamanho dos flocos na fórmula. Flop escuro e contrastante demais com brilho grosso: o pigmento é grosso demais. Cor sem vida, flop próximo demais da vista de frente: fino demais. Isso é mudança de fórmula — troque para a variante mais fina ou mais grossa. Nenhuma técnica imita um tamanho de floco diferente.",
+     "Alavanca 2 — Proporção de pérola. Adicionar pérola fortalece o efeito e geralmente clareia e ilumina o flop; demais torna o flop leitoso e empalidece a vista de frente. Trabalhe em passos pequenos — alguns por cento de cada vez — e refaça o cartão depois de cada um.",
+     "Alavanca 3 — A demão de queda (demão de efeito). A sua alavanca de técnica mais forte. Depois que as demãos de cobertura evaporarem, termine com uma demão de queda leve e uniforme: distância ampliada para 25–30 cm, pressão de entrada baixada levemente (em torno de 1,5–1,8 bar numa HVLP), velocidade da pistola maior — uma névoa fina que pousa quase seca. Os flocos dessa última camada assentam planos e uniformes, e é essa camada que o olho mais lê. Uma demão de queda ausente, ou aplicada molhada, é a causa número um de desencontro de flop em cores que, de resto, estão corretas.",
+     "Alavanca 4 — Velocidade do diluente. Um diluente mais lento mantém o filme aberto por mais tempo: os flocos se orientam mais planos, mas podem flutuar e manchar em peças grandes. Um diluente mais rápido congela os flocos mais cedo — mais seguro contra manchas no frio, mas pode deixar a vista de frente granulada e o flop fraco. Combine o diluente com a temperatura e o tamanho da peça, idêntico entre o cartão e o carro, ou o cartão está mentindo para você."
     ]
    },
    {
@@ -641,11 +641,11 @@
    {
     "h": "Armadilhas específicas por cor, e a última conferência antes do verniz",
     "paras": [
-     "**Prata.** A cor de maior viagem que você vai encontrar, e a menos tolerante. Ela mostra cada falha de orientação como uma mancha visível, e o seu flop fica cinza-azulado quando os flocos estão desorientados. Aplique-a seca e uniforme, demão de queda completa, esfumado amplo — um reparo de borda em prata aplicado molhado é uma repintura esperando para acontecer.",
-     "**Champanhes e dourados claros.** Flocos finos, flop quente, e uma armadilha: o flop pende para marrom e sujo com aplicação molhada, o que o dono lê como \"outra cor\" mesmo quando a vista de frente está perfeita. Mantenha as demãos finas e conte-as — uma demão extra aprofunda visivelmente o flop.",
-     "**Branco perolizado (três estágios).** Camada de fundo, camada de pérola, verniz — e a contagem de demãos de pérola *é* a cor. Uma a mais: cremoso e amarelado na vista de frente, flop leitoso. Uma a menos: sem vida e cinzento ao lado da peça de fábrica. Aplique um cartão com uma, duas e três demãos de pérola lado a lado, escolha a contagem na luz do dia e então a reproduza exatamente no carro.",
-     "E a regra de decisão: se a **vista de frente** está errada no matiz ou na luminosidade num cartão devidamente seco e envernizado, a fórmula está errada — ajuste a cor. Se a vista de frente está certa e só o **flop** está fora, comece pela técnica — demão de queda, distância, pressão, diluente, contagem de demãos — e mude o tamanho dos flocos ou a proporção de pérola só quando a técnica tiver sido mantida constante no cartão e o flop ainda assim não vier. Acertar pigmentos para consertar um problema de flop corrompe a vista de frente que você já tinha certa, e você acaba correndo atrás dos dois ângulos em círculos.",
-     "O verniz aprofunda tudo: escurece levemente a vista de frente e torna as falhas de flop mais visíveis, não menos. Portanto, o ponto de decisão é **antes** de o verniz entrar. Leve o cartão seco e a peça para a luz do dia de verdade e leia os três ângulos uma última vez. As luzes da cabine são generosas; a luz do dia é honesta, e é a luz em que o dono vai te julgar. Corrija um flop ruim na etapa da base, onde ele custa uma demão de tinta — depois do verniz, ele custa um dia da sua vida."
+     "Prata. A cor de maior viagem que você vai encontrar, e a menos tolerante. Ela mostra cada falha de orientação como uma mancha visível, e o seu flop fica cinza-azulado quando os flocos estão desorientados. Aplique-a seca e uniforme, demão de queda completa, esfumado amplo — um reparo de borda em prata aplicado molhado é uma repintura esperando para acontecer.",
+     "Champanhes e dourados claros. Flocos finos, flop quente, e uma armadilha: o flop pende para marrom e sujo com aplicação molhada, o que o dono lê como \"outra cor\" mesmo quando a vista de frente está perfeita. Mantenha as demãos finas e conte-as — uma demão extra aprofunda visivelmente o flop.",
+     "Branco perolizado (três estágios). Camada de fundo, camada de pérola, verniz — e a contagem de demãos de pérola *é* a cor. Uma a mais: cremoso e amarelado na vista de frente, flop leitoso. Uma a menos: sem vida e cinzento ao lado da peça de fábrica. Aplique um cartão com uma, duas e três demãos de pérola lado a lado, escolha a contagem na luz do dia e então a reproduza exatamente no carro.",
+     "E a regra de decisão: se a vista de frente está errada no matiz ou na luminosidade num cartão devidamente seco e envernizado, a fórmula está errada — ajuste a cor. Se a vista de frente está certa e só o flop está fora, comece pela técnica — demão de queda, distância, pressão, diluente, contagem de demãos — e mude o tamanho dos flocos ou a proporção de pérola só quando a técnica tiver sido mantida constante no cartão e o flop ainda assim não vier. Acertar pigmentos para consertar um problema de flop corrompe a vista de frente que você já tinha certa, e você acaba correndo atrás dos dois ângulos em círculos.",
+     "O verniz aprofunda tudo: escurece levemente a vista de frente e torna as falhas de flop mais visíveis, não menos. Portanto, o ponto de decisão é antes de o verniz entrar. Leve o cartão seco e a peça para a luz do dia de verdade e leia os três ângulos uma última vez. As luzes da cabine são generosas; a luz do dia é honesta, e é a luz em que o dono vai te julgar. Corrija um flop ruim na etapa da base, onde ele custa uma demão de tinta — depois do verniz, ele custa um dia da sua vida."
     ]
    }
   ]
@@ -670,10 +670,10 @@
     "h": "Por que os riscos voltam: o mecanismo",
     "paras": [
      "Um risco é um sulco. Lixar massa com uma grana grossa — digamos P80 ou P120 — corta sulcos na superfície, e cada grana mais fina que se segue tem um único trabalho: substituir aqueles sulcos por outros mais rasos, até ficarem finos demais para o olho e rasos demais para importar. Marcas aparecendo através da pintura significa que essa corrente se quebrou em algum lugar. Acontece de quatro maneiras:",
-     "1. **O risco foi enterrado, não removido.** O primer de enchimento aplicado sobre riscos grossos demais flui para dentro dos sulcos e parece liso molhado. Depois ele cura e encolhe — todos os produtos 2K encolhem conforme se reticulam e perdem solvente — para dentro dos sulcos, reproduzindo-os fielmente na superfície. Você lixou o primer até ficar liso, mas a lisura era temporária.",
-     "2. **O solvente incha as bordas do risco.** Os solventes da base amolecem o material no fundo e nas bordas de um risco enterrado. As bordas incham, o risco efetivamente se abre e, conforme o solvente sai, ele assenta de volta no formato do sulco. É por isso que as marcas muitas vezes só aparecem depois que a cor entra, numa peça que parecia perfeita no primer.",
-     "3. **A massa encolhe para dentro dos próprios riscos.** A massa poliéster continua encolhendo devagar por horas depois de parecer dura. Acabe-a cedo demais, aplique primer sobre ela cedo demais, ou acabe-a grossa demais, e a massa afunda nos próprios sulcos de lixamento conforme assenta — levando tudo acima dela junto.",
-     "4. **Você lixou até atravessar.** Numa borda ou ponto alto, o primer é lixado até a massa, ou a massa até o metal. A camada exposta bebe solvente de maneira diferente, a fronteira incha de forma desigual e o contorno do reparo aparece — o \"mapa\" sob a tinta.",
+     "1. O risco foi enterrado, não removido. O primer de enchimento aplicado sobre riscos grossos demais flui para dentro dos sulcos e parece liso molhado. Depois ele cura e encolhe — todos os produtos 2K encolhem conforme se reticulam e perdem solvente — para dentro dos sulcos, reproduzindo-os fielmente na superfície. Você lixou o primer até ficar liso, mas a lisura era temporária.",
+     "2. O solvente incha as bordas do risco. Os solventes da base amolecem o material no fundo e nas bordas de um risco enterrado. As bordas incham, o risco efetivamente se abre e, conforme o solvente sai, ele assenta de volta no formato do sulco. É por isso que as marcas muitas vezes só aparecem depois que a cor entra, numa peça que parecia perfeita no primer.",
+     "3. A massa encolhe para dentro dos próprios riscos. A massa poliéster continua encolhendo devagar por horas depois de parecer dura. Acabe-a cedo demais, aplique primer sobre ela cedo demais, ou acabe-a grossa demais, e a massa afunda nos próprios sulcos de lixamento conforme assenta — levando tudo acima dela junto.",
+     "4. Você lixou até atravessar. Numa borda ou ponto alto, o primer é lixado até a massa, ou a massa até o metal. A camada exposta bebe solvente de maneira diferente, a fronteira incha de forma desigual e o contorno do reparo aparece — o \"mapa\" sob a tinta.",
      "Note o que os quatro têm em comum: o problema é criado horas antes de a cor ser aplicada, e nenhuma técnica de pistola o corrige."
     ]
    },
@@ -681,10 +681,10 @@
     "h": "A escada de granas: cada etapa, sem pulos",
     "paras": [
      "A escada existe porque cada grana só consegue remover os riscos da grana aproximadamente um degrau mais grossa. Pule um degrau e a lixa fina pule os topos dos sulcos profundos sem jamais alcançar seus fundos — a superfície parece lixada, e os sulcos continuam lá.",
-     "**Etapa da massa.** Dê forma com P80–P120. Depois refine com P180, depois P240. Nunca aplique primer sobre massa acabada mais grossa do que P240; riscos de P180 sob o primer são a causa mais comum de marcas voltarem. Em áreas planas grandes, use um taco longo e passadas cruzadas — uma lixadeira roto-orbital sozinha deixa seu próprio padrão de arcos que adora reaparecer.",
-     "**Etapa do primer de enchimento.** O primer precisa de espessura de filme suficiente para preencher os riscos de P240 — demãos de verdade, geralmente 2–3, não uma empoeirada. Depois ele tem que curar por completo antes de você tocá-lo com lixa: a 20 °C isso é tipicamente 3–4 horas de secagem ao ar, ou siga o cronograma de estufagem/IR do produto. Lixar primer não curado é uma armadilha: ele lixa lindamente liso porque ainda está macio, depois termina de encolher depois que você pintou, e leva a sua superfície lisa para dentro de cada risco junto.",
-     "**Preparação final.** Nivele o primer curado com P320–P400 a seco, depois acabe em P500 a seco (ou P600–P800 com água) sob a base. Cores sólidas perdoam P400 a seco; metálicos e perolizados, não — sob um metálico, pare em P500 a seco ou P800 com água, porque o floco assenta nos riscos e os delineia na luz. O que cabe sob a base é um campo uniforme de riscos finos e regulares — nada mais grosso em lugar nenhum, incluindo os pontos que você \"só retocou rapidinho\" com um pedaço de lixa grossa.",
-     "**Entre cada etapa, limpe.** Sopre e limpe antes de ir mais fino. Um grão de lixa P80 carregado sob a sua lixa P240 corta um sulco profundo aleatório através da peça inteira — o famoso risco perdido que aparece do nada. Troque a água do lixamento úmido com frequência pela mesma razão."
+     "Etapa da massa. Dê forma com P80–P120. Depois refine com P180, depois P240. Nunca aplique primer sobre massa acabada mais grossa do que P240; riscos de P180 sob o primer são a causa mais comum de marcas voltarem. Em áreas planas grandes, use um taco longo e passadas cruzadas — uma lixadeira roto-orbital sozinha deixa seu próprio padrão de arcos que adora reaparecer.",
+     "Etapa do primer de enchimento. O primer precisa de espessura de filme suficiente para preencher os riscos de P240 — demãos de verdade, geralmente 2–3, não uma empoeirada. Depois ele tem que curar por completo antes de você tocá-lo com lixa: a 20 °C isso é tipicamente 3–4 horas de secagem ao ar, ou siga o cronograma de estufagem/IR do produto. Lixar primer não curado é uma armadilha: ele lixa lindamente liso porque ainda está macio, depois termina de encolher depois que você pintou, e leva a sua superfície lisa para dentro de cada risco junto.",
+     "Preparação final. Nivele o primer curado com P320–P400 a seco, depois acabe em P500 a seco (ou P600–P800 com água) sob a base. Cores sólidas perdoam P400 a seco; metálicos e perolizados, não — sob um metálico, pare em P500 a seco ou P800 com água, porque o floco assenta nos riscos e os delineia na luz. O que cabe sob a base é um campo uniforme de riscos finos e regulares — nada mais grosso em lugar nenhum, incluindo os pontos que você \"só retocou rapidinho\" com um pedaço de lixa grossa.",
+     "Entre cada etapa, limpe. Sopre e limpe antes de ir mais fino. Um grão de lixa P80 carregado sob a sua lixa P240 corta um sulco profundo aleatório através da peça inteira — o famoso risco perdido que aparece do nada. Troque a água do lixamento úmido com frequência pela mesma razão."
     ]
    },
    {
@@ -698,10 +698,10 @@
     "h": "Diagnóstico: etapa da massa ou etapa da preparação?",
     "paras": [
      "Quando as marcas voltam, leia-as primeiro:",
-     "**Linhas longas, retas e direcionais por todo o reparo, visíveis também no primer** — riscos grossos de massa (P80/P120) que nunca foram refinados para fora. Etapa da massa.",
-     "**Linhas finas que só apareceram depois da cor ou do verniz, seguindo o seu padrão final de lixamento** — preparação final grossa demais para a cor, ou primer lixado antes de curar e que encolheu depois. Etapa da preparação.",
-     "**O contorno do próprio reparo, um anel ou uma borda de mapa** — lixamento até atravessar na borda do esfumado, ou encolhimento da massa puxando o remendo inteiro para baixo. Olhe para a borda, não para o meio.",
-     "**Uma única linha profunda e aleatória entre as finas** — um grão de lixa carregado ou uma borda de lixa rasgada. Um problema de organização, não de sistema.",
+     "Linhas longas, retas e direcionais por todo o reparo, visíveis também no primer — riscos grossos de massa (P80/P120) que nunca foram refinados para fora. Etapa da massa.",
+     "Linhas finas que só apareceram depois da cor ou do verniz, seguindo o seu padrão final de lixamento — preparação final grossa demais para a cor, ou primer lixado antes de curar e que encolheu depois. Etapa da preparação.",
+     "O contorno do próprio reparo, um anel ou uma borda de mapa — lixamento até atravessar na borda do esfumado, ou encolhimento da massa puxando o remendo inteiro para baixo. Olhe para a borda, não para o meio.",
+     "Uma única linha profunda e aleatória entre as finas — um grão de lixa carregado ou uma borda de lixa rasgada. Um problema de organização, não de sistema.",
      "O diagnóstico decide a correção."
     ]
    },
@@ -820,11 +820,11 @@
     "h": "De onde a poeira realmente vem",
     "paras": [
      "Os pintores culpam \"o ar\", mas se você rastrear os pontos de sujeira de volta, eles quase sempre vêm de cinco lugares que você controla:",
-     "1. **A própria cabine.** Filtros de admissão carregados ou rasgados param de filtrar e começam a soltar; um piso e paredes sujos guardam poeira que o fluxo de ar pega no momento em que você começa a pintar. Uma cabine que nunca é lavada é um reservatório de poeira com um ventilador acoplado.",
-     "2. **O carro.** Caixas de roda, vãos de peças, batentes de porta, a parte de baixo de um capô — a poeira se esconde em cada reentrância e a sua pistola de sopro ou a remove antes do mascaramento ou a entrega na sua tinta molhada durante a aplicação. A poeira também entra montada nos pneus e no próprio papel de mascaramento.",
-     "3. **Você.** Roupas de rua são uma fábrica de fibras. Um macacão de pintura antiestático adequado, um capuz e luvas não são vaidade de uniforme — o pintor se inclina sobre cada peça, e o que a manga dele soltar pousa no verniz.",
-     "4. **Uso errado do pano pega-pó.** Um pano pega-pó arrastado com força sobre uma peça deixa resíduo de tack que vira pontos de sujeira. Pior é o pano seco e gasto que é sacudido sobre o carro, ou o pano usado em massa nua e depois na superfície final, carregando grana com ele.",
-     "5. **A mangueira de ar.** Ela se arrasta pelo chão, pega tudo, e depois chicoteia sobre a borda da peça enquanto você trabalha. Uma mangueira que esteve no chão é uma corda suja que você está puxando sobre tinta molhada."
+     "1. A própria cabine. Filtros de admissão carregados ou rasgados param de filtrar e começam a soltar; um piso e paredes sujos guardam poeira que o fluxo de ar pega no momento em que você começa a pintar. Uma cabine que nunca é lavada é um reservatório de poeira com um ventilador acoplado.",
+     "2. O carro. Caixas de roda, vãos de peças, batentes de porta, a parte de baixo de um capô — a poeira se esconde em cada reentrância e a sua pistola de sopro ou a remove antes do mascaramento ou a entrega na sua tinta molhada durante a aplicação. A poeira também entra montada nos pneus e no próprio papel de mascaramento.",
+     "3. Você. Roupas de rua são uma fábrica de fibras. Um macacão de pintura antiestático adequado, um capuz e luvas não são vaidade de uniforme — o pintor se inclina sobre cada peça, e o que a manga dele soltar pousa no verniz.",
+     "4. Uso errado do pano pega-pó. Um pano pega-pó arrastado com força sobre uma peça deixa resíduo de tack que vira pontos de sujeira. Pior é o pano seco e gasto que é sacudido sobre o carro, ou o pano usado em massa nua e depois na superfície final, carregando grana com ele.",
+     "5. A mangueira de ar. Ela se arrasta pelo chão, pega tudo, e depois chicoteia sobre a borda da peça enquanto você trabalha. Uma mangueira que esteve no chão é uma corda suja que você está puxando sobre tinta molhada."
     ]
    },
    {
@@ -838,19 +838,19 @@
    {
     "h": "Um ponto de sujeira na base não é um ponto de sujeira no verniz",
     "paras": [
-     "**Na base:** se um ponto de sujeira pousar na cor, não tente arrancá-lo com uma unha ou uma lâmina enquanto estiver molhado — você vai deixar uma cratera e uma marca dez vezes maior do que o ponto. Deixe a demão evaporar por completo, depois lixe o ponto até ficar plano com P800–P1000 (a seco, num taco pequeno ou numa lima de pontos/pedra de lixamento), sopre, passe o pano pega-pó levemente e continue com a próxima demão. A etapa da cor perdoa isso por completo porque mais cor está vindo.",
-     "**No verniz:** um ponto de sujeira no verniz molhado se deixa em paz. Ponto final. Qualquer coisa que você tocar enquanto o verniz estiver molhado vira uma mancha, um escorrimento ou uma impressão digital num filme que você não consegue reparar invisivelmente. O verniz é despontuado depois da cura — é para isso que serve a próxima etapa. A única exceção é um inseto grande ou uma fibra assentada na superfície nos primeiros momentos, levantada reta para cima e para fora com uma pinça fina ou uma ponta de agulha sem arrastar — e mesmo isso é uma decisão de julgamento da qual você vai se arrepender metade das vezes."
+     "Na base: se um ponto de sujeira pousar na cor, não tente arrancá-lo com uma unha ou uma lâmina enquanto estiver molhado — você vai deixar uma cratera e uma marca dez vezes maior do que o ponto. Deixe a demão evaporar por completo, depois lixe o ponto até ficar plano com P800–P1000 (a seco, num taco pequeno ou numa lima de pontos/pedra de lixamento), sopre, passe o pano pega-pó levemente e continue com a próxima demão. A etapa da cor perdoa isso por completo porque mais cor está vindo.",
+     "No verniz: um ponto de sujeira no verniz molhado se deixa em paz. Ponto final. Qualquer coisa que você tocar enquanto o verniz estiver molhado vira uma mancha, um escorrimento ou uma impressão digital num filme que você não consegue reparar invisivelmente. O verniz é despontuado depois da cura — é para isso que serve a próxima etapa. A única exceção é um inseto grande ou uma fibra assentada na superfície nos primeiros momentos, levantada reta para cima e para fora com uma pinça fina ou uma ponta de agulha sem arrastar — e mesmo isso é uma decisão de julgamento da qual você vai se arrepender metade das vezes."
     ]
    },
    {
     "h": "Despontuando e polindo verniz curado: o procedimento completo",
     "paras": [
      "Trabalhe só sobre verniz totalmente curado — a janela de 24–48 horas depois da estufagem ou da secagem ao ar, quando o filme está duro o bastante para lixar limpo, mas ainda não está duro como pedra. Então:",
-     "1. **Isole o ponto.** Lixe com água usando P1500 num taco rígido pequeno ou num taco de despontuar dedicado, só sobre o próprio ponto, com água e uma gota de sabão. Mantenha o ponto lixado do tamanho de uma moeda. No momento em que você começa a lixar a peça inteira \"para garantir\", você transformou um conserto de dois minutos num serviço de polimento de peça inteira com desencontro de casca de laranja.",
-     "2. **Refine o risco.** Siga com P2000, depois P3000 (disco ou folha, úmido), cada etapa levemente mais larga do que a anterior, até o risco de lixamento ficar uniforme e fino. Pular do P1500 direto para a massa de corte é por que as peças voltam nebulosas: a massa não consegue remover um risco de P1500, só consegue arredondá-lo e escondê-lo até a primeira lavagem.",
-     "3. **Massa de corte.** Use uma massa de corte numa boina de espuma firme ou de lã. Velocidade da máquina moderada — aproximadamente 1.200–1.800 rpm numa politriz rotativa, ou as regulagens intermediárias numa politriz roto-orbital. Deixe a massa fazer o trabalho: pressão leve, passadas lentas, mantenha a boina plana e em movimento. Pressão pesada e velocidade alta geram calor, e calor no verniz significa névoa, queima até atravessar, ou uma peça que incha e morre fosca.",
-     "4. **Respeite as bordas absolutamente.** Nunca passe a boina sobre uma borda, um vinco ou um canto de peça com a máquina ligada — o filme é mais fino ali e a boina corta mais rápido ali. Pula *até* as bordas, proteja-as com fita se a peça permitir, e termine os últimos centímetros à mão. Mais tinta é polida até atravessar nas bordas em cinco segundos descuidados do que numa hora de trabalho em peça plana.",
-     "5. **Refine e acabe.** Siga a etapa de corte com um lustrador fino de acabamento numa boina macia para remover as marcas da própria massa. Limpe com uma microfibra limpa e um limpador de peça para retirar os óleos de polimento — os óleos preenchem os hologramas e mentem para você; a peça tem que ser julgada limpa."
+     "1. Isole o ponto. Lixe com água usando P1500 num taco rígido pequeno ou num taco de despontuar dedicado, só sobre o próprio ponto, com água e uma gota de sabão. Mantenha o ponto lixado do tamanho de uma moeda. No momento em que você começa a lixar a peça inteira \"para garantir\", você transformou um conserto de dois minutos num serviço de polimento de peça inteira com desencontro de casca de laranja.",
+     "2. Refine o risco. Siga com P2000, depois P3000 (disco ou folha, úmido), cada etapa levemente mais larga do que a anterior, até o risco de lixamento ficar uniforme e fino. Pular do P1500 direto para a massa de corte é por que as peças voltam nebulosas: a massa não consegue remover um risco de P1500, só consegue arredondá-lo e escondê-lo até a primeira lavagem.",
+     "3. Massa de corte. Use uma massa de corte numa boina de espuma firme ou de lã. Velocidade da máquina moderada — aproximadamente 1.200–1.800 rpm numa politriz rotativa, ou as regulagens intermediárias numa politriz roto-orbital. Deixe a massa fazer o trabalho: pressão leve, passadas lentas, mantenha a boina plana e em movimento. Pressão pesada e velocidade alta geram calor, e calor no verniz significa névoa, queima até atravessar, ou uma peça que incha e morre fosca.",
+     "4. Respeite as bordas absolutamente. Nunca passe a boina sobre uma borda, um vinco ou um canto de peça com a máquina ligada — o filme é mais fino ali e a boina corta mais rápido ali. Pula *até* as bordas, proteja-as com fita se a peça permitir, e termine os últimos centímetros à mão. Mais tinta é polida até atravessar nas bordas em cinco segundos descuidados do que numa hora de trabalho em peça plana.",
+     "5. Refine e acabe. Siga a etapa de corte com um lustrador fino de acabamento numa boina macia para remover as marcas da própria massa. Limpe com uma microfibra limpa e um limpador de peça para retirar os óleos de polimento — os óleos preenchem os hologramas e mentem para você; a peça tem que ser julgada limpa."
     ]
    },
    {
