@@ -9,7 +9,8 @@ import SocialWidget from './components/SocialWidget.vue'
 import VideoCard from './components/VideoCard.vue'
 import { VIDEOS } from './data/videos.js'
 import { DOCS, DOC_PAGES, VIEW_BTN, DOC_LANGS } from './data/docs.js'
-import { fetchCategories, fetchKeywords, fetchProducts, fetchProductDetail, fetchBrands, demoBrands, fetchFormulaBrands, fetchFormulaModels, fetchFormulaSearch, fetchFormulaDetail, fetchCustomPage } from './api.js'
+import { MSG } from './data/message.js'
+import { fetchCategories, fetchKeywords, fetchProducts, fetchProductDetail, fetchBrands, demoBrands, fetchFormulaBrands, fetchFormulaModels, fetchFormulaSearch, fetchFormulaDetail, fetchCustomPage, submitRfq } from './api.js'
 import { siteConfig } from './siteConfig.js'
 import { LANGS, locale, setLocale, t, tx, localizedConfig, specKeyLabel } from './i18n.js'
 import { CURRENCIES, displayCode, baseCode, isConverted, formatPrice, initFx, setDisplay, currencyForLocale } from './utils/currency.js'
@@ -48,6 +49,28 @@ const docFile = (d, code) => d.files?.[code] || d.file
 // A language link is shown ONLY when a real file in that language
 // exists for the document (English always; others via the files map).
 const docLangs = (d) => DOC_LANGS.filter((l) => l.code === 'en' || d.files?.[l.code])
+// Message board: a page-style form that posts into the RFQ inbox
+// (productName tagged), so messages land in the admin's RFQ list.
+const msgStr = computed(() => MSG[locale.value] || MSG.en)
+const msgForm = ref({ name: '', company: '', country: '', contact: '', message: '' })
+const msgState = ref('idle') // 'idle' | 'sending' | 'done' | 'error'
+function openMessage() {
+  view.value = 'message'
+  currentPageLabel.value = 'message'; trackView('message')
+  window.scrollTo({ top: 0 })
+  if (window.location.pathname !== '/message') history.pushState(null, '', '/message')
+}
+async function submitMessage() {
+  const f = msgForm.value
+  if (!f.name.trim() || !f.contact.trim() || !f.message.trim()) { msgState.value = 'error'; return }
+  msgState.value = 'sending'
+  const ok = await submitRfq({ name: f.name.trim(), company: f.company.trim(), country: f.country.trim(), contact: f.contact.trim(), productName: '留言板留言', quantity: '', message: f.message.trim() })
+  msgState.value = ok ? 'done' : 'error'
+}
+function resetMessage() {
+  msgForm.value = { name: '', company: '', country: '', contact: '', message: '' }
+  msgState.value = 'idle'
+}
 const categories = ref([])
 const products = ref([])
 const productsPage = ref(1)
@@ -191,6 +214,7 @@ async function onNav(item) {
     if (String(item.link || '').startsWith('#brand/')) { await openBrandSection(item); return }
     if (item.link === '#tds') { openDocs('tds'); return }
     if (item.link === '#sds') { openDocs('sds'); return }
+    if (item.link === '#message') { openMessage(); return }
     // The RFQ form is a modal now, not a page section: #rfq opens it
     // from whatever view the visitor is on.
     if (item.link === '#rfq') { openRfqModal(); return }
@@ -489,7 +513,7 @@ function openDocs(kind) {
 }
 async function goHome() {
   view.value = 'home'
-  if (['/videos', '/tds', '/sds'].includes(window.location.pathname)) history.pushState(null, '', '/')
+  if (['/videos', '/tds', '/sds', '/message'].includes(window.location.pathname)) history.pushState(null, '', '/')
   clearPageHash()
   // Landing on home must match what a refresh shows: clear any
   // catalogue filter (category / brand / search), restart paging and
@@ -876,6 +900,11 @@ onMounted(async () => {
     view.value = 'docs'
     currentPageLabel.value = onDocsPath(); trackView(onDocsPath())
   }
+  const onMessagePath = () => window.location.pathname.replace(/\/+$/, '') === '/message'
+  if (onMessagePath()) {
+    view.value = 'message'
+    currentPageLabel.value = 'message'; trackView('message')
+  }
   await refreshCatalogue()
   if (!demoMode.value) initFx(siteConfig.baseCurrency, locale.value)
   window.addEventListener('popstate', () => {
@@ -890,6 +919,11 @@ onMounted(async () => {
     } else if (!onVideosPath() && view.value === 'videos') {
       view.value = 'home'
     } else if (!dk && view.value === 'docs') {
+      view.value = 'home'
+    } else if (onMessagePath() && view.value !== 'message') {
+      view.value = 'message'
+      currentPageLabel.value = 'message'; trackView('message')
+    } else if (!onMessagePath() && view.value === 'message') {
       view.value = 'home'
     }
   })
@@ -1390,6 +1424,45 @@ onMounted(async () => {
             <a v-for="l in docLangs(d)" :key="l.code" class="doc-lang" :href="docFile(d, l.code)" target="_blank" rel="noopener">{{ l.label }}</a>
           </div>
         </article>
+      </div>
+    </main>
+
+    <main v-else-if="view === 'message'" class="wrap docs-page">
+      <button class="btn btn-ghost btn-sm" @click="goHome">{{ t('back') }}</button>
+      <h1 class="page-title">{{ msgStr.title }}</h1>
+      <p class="docs-sub">{{ msgStr.sub }}</p>
+      <div class="msg-card rfq">
+        <div v-if="msgState === 'done'" class="rfq-done">
+          <p><b>{{ msgStr.done }}</b></p>
+          <p>{{ msgStr.doneSub }}</p>
+          <button class="btn btn-ghost btn-sm" @click="resetMessage">{{ msgStr.again }}</button>
+        </div>
+        <form v-else novalidate @submit.prevent="submitMessage">
+          <div class="rfq-field">
+            <label class="msg-label" for="msg-name">{{ msgStr.name }} *</label>
+            <input id="msg-name" v-model="msgForm.name" required :placeholder="msgStr.namePh" />
+          </div>
+          <div class="msg-row">
+            <div class="rfq-field">
+              <label class="msg-label" for="msg-company">{{ msgStr.company }}</label>
+              <input id="msg-company" v-model="msgForm.company" />
+            </div>
+            <div class="rfq-field">
+              <label class="msg-label" for="msg-country">{{ msgStr.country }}</label>
+              <input id="msg-country" v-model="msgForm.country" />
+            </div>
+          </div>
+          <div class="rfq-field">
+            <label class="msg-label" for="msg-contact">{{ msgStr.contact }} *</label>
+            <input id="msg-contact" v-model="msgForm.contact" required :placeholder="msgStr.contactPh" />
+          </div>
+          <div class="rfq-field">
+            <label class="msg-label" for="msg-text">{{ msgStr.message }} *</label>
+            <textarea id="msg-text" v-model="msgForm.message" rows="5" required :placeholder="msgStr.messagePh"></textarea>
+          </div>
+          <p v-if="msgState === 'error'" class="rfq-error" role="alert">{{ msgStr.error }}</p>
+          <button class="btn btn-primary btn-block" type="submit" :disabled="msgState === 'sending'">{{ msgState === 'sending' ? msgStr.sending : msgStr.submit }}</button>
+        </form>
       </div>
     </main>
 

@@ -278,6 +278,10 @@ body { background: #f3f3f5; }
 .videos-sub { color: var(--muted); margin: 0 0 20px; }
 /* Technical documents (/tds, /sds): simple PDF card list */
 .docs-page { padding-top: 18px; padding-bottom: 48px; }
+.msg-card { max-width: 640px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--card-shadow); padding: 22px; }
+.msg-label { font-size: 13.5px; font-weight: 600; color: var(--text); }
+.msg-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+@media (max-width: 560px) { .msg-row { grid-template-columns: 1fr; } }
 .docs-sub { color: var(--muted); margin: 0 0 20px; }
 .doc-list { display: grid; gap: 14px; }
 .doc-card { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding: 18px 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--card-shadow); }
