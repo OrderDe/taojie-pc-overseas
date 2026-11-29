@@ -1,196 +1,865 @@
 [
  {
+  "points": [
+   "Un accord métamérique, ce sont deux recettes de pigments différentes qui ne s'accordent que sous une seule lumière — changez la lumière et l'accord s'effondre",
+   "Jugez la couleur d'abord à la lumière du jour, puis confirmez sous deux autres sources ; la lumière de la cabine est le juge le moins fiable de l'atelier",
+   "Corrigez le métamérisme en changeant la combinaison de teintes, jamais en décalant la nuance — un ajustement de nuance ne fait que déplacer l'écart vers une autre lumière"
+  ],
+  "sections": [
+   {
+    "h": "Le moment où il vous rattrape",
+    "paras": [
+     "La plaquette d'essai était parfaite. Vous l'avez tenue contre la porte dans la cabine, tournée sous les néons, vous l'avez même emmenée jusqu'à la porte — impeccable. La voiture sort, le client la récupère un après-midi ensoleillé et vous appelle le lendemain matin : l'aile réparée n'est pas de la même couleur. Plus verte. Ou plus rose. Ou juste « pas pareille », sans qu'il sache dire pourquoi. Vous vous déplacez, vous la regardez dans son allée, et il a raison. Rien dans votre travail n'a changé pendant la nuit. Ce qui a changé, c'est la lumière — et les deux peintures qui s'accordaient sous vos néons de cabine n'ont en réalité jamais été la même couleur. C'était un couple métamérique.",
+     "C'est le problème de couleur le plus démoralisant du métier, parce qu'on a l'impression que la peinture vous a trahi. Ce n'est pas le cas. Une fois que vous comprenez ce qui se passe physiquement, le métamérisme cesse d'être de la malchance et devient quelque chose que vous pouvez tester, gérer et — quand on ne peut pas le vaincre — expliquer honnêtement avant que la voiture parte."
+    ]
+   },
+   {
+    "h": "Ce qu'est réellement le métamérisme",
+    "paras": [
+     "Chaque couleur que vous voyez est le résultat de trois choses multipliées entre elles : la lumière qui tombe sur l'élément, la façon dont la peinture réfléchit chaque longueur d'onde de cette lumière (sa courbe spectrale), et votre œil. Deux peintures peuvent avoir des courbes spectrales complètement différentes — parce qu'elles sont fabriquées à partir de pigments différents — et produire quand même le même signal dans votre œil sous une lumière donnée. Changez la lumière, et les deux courbes différentes se retrouvent multipliées par un spectre différent. L'accord s'effondre. Voilà le métamérisme, en une phrase : **même couleur sous cette lumière, couleurs différentes sous cette autre lumière, parce que les recettes sont différentes.**",
+     "Le piège classique, c'est la substitution. La formule demande une teinte précise et vous n'en avez plus, ou votre système de mélange utilise l'équivalent d'une autre marque. Le substitut vous amène à la même nuance sous les lumières de l'atelier — parfois plus vite que la teinte d'origine ne l'aurait fait. Mais vous avez changé la courbe spectrale de tout le mélange. La même chose arrive quand une couleur a été fabriquée de deux façons différentes à l'usine pendant la production d'un modèle, ou quand une formule d'après-vente approche une couleur d'origine avec un jeu de pigments moins cher. La nuance correspond. La recette en dessous, non. Les rouges et les jaunes sont les pires contrevenants : beaucoup de pigments rouges et jaunes ont des courbes spectrales pointues, en pics, si bien que deux rouges qui s'accordent à la lumière du jour peuvent se séparer nettement sous une lumière chaude du soir ou sous des tubes fluorescents — l'un reste rouge, l'autre vire au brun ou à l'orange."
+    ]
+   },
+   {
+    "h": "Pourquoi les lumières de votre cabine vous mentent",
+    "paras": [
+     "L'éclairage d'une cabine est conçu pour voir les défauts, pas pour juger la couleur. Trois propriétés décident si une lumière est digne de confiance pour le travail des couleurs :",
+     "- **La température de couleur.** La lumière du jour se situe autour de 5 500–6 500 K. Beaucoup de tubes d'atelier sont à 4 000 K ou moins — visiblement plus chauds, pauvres en bleu. Sous une lumière chaude et pauvre en bleu, les différences dans la partie bleue et verte du spectre ne se voient tout simplement pas. Deux peintures qui diffèrent exactement là paraîtront identiques.",
+     "- **L'indice de rendu des couleurs (IRC).** Les tubes fluorescents bon marché ont un IRC de 70–80, ce qui signifie que des tranches entières du spectre manquent ou sont faibles. Un pigment dont le caractère vit dans une tranche manquante devient invisible — et son écart aussi. Pour juger les couleurs, il faut des sources à IRC 90+.",
+     "- **L'absence totale de lumière du jour.** Si votre contrôle de plaquette se fait entièrement sous lumière artificielle, vous avez testé l'accord sous un seul spectre : celui sous lequel le client ne verra presque jamais la voiture.",
+     "Une lampe de contrôle couleur (une vraie lampe d'inspection des teintes, autour de 5 500–6 500 K, IRC élevé) est un grand progrès par rapport aux néons de cabine et vaut la peine d'être au poste de mélange. Mais considérez-la comme un outil de tri, pas comme le juge final. Aucune lampe n'est le soleil."
+    ]
+   },
+   {
+    "h": "Comment contrôler une couleur correctement",
+    "paras": [
+     "Intégrez ceci à chaque travail de couleur, pas seulement à ceux qui vous inquiètent :",
+     "1. **Pistez la plaquette correctement.** Couverture totale, nombre de couches correct, vernissez-la si le travail reçoit du vernis, et laissez-la sécher complètement. Une plaquette humide ou non vernie n'est pas de la même couleur que l'élément fini.",
+     "2. **La lumière du jour d'abord.** Emmenez la plaquette et la voiture (ou l'élément) dehors, ou au moins à la lumière du jour franche près de la porte — pas sous le néon de l'auvent. Une lumière de midi couverte est en fait le juge le plus neutre ; un soleil direct et dur peut fausser votre perception, donc la lumière du jour côté ombre est idéale.",
+     "3. **Contrôlez sous trois angles.** De face, à 45°, et en rasant. Le métamérisme se voit d'abord de face, mais les couleurs métallisées et nacrées peuvent aussi se séparer dans le flop si le pigment à effet est différent.",
+     "4. **Confirmez ensuite sous deux autres sources.** De retour sous les lumières de la cabine, et sous une source chaude (tungstène ou LED chaude, autour de 3 000 K) si vous en avez une. Un accord qui survit à la lumière du jour, à la lumière de cabine et à la lumière chaude est un accord que vous pouvez livrer. Un accord qui ne survit qu'à l'une des trois est une réclamation programmée pour plus tard.",
+     "5. **Comparez à la voiture, pas à l'échantillon de teinte.** L'échantillon vous dit ce qu'était la couleur à l'usine. La voiture vous dit ce qu'elle est aujourd'hui, après des années d'UV. C'est la voiture que vous devez égaler."
+    ]
+   },
+   {
+    "h": "Quand une formule est métamérique : corrigez la recette, pas la nuance",
+    "paras": [
+     "C'est le point où la plupart des peintres se trompent, parce que tout leur instinct dit « ajuste la couleur ». Si une plaquette correspond en cabine et échoue à la lumière du jour, la nuance — sous cette lumière-là — est déjà bonne. Ajouter une touche de ceci ou de cela pour courir après l'apparence à la lumière du jour corrigera la lumière du jour et cassera l'accord en cabine, ou corrigera les deux et le cassera sous l'éclairage public. Vous faites glisser l'écart d'un endroit à l'autre, vous ne le supprimez pas.",
+     "La vraie correction consiste à changer **les teintes qui construisent la couleur**, pour que la courbe spectrale de votre mélange se rapproche de celle de la peinture d'origine :",
+     "1. Identifiez le sens de la séparation. À la lumière du jour, votre mélange part-il vers le vert, le rouge, le sale, le propre par rapport à l'élément ? Cela vous dit quelle famille de pigments se comporte différemment.",
+     "2. Regardez la formule et trouvez la teinte la plus probablement responsable — souvent un substitut, un « équivalent proche », ou un pigment fort qui fait seul un travail qu'une combinaison devrait faire.",
+     "3. Reconstruisez le mélange en utilisant la teinte d'origine spécifiée, ou répartissez le travail entre deux teintes dont la courbe combinée est plus régulière, et pistez à nouveau.",
+     "4. Testez sous les trois lumières avant qu'une goutte n'aille sur la voiture.",
+     "Parfois, la réponse honnête est que votre système de mélange ne contient tout simplement pas un jeu de pigments capable d'égaler cette couleur sous toutes les lumières — certaines couleurs d'origine ont été construites sur des pigments que votre système ne propose pas. Dans ce cas, la solution pratique est un raccord fondu : une différence métamérique qui crierait sur un élément bord à bord devient invisible quand la transition s'étale sur 20–30 cm, parce que l'œil ne peut pas comparer ce qu'il ne voit pas côte à côte."
+    ]
+   },
+   {
+    "h": "La conversation avec le client",
+    "paras": [
+     "Quand un accord parfait sous toutes les lumières n'est vraiment pas atteignable — une voiture ancienne, décolorée, déjà réparée, dans un rouge difficile, par exemple — dites-le avant de pister, pas après qu'il l'a découvert. Les clients acceptent les limites dont on les a prévenus ; ils n'acceptent pas les surprises. Restez simple et concret : « Cette couleur a été fabriquée avec une combinaison de pigments qui change de caractère entre la lumière du jour et la lumière artificielle. Je vais l'égaler pour la lumière du jour, qui est là où vous verrez la voiture — sous les lumières du garage, le soir, elle pourra paraître très légèrement différente. C'est une propriété de la couleur elle-même, pas de la réparation. » Et faites exactement cela : **quand vous devez choisir une lumière pour avoir juste, choisissez la lumière du jour.** Les voitures sont livrées, conduites et jugées à la lumière du jour. Un accord parfait dans votre cabine et faux au soleil, c'est le mauvais sens, à tous les coups."
+    ]
+   }
+  ],
   "slug": "metamerism",
-  "title": "Métamérisme : pourquoi la même couleur change au soleil",
-  "points": [
-   "Ne remplacez pas les bases de teinte à la légère",
-   "Contrôlez toujours la couleur à la lumière du jour",
-   "Suivez la formule, base par base"
-  ],
-  "paras": [
-   "Pourquoi la même couleur semble-t-elle parfaite dans la cabine — mais fausse au soleil ?",
-   "Ça s'appelle le métamérisme, et il piège même les peintres expérimentés.",
-   "Une couleur n'est pas une chose figée. Ce sont des pigments qui reflètent la lumière — et la lumière de la cabine et celle du soleil sont très différentes. Deux peintures peuvent correspondre parfaitement sous les lampes de votre cabine, puis s'écarter dehors parce que leurs mélanges de pigments réagissent différemment à la lumière du jour.",
-   "Trois choses qui aggravent le problème :\n1. Remplacer les bases de teinte — une base « à peu près » change le mélange de pigments, et la correspondance casse sous un autre éclairage.\n2. Contrôler sous une seule source de lumière — vérifiez toujours à la lumière du jour (ou avec une lampe de contrôle couleur adaptée) avant que la voiture parte.\n3. Deviner au lieu d'utiliser la formule — la bonne formule garde l'équilibre de pigments voulu par le constructeur.",
-   "C'est exactement pour cela que nous donnons aux distributeurs un accès gratuit à notre système de formules complet : 22,900+ couleurs pour 668 marques, assorties base par base — pour que la couleur que votre client voit au soleil soit celle que vous avez pulvérisée dans la cabine."
-  ]
+  "title": "Métamérisme : pourquoi la même couleur correspond en cabine mais change au soleil"
  },
  {
+  "points": [
+   "La peau d'orange, c'est une peinture qui est arrivée trop sèche ou trop épaisse pour s'étaler — la texture est l'empreinte de l'erreur que vous avez faite",
+   "Une peau fine et serrée et une peau grossière et ouverte n'ont pas les mêmes causes ; lisez la texture avant de toucher un réglage",
+   "La peau d'orange d'usine est délibérée — un élément poli miroir, sans aucune texture, à côté d'éléments texturés d'origine, c'est une réparation qui s'annonce elle-même"
+  ],
+  "sections": [
+   {
+    "h": "La finition qui trahit le travail",
+    "paras": [
+     "La couleur est bonne. Le raccord est invisible. Puis le client fait le tour de la voiture dans la cour, la lumière rase votre élément, et au lieu du reflet lisse, légèrement granuleux que montrent tous les autres éléments, le vôtre ressemble à la peau d'une orange — ou pire, à un miroir au milieu d'éléments texturés parce que vous l'avez poli à plat. La peau d'orange est la texture dans laquelle un film de peinture se fige quand il n'a pas eu la possibilité de s'étaler à niveau. La différence du professionnel, c'est de savoir la lire : la peau n'est pas aléatoire, c'est l'enregistrement exact de ce qui n'allait pas dans votre produit, votre pistolet ou vos conditions — si vous savez l'interpréter."
+    ]
+   },
+   {
+    "h": "Ce qu'est réellement la peau d'orange",
+    "paras": [
+     "La peinture fraîche arrive sur l'élément en gouttelettes qui se chevauchent. Pendant quelques secondes, le film est assez liquide pour que la tension de surface rassemble ces gouttelettes en une seule nappe de niveau. Tout ce qui raccourcit cette fenêtre liquide — ou rend la peinture trop épaisse pour bouger dans le temps dont elle dispose — fige le motif des gouttelettes en place. Ce motif figé, c'est la peau d'orange. Donc chaque cause de peau d'orange est l'une de ces deux choses : **la peinture est arrivée trop sèche, ou elle était trop visqueuse pour s'étaler.** Gardez ces deux familles en tête et le diagnostic devient simple.",
+     "Les coupables habituels, dans l'ordre où ils se produisent réellement dans les ateliers :",
+     "- **Viscosité trop élevée.** Peinture mélangée trop épaisse, ou mélangée correctement puis laissée en attente pendant que le solvant s'évaporait dans le godet. Un vernis 2K qui devrait se pister à environ 18–22 secondes (coupe DIN 4 à 20 °C) et qui est pisté à 26 secondes ne peut pas s'étaler — il se dépose en texture.",
+     "- **Diluant trop rapide pour la température.** Un jour à 30 °C avec un diluant rapide, le solvant a disparu avant que les gouttelettes fusionnent. La rapidité du diluant doit suivre la température de l'élément, pas le calendrier et pas l'habitude.",
+     "- **Pistolet trop loin.** À 25–30 cm au lieu de 15–20 cm, les gouttelettes perdent leur solvant en vol et arrivent à moitié sèches. C'est la cause unique la plus fréquente, surtout sur les grands éléments où le pistolet s'éloigne sans qu'on s'en rende compte.",
+     "- **Pression trop élevée.** Un excès de pression d'atomisation chasse le solvant des gouttelettes en vol et fait rebondir le produit sur l'élément — encore un atterrissage à sec.",
+     "- **Couches trop sèches ou trop fines.** Une couche de voile qui aurait dû être une couche tendue ne construit jamais un film liquide.",
+     "- **Température de l'élément inadaptée.** Un élément chauffé par le soleil ou encore chaud du cycle de cabine fait flasher la peinture au contact ; un élément froid en hiver épaissit la peinture à l'atterrissage.",
+     "- **Les spécificités du vernis.** Le vernis est là où la peau se voit le plus, parce que c'est la couche que la lumière lit. Les vernis à haut extrait sec sont plus visqueux par conception et moins tolérants : il leur faut le bon diluant, la couche pleine et mouillée, et leurs temps d'évaporation spécifiés. Étirer un vernis avec du diluant supplémentaire pour le faire « mieux couler » échange la peau contre un voilement et une perte de brillant plus tard."
+    ]
+   },
+   {
+    "h": "Lire la peau : fine contre grossière",
+    "paras": [
+     "Avant de changer quoi que ce soit, regardez ce que vous avez, idéalement sous une lumière rasante :",
+     "- **Peau fine, serrée, régulière** — de petites fossettes rapprochées, comme une peau de citron. C'est un problème d'étalement : viscosité légèrement élevée, diluant légèrement rapide, ou film légèrement fin. La peinture a presque réussi à se niveler. De petites corrections suffisent.",
+     "- **Peau grossière, ouverte** — de grosses bosses profondes, largement espacées, parfois presque sèches et rugueuses au toucher. C'est une peinture qui arrive morte : pistolet trop loin, pression trop élevée, diluant beaucoup trop rapide pour la chaleur, ou élément assez chaud pour faire flasher la peinture à l'atterrissage.",
+     "- **Peau sur les éléments horizontaux seulement** signifie généralement la distance du pistolet — vous tenez le pistolet plus loin d'un toit ou d'un capot que d'une porte.",
+     "- **Peau qui s'aggrave au fil du travail** pointe vers le godet : la peinture épaissit à mesure que le solvant s'évapore, ou la température de la cabine monte pendant le cycle.",
+     "Faites correspondre la correction à la lecture. Affiner un réglage qui produit une peau grossière ne le sauvera pas, et reconstruire tout votre réglage de pistolet pour un problème de viscosité qui donne une peau fine vous fera perdre une matinée."
+    ]
+   },
+   {
+    "h": "La corriger : peinture fraîche et peinture durcie sont deux travaux différents",
+    "paras": [
+     "Si vous repérez une peau importante pendant que la peinture est encore dans sa fenêtre de recouvrement, la correction honnête est une autre couche correctement appliquée — viscosité correcte, diluant correct, distance correcte — sur le film évaporé. Une couche plus mouillée, bien réglée, peut refaire couler la surface. N'essayez pas d'enterrer une mauvaise peau sous du vernis supplémentaire ; le vernis suit la surface en dessous et la laisse transparaître.",
+     "Une fois durcie, la peau s'enlève mécaniquement, et la procédure est une séquence contrôlée, pas « poncer à plat et polir » :",
+     "1. **Confirmez que vous avez du film à dépenser.** Le vernis de série fait environ 40–60 µm au total. Poncer la peau peut enlever 10–20 µm. Sur une repeinture inconnue, mesurez d'abord ; sur une peinture fine ou d'origine, niveler complètement peut signifier percer au polissage l'année prochaine.",
+     "2. **Poncez à l'eau au P1500** sur une cale dure pour écrêter le haut de la texture — la cale glisse sur les pics et laisse les creux, ce qui est exactement ce que vous voulez. Travaillez jusqu'à ce que la surface soit uniformément mate, sans points brillants restants ; les points brillants sont des creux non nivelés.",
+     "3. **Affinez au P2000, puis au P3000** (humide, sur un tampon souple) pour effacer les rayures du P1500. Sauter des étapes ne fait pas gagner de temps — le polissage paie pour chaque rayure que vous laissez.",
+     "4. **Polissez par étapes** : pâte à polir abrasive sur un tampon ferme pour restaurer le brillant, puis un polish de finition sur un tampon souple. Contrôlez sous lumière rasante, pas sous la lumière de cabine.",
+     "5. **Respectez les arêtes.** L'élimination de la peau près des lignes de style et des bords d'éléments est là où le vernis se perce au polissage. Protégez les arêtes au ruban adhésif ou restez à distance avec la cale.",
+     "Un nivellement partiel est un choix légitime : rabattre 70 % de la peau pour l'aligner sur les éléments voisins est souvent la finition correcte, ce qui nous amène au point que la plupart des travaux de retouche ratent."
+    ]
+   },
+   {
+    "h": "La texture d'usine est la cible, pas zéro texture",
+    "paras": [
+     "La peinture d'origine est appliquée par des robots avec des produits à haut extrait sec, et elle présente une peau d'orange fine, délibérée et régulière. Cela fait partie de l'apparence de la voiture. Une réparation polie jusqu'au miroir de voiture d'exposition ressortira contre les éléments voisins texturés d'usine presque aussi nettement qu'une réparation à peau grossière — le reflet dans votre élément sera sensiblement plus net et plus plat que dans chaque élément autour, et les clients le voient, même s'ils ne savent pas le nommer.",
+     "Donc le critère d'acceptation n'est pas « plat ». C'est **« pareil que l'élément d'à côté ».** Avant de terminer, comparez votre élément avec l'élément d'origine voisin sous la même lumière rasante, à la distance où le client se tiendra. Même taille de fossettes, même netteté de reflet — c'est validé. Sur une peinture complète, vous avez la liberté ; sur la réparation d'un seul élément, l'usine a déjà choisi votre finition pour vous."
+    ]
+   },
+   {
+    "h": "Régler pour que ça ne se reproduise pas",
+    "paras": [
+     "- Mélangez à la viscosité mesurée, pas au feeling, et revérifiez si la peinture a attendu plus de 15–20 minutes.",
+     "- Choisissez le diluant pour la température de l'élément du jour : lent les jours chauds et sur les grands éléments, standard dans la plage moyenne, rapide seulement quand il fait vraiment froid — et jamais rapide pour « finir plus vite ».",
+     "- Pistolet : 1,3–1,4 mm pour la base, 1,3–1,5 mm pour le vernis ; pression à l'entrée du pistolet selon les spécifications de votre pistolet (HVLP généralement autour de 2,0 bar) ; distance 15–20 cm, constante — verrouillez votre poignet et bougez votre corps.",
+     "- Pistez un élément d'essai avec la peinture réellement mélangée avant la voiture, à chaque fois que le temps change. Trente secondes d'essai épargnent un après-midi de ponçage.",
+     "- Appliquez des couches pleines, mouillées, régulières avec un recouvrement de 50–75 %, et respectez les temps d'évaporation entre couches — une couche pistée sur une couche encore humide emprisonne le solvant, et la surface le paie en texture et en brillant.",
+     "La peau d'orange n'est pas un problème de talent. C'est un enregistrement de vos réglages. Lisez-la, corrigez la seule variable qu'elle désigne, et l'élément suivant sort fini."
+    ]
+   }
+  ],
   "slug": "orange-peel",
-  "title": "Peau d'orange : pourquoi votre vernis ressemble à une peau d'orange",
-  "points": [
-   "Pistolet trop loin de la pièce",
-   "Vernis mélangé trop épais",
-   "Cabine trop chaude, solvant trop rapide"
-  ],
-  "paras": [
-   "Vous pulvérisez le vernis et il a l'air d'un miroir. Dix minutes plus tard, sous les lampes de la cabine — une peau d'orange. Qu'est-ce qui a changé ?",
-   "Tout peintre connaît ce moment. Le vernis est parti bien lisse, et pendant le désolvantage, la surface devient granuleuse au lieu de se tendre. Ce n'est pas de la malchance — la peau d'orange, c'est le vernis qui n'arrive pas à se tendre avant de sécher, et neuf fois sur dix, c'est l'une de ces trois choses que vous pouvez vérifier sur place :",
-   "1. Distance du pistolet — trop loin, et le vernis arrive à moitié sec, les gouttelettes ne peuvent pas se tendre ensemble. Gardez 15–20 cm constants.\n2. Viscosité — un vernis mélangé trop épais (ou avec trop peu de diluant) ne se tendra pas. Mélangez selon le ratio de la TDS et contrôlez avec une coupe de viscosité, pas à l'œil.\n3. Température — une cabine chaude ou un solvant rapide fait sécher la surface avant qu'elle se tende. Adaptez la vitesse de votre durcisseur et de votre diluant à la température de la cabine.",
-   "Un bon vernis est formulé pour se tendre — mais il lui faut quand même les bonnes mains. Nos vernis 2K sont conçus pour une large fenêtre de travail, et chaque distributeur reçoit la TDS complète avec les tableaux de mélange et de températures, pour que la finition sorte de la cabine réussie dès la première fois.",
-   "Quand le vernis sort granuleux dans votre cabine, que vérifiez-vous en premier — la distance du pistolet, la viscosité ou la température ?"
-  ]
+  "title": "Peau d'orange : comment la lire, la corriger et égaler la texture d'usine"
  },
  {
+  "points": [
+   "Un œil de poisson, c'est une peinture qui fuit un point qu'elle ne peut pas mouiller — presque toujours une contamination au silicone ou à l'huile, sur l'élément ou dans votre air",
+   "Apprenez à distinguer les cratères de silicone du piquage de solvant et des grains de poussière avant de réagir ; chacun exige une réponse différente",
+   "L'éliminateur d'yeux de poisson traite un élément une fois ; seul un système anti-contamination — air, chiffons, dégraissage, discipline des produits — traite votre atelier"
+  ],
+  "sections": [
+   {
+    "h": "La couche qui s'ouvre sous votre pistolet",
+    "paras": [
+     "Vous êtes en train d'appliquer une couche et le film commence à se retirer d'une multitude de petits points, s'ouvrant en petits cratères ronds, comme si la peinture avait peur de quelque chose sur l'élément. C'est le cas. Il y a quelque chose — une trace de silicone, d'huile ou de graisse si petite que vous ne pouvez pas la voir, mais suffisante pour que la tension de surface de la peinture retire le film de ce point au lieu de le mouiller. Les yeux de poisson (cratères, points de silicone) sont le défaut le plus paniquant en cabine parce qu'ils apparaissent en pleine couche, se multiplient sous vos yeux, et ne peuvent pas être recouverts en pistolet. Ce que vous faites dans les deux minutes qui suivent décide si ce sera une récupération de vingt minutes ou une journée à tout décaper et recommencer."
+    ]
+   },
+   {
+    "h": "D'où vient réellement la contamination",
+    "paras": [
+     "Le silicone est le principal coupable parce qu'il est partout dans un atelier qui travaille et qu'il est efficace en quantités presque homéopathiques — la valeur d'une empreinte digitale peut cratériser un élément entier. Connaissez vos sources :",
+     "- **Les sprays et produits de finition au silicone.** Brillance pneus, spray pour tableau de bord, lubrifiant au silicone, agent de démoulage, certains polishs et cires. Une personne qui fait les pneus dans le box voisin peut contaminer l'air de votre cabine pour toute la session.",
+     "- **L'historique de l'élément lui-même.** Des années de polish au silicone incrusté dans la peinture, de la cire dans les impacts de gravillons et les joints, une réparation précédente faite quelque part sans discipline. Cela survit au lavage. Cela survit souvent à un dégraissage superficiel.",
+     "- **Votre ligne d'air.** Un compresseur qui laisse passer de l'huile, un purgeur d'eau qui n'a pas été vidangé, un vieux tuyau qui se dégrade de l'intérieur — celui-là cratérise chaque élément, selon le même motif, travail après travail, jusqu'à ce que vous le trouviez.",
+     "- **Vos mains et vos chiffons.** Crèmes pour les mains, crèmes barrières, un chiffon qui a servi sur des enjoliveurs ou des vitres, un chiffon d'essuyage rangé en vrac dans une poche sale. Les huiles de la peau seules peuvent suffire sur un élément limite.",
+     "- **L'humidité.** Des gouttelettes d'eau crachées par la ligne dans la couche font aussi de petits cratères — généralement plus rugueux et moins parfaitement ronds, mais ils appartiennent à la liste des suspects."
+    ]
+   },
+   {
+    "h": "Sachez ce que vous regardez avant de réagir",
+    "paras": [
+     "Trois défauts sont appelés « yeux de poisson » et ce n'est pas le même problème :",
+     "- **Les cratères de silicone** sont ronds, à bords lisses, souvent avec un minuscule point ou grain en relief au centre — le contaminant lui-même. Ils apparaissent à l'instant où la peinture se pose et le film se retire visiblement. Distribution aléatoire, ou concentrée là où une main ou un chiffon a touché.",
+     "- **Le piquage de solvant** consiste en des piqûres et de minuscules bulles éclatées, apparaissant pendant le séchage du film, au pire dans les zones épaisses — c'est du solvant emprisonné qui s'échappe, un problème de temps d'évaporation et d'épaisseur de film. Pas de point central, pas de film qui se retire. Poncer et repeindre sur une surface scellée le corrige ; un additif anti-silicone n'y fait rien.",
+     "- **Les grains de poussière** sont des bosses en relief, pas des cratères — quelque chose s'est déposé *dans* la peinture au lieu de la repousser. Ils s'enlèvent au P1500–P2000 et disparaissent au polissage.",
+     "Un mauvais diagnostic fait perdre des heures. Des cratères avec des points centraux, qui s'ouvrent pendant que vous pistez : contamination. Réagissez comme suit."
+    ]
+   },
+   {
+    "h": "Le sauvetage en pleine couche — quand il y a quelques cratères",
+    "paras": [
+     "Si les cratères sont peu nombreux et localisés, vous pouvez souvent sauver la couche. La discipline consiste à ne pas aggraver les choses :",
+     "1. **Arrêtez de pister cet élément.** Chaque couche humide supplémentaire étale le contaminant et creuse les cratères. Posez le pistolet.",
+     "2. **Laissez le film s'évaporer complètement** — 15–20 minutes, jusqu'à ce qu'il soit sec au toucher. Le contaminant est maintenant enfermé dans un film sec au lieu de flotter dans un film humide.",
+     "3. **Ne poncez pas encore les cratères** et ne les touchez pas avec un chiffon — vous étaleriez le silicone sur une peinture propre.",
+     "4. **Appliquez des couches de voile légères.** Baissez la pression, reculez le pistolet à 25–30 cm, et déposez deux ou trois couches sèches et brumeuses sur la zone, en laissant chacune s'évaporer. Vous construisez de minuscules ponts de peinture au-dessus des points contaminés au lieu de les inonder. Une couche inondée cratérisera à nouveau ; une couche en voile tient souvent.",
+     "5. **Une fois que les couches de voile tiennent, continuez avec une couche normale.** Puis inspectez. Si les cratères se sont refermés, continuez — la zone disparaîtra généralement au polissage sous le vernis.",
+     "6. **L'additif anti-silicone (éliminateur d'yeux de poisson), si vous l'utilisez, c'est maintenant** — quelques gouttes par litre de peinture mélangée, exactement selon les indications de son fabricant, bien mélangé. Comprenez ce qu'il fait : il abaisse la tension de surface de la peinture pour que le film puisse mouiller par-dessus la contamination. Il n'enlève pas la contamination, il peut affecter l'adhérence entre couches et la capacité de recouvrement, et une peinture qui en contient ne doit jamais retourner dans un godet ou un pot partagé. C'est un garrot, pas un remède — voir la dernière section."
+    ]
+   },
+   {
+    "h": "Quand c'est grave : décapez correctement",
+    "paras": [
+     "Si l'élément a cratérisé sur toute sa surface, ou si les couches de sauvetage cratérisent aussi, arrêtez de négocier. La charge de contaminant est trop élevée et chaque couche supplémentaire est du produit à la poubelle.",
+     "1. Laissez la peinture durcir à fond.",
+     "2. Poncez la couche atteinte entièrement — P600–P800 à l'eau pour les systèmes de base, jusqu'à revenir à une surface saine et uniforme. Enlever à moitié une couche contaminée laisse du silicone dans les creux, et la couche suivante le trouvera.",
+     "3. Lavez l'élément avec un vrai dégraissant silicone / dégraissant cire et graisse selon la méthode des deux chiffons (ci-dessous), en changeant de chiffons à répétition — vous êtes maintenant en train d'enlever le contaminant, pas seulement la peinture.",
+     "4. Remasquez avec du papier neuf si le masquage a été manipulé pendant le travail contaminé.",
+     "5. Vérifiez la ligne d'air avant de pister à nouveau (ci-dessous). Repeindre dans la même alimentation d'air contaminée répète tout le désastre sur un élément fraîchement décapé."
+    ]
+   },
+   {
+    "h": "Le système de prévention — c'est ça, le vrai remède",
+    "paras": [
+     "Les ateliers qui « ont des yeux de poisson tout le temps » n'ont pas de malchance ; ils n'ont pas de système anti-contamination. Construisez-en un :",
+     "- **Alimentation d'air.** Vidangez le réservoir du compresseur et les purgeurs d'eau chaque jour. Installez un filtre coalescent à la cabine, et un filtre/régulateur final au pistolet. Si des cratères apparaissent sur chaque travail selon le même motif, testez l'air : soufflez la ligne sur un morceau de verre propre ou une main gantée pendant 30 secondes et inspectez à la recherche d'un brouillard d'huile ou d'eau.",
+     "- **Dégraissage, deux chiffons, chaque élément.** Un chiffon humide de dégraissant silicone l'applique ; un second chiffon, propre et sec, l'essuie *pendant qu'il est encore humide*. Essuyer avec un seul chiffon ne fait que déplacer la contamination et la laisser sécher sur l'élément. Travaillez élément par élément, retournez et changez les chiffons constamment, et dégraissez *avant* le ponçage final aussi bien qu'après — poncer par-dessus de la cire l'incruste dans les rayures.",
+     "- **Discipline des produits.** Aucun produit contenant du silicone dans la zone de préparation ou de peinture, point final : brillance pneus, produit de finition intérieur, lubrifiant au silicone, polish en spray. Gardez-les dans la zone de lavage, physiquement séparés. Cette règle doit couvrir tout le monde, y compris le préparateur et le client dont la voiture est en finition à côté.",
+     "- **Chiffons et gants dédiés.** Les chiffons de préparation vivent dans la zone de peinture et ne touchent jamais les enjoliveurs, les vitres ou les pneus. Portez des gants en nitrile propres à partir du dégraissage — et après avoir touché votre visage, votre téléphone ou une poignée de porte, changez-les.",
+     "- **Historique de l'élément.** Sur toute voiture avec un lourd passé de polish ou un historique inconnu, partez du principe qu'elle est contaminée : un passage de dégraissage supplémentaire avant le ponçage, et un autre après, coûtent cinq minutes. Une couche cratérisée coûte une journée."
+    ]
+   },
+   {
+    "h": "Un mot sur l'éliminateur d'yeux de poisson",
+    "paras": [
+     "Gardez une bouteille si vous voulez — pour l'urgence unique de l'année où un seul élément cratérisé doit sortir. Mais si la bouteille sort chaque semaine, elle masque une défaillance du système tout en ajoutant ses propres risques : adhérence réduite, problèmes de recouvrement, et peinture partagée contaminée si la discipline glisse. Les ateliers qui ne voient jamais d'yeux de poisson ne sont pas ceux qui ont le meilleur additif. Ce sont ceux où le silicone n'atteint jamais l'élément."
+    ]
+   }
+  ],
   "slug": "fish-eyes",
-  "title": "Yeux de poisson : des petits cratères ? Quelque chose empoisonne votre peinture",
-  "points": [
-   "Le silicone est l'ennemi numéro un",
-   "Ne polissez jamais avant de peindre",
-   "Dégraissez deux fois, avec des chiffons propres"
-  ],
-  "paras": [
-   "La peinture se pose — et aussitôt elle se rétracte, laissant de minuscules cratères. Qu'est-ce qu'il y a dans votre cabine qui ne devrait pas y être ?",
-   "Les yeux de poisson apparaissent dès l'instant où la peinture touche la pièce, et si vous les avez vus une fois, vous ne les oubliez jamais. La peinture n'est pas en cause — quelque chose sur la surface la repousse. La cause est presque toujours une contamination — le silicone avant tout. Un seul coup de chiffon qui a touché un polish au silicone, un seul jet de lubrifiant dans la cabine, même de la crème pour les mains, et la peinture se rétractera à cet endroit en laissant un cratère.",
-   "Comment les ateliers professionnels les évitent :\n1. Aucun produit au silicone dans la cabine — jamais. Gardez les polishs et les sprays dehors.\n2. Dégraissez correctement — passez le dégraissant, essuyez avec un chiffon propre, puis recommencez avec un deuxième chiffon propre. Un chiffon sale ne fait qu'étaler le problème en plus fin.\n3. Si les cratères apparaissent quand même, quelques gouttes d'additif anti-silicone dans la peinture sont le remède d'urgence — mais prévenir coûte toujours moins cher que rattraper.",
-   "Une préparation propre, c'est la moitié de la finition. Notre pack distributeur inclut le guide complet de préparation des surfaces avec chaque système — la même check-list que nos propres peintres suivent avant qu'une pièce entre dans la cabine.",
-   "Quel est le pire contaminant que vous ayez jamais trouvé dans une cabine ?"
-  ]
+  "title": "Yeux de poisson : d'où viennent les cratères et comment les éliminer pour de bon"
  },
  {
+  "points": [
+   "Une coulure, c'est une course que vous avez perdue : le poids du film humide a battu l'accroche de la surface avant que les solvants ne s'évaporent",
+   "Les arêtes, les lignes de style et les éléments froids accumulent un double film — pistez-les en premier, plus léger, et laissez-les prendre",
+   "Une coulure durcie se rase, elle ne se ponce pas à plat : nivelez-la à la lame ou à la lime, puis remontez les grains"
+  ],
+  "sections": [
+   {
+    "h": "Le moment où vous la voyez bouger",
+    "paras": [
+     "Vous êtes à mi-hauteur d'une porte, le vernis se pose magnifiquement, humide et brillant — et puis une lente déchirure commence à glisser. Tout peintre connaît cette sensation dans l'estomac. Une coulure n'est pas de la malchance. C'est de la physique, décidée quelques secondes avant que vous la voyiez : par la quantité de peinture que vous avez déposée, le temps qu'elle est restée humide, et le peu d'accroche qu'avait la couche en dessous. Comprenez cette course et vous la gagnez presque à tous les coups — et le rare jour où vous la perdez, vous saurez comment la réparer sans repeindre l'élément."
+    ]
+   },
+   {
+    "h": "La physique : le poids du film contre l'accroche contre le temps",
+    "paras": [
+     "Une peinture humide sur un élément vertical est un film liquide accroché à un mur. La gravité le tire vers le bas avec une force qui croît vite avec l'épaisseur du film : doublez le film humide et vous quadruplez à peu près la force de glissement, parce que le poids et l'effet de levier de la couche augmentent tous les deux. Ce qui le maintient en place, ce sont la viscosité de la peinture et son accroche sur la surface en dessous.",
+     "Une peinture fraîchement pistée est au plus fluide dans les premières minutes. Puis les solvants s'évaporent — l'évaporation intermédiaire — le film épaissit, la viscosité monte, et à un moment la couche « prend » : elle ne peut plus couler. Une coulure arrive quand le film est encore lourd et mobile après que la gravité a eu le temps d'agir. Donc chaque cause de coulure est l'une de ces trois choses : trop de film, un film qui reste humide trop longtemps, ou une surface avec trop peu d'accroche.",
+     "Chiffre de référence : un système de vernis 2K normal demande environ 50–60 microns de film sec au total, en deux couches. Une seule couche lourde qui fait tout le travail en un passage peut déposer plus de 80 microns humides dans les zones lentes — territoire de coulure sur un élément vertical, quel que soit votre pistolet."
+    ]
+   },
+   {
+    "h": "Chaque cause, ramenée à la physique",
+    "paras": [
+     "**Trop mouillé, trop près, trop lent.** Une distance de pistolet sous les 15 cm, une main lente, ou une aiguille de produit trop ouverte font la même chose : plus de produit par centimètre carré que l'élément ne peut en porter.",
+     "**Temps d'évaporation raccourci.** Si la première couche n'a pas évaporé — typiquement 5–10 minutes à 20 °C pour le vernis, jusqu'à ce qu'elle passe du brillant humide à un satiné uniforme et file légèrement sous un doigt ganté — la seconde couche se pose sur un liquide, pas sur un film. Deux couches liquides se comportent comme une seule couche liquide épaisse, et l'épaisseur est exactement ce qui glisse.",
+     "**Élément froid.** Une voiture qui arrive d'une cour d'hiver a des éléments à 8–10 °C même si l'air de la cabine affiche 20 °C. Un subjectile froid ralentit dramatiquement l'évaporation du solvant, donc le film reste mobile bien plus longtemps. Les peintres ont aussi tendance à sur-diluer une peinture froide et visqueuse pour compenser — alors elle s'évapore lentement et coule.",
+     "**Mauvais diluant pour la journée.** Un diluant lent un jour froid est la fabrique à coulures : il maintient le film ouvert et coulant bien au-delà du point où la gravité gagne.",
+     "**Angle du pistolet sur les éléments verticaux.** Le pistolet doit rester perpendiculaire, à 15–20 cm, en se déplaçant parallèlement à la surface. Inclinez-le vers le haut en bas d'un passage et vous déposez du produit supplémentaire exactement là où le passage ralentit et tourne — le lieu de naissance classique d'une coulure juste au-dessus d'une ligne de style.",
+     "**Arêtes et lignes de style : là où le film double.** Partout où deux faces pistées se rencontrent — une arête de porte, un rebord de passage de roue, une ligne de caractère — l'éventail couvre le point depuis les deux passages, donc l'épaisseur de film y est proche du double de la surface plane à côté. C'est pourquoi les coulures naissent sur les arêtes, pas au milieu des éléments.",
+     "**Trop peu d'accroche.** Une première couche pistée trop sèche et poussiéreuse ne donne rien à la seconde couche pour s'accrocher ; un essuyage gras fait la même chose. Le film n'est pas trop lourd — il est debout sur de la glace."
+    ]
+   },
+   {
+    "h": "Pister pour que ça ne commence jamais",
+    "paras": [
+     "1. **Les arêtes en premier.** Avant les couches principales, faites un passage de bordure léger le long des arêtes de porte, des rebords de passages de roue et des lignes de style — étroit, légèrement plus sec, à vitesse normale. Puis pistez l'élément entier et repassez sur ces reliefs rapidement, sans jamais ralentir dessus. La bordure leur donne leur film ; les couches principales ne font que tout relier.",
+     "2. **La première couche est une couche d'accroche.** Surtout en vernis : une couche moyenne, régulière — fermée et brillante, mais pas inondée. La plupart des coulures sont des coulures de seconde couche sur une première couche déjà trop humide.",
+     "3. **Respectez l'évaporation, au toucher, pas à l'espoir.** Attendez que le brillant humide meure en un satiné régulier et que la surface file légèrement sous un bout de doigt touché sur le brouillard de pistolage. À 20 °C, c'est environ 5–10 minutes pour le vernis ; plus froid ou diluant plus lent signifie plus long. Raccourcissez beaucoup de choses dans un travail si vous devez — le temps d'évaporation n'en fait pas partie.",
+     "4. **Discipline de distance et de vitesse.** 15–20 cm, vitesse de marche régulière, recouvrement de 50–75 %, gâchette relâchée au-delà du bord de l'élément — jamais sur l'élément. Si un point semble fin, la correction est la couche suivante, pas un passage plus lent maintenant.",
+     "5. **Chauffez le travail, pas seulement la cabine.** Laissez une voiture froide reposer dans la cabine jusqu'à ce que les éléments semblent neutres au dos de votre main, et gardez la peinture stockée près de 20 °C."
+    ]
+   },
+   {
+    "h": "Le moment où une coulure commence : la vraie décision",
+    "paras": [
+     "Vous voyez une coulure se former pendant que la couche est encore humide. Deux instincts s'affrontent : s'arrêter et la réparer maintenant, ou continuer. La règle que les peintres expérimentés utilisent : **ne la touchez pas tant qu'elle est humide.** Tamponner, brosser ou souffler sur une coulure humide l'étale en un désordre cratérisé dix fois plus dur à réparer que la coulure elle-même.",
+     "À la place : finissez l'élément calmement, gardez les passages restants normaux, et laissez la coulure durcir complètement. Une coulure n'est qu'un excès local de peinture, et durcie, c'est l'un des défauts les plus réparables qui soient. La seule exception est une coulure qui dégouline physiquement d'un bord inférieur — absorbez la goutte pendante avec le coin d'un bord de papier de masquage plié, rien de plus."
+    ]
+   },
+   {
+    "h": "Réparer une coulure durcie : rasez-la, ne la poncez pas",
+    "paras": [
+     "La réparation de l'amateur consiste à poncer la coulure à plat à la cale avec un papier grossier. Cela rabote aussi le bon vernis autour, laisse une zone fine avec des anneaux témoins, et finit souvent en repeinture. La réparation du professionnel n'enlève que l'excès :",
+     "1. **Laissez-la durcir à fond d'abord.** La coulure est la peinture la plus épaisse de la voiture ; donnez au vernis au moins une nuit à 20 °C, plus longtemps s'il fait froid.",
+     "2. **Rasez le sommet.** Une lame de rasoir à un seul tranchant tenue presque à plat et très légèrement courbée, ou une lime à coulures dédiée, rase le haut de la coulure en fins copeaux jusqu'à presque le niveau.",
+     "3. **Calez la dernière fraction.** Calez à l'eau au P1200–P1500 sur une cale dure, en contrôlant constamment — vous nivelez les derniers microns, et la peinture autour est de nouveau à pleine épaisseur, donc le risque d'anneau témoin a disparu.",
+     "4. **Remontez les grains et polissez.** P2000, puis P3000 si votre système l'apprécie, puis pâte à polir et polish de finition comme d'habitude. Dans le vernis, une coulure correctement rasée disparaît complètement.",
+     "**Les coulures dans la base sont différentes.** Sous le vernis, une coulure de base est un problème de couleur, pas seulement de niveau : le point lourd a une orientation des paillettes métalliques différente et paraît plus foncé, et le rasage n'est plus une option. Repérée avant le vernissage, laissez-la sécher à fond, calez-la à plat au P800–P1000, revoilez la couleur régulièrement, puis vernissez. Déjà sous vernis et visible, la réparation honnête est de poncer et de refaire l'élément.",
+     "**Les coulures de vernis près des arêtes** sont les plus fréquentes et les plus tolérantes : rasez en suivant la courbe de l'arête, pression sur la coulure, pas sur l'arête elle-même — les arêtes portent la peinture la plus fine de la voiture, et percer là transforme une réparation de dix minutes en une réparation de couleur.",
+     "À la fin, regardez n'importe quelle coulure et c'était l'une des quatre mêmes : une évaporation précipitée, une première couche inondée, une arête doublée, ou un élément froid. Aucune n'est une question d'habileté manuelle — ce sont des habitudes, et les habitudes se construisent."
+    ]
+   }
+  ],
   "slug": "runs-and-sags",
-  "title": "Coulures et affaissements : votre vernis glisse vers le bas — ralentissez-le",
-  "points": [
-   "Trop de peinture en un seul passage",
-   "Pistolet trop près, déplacement trop lent",
-   "Temps de désolvantage sauté"
-  ],
-  "paras": [
-   "Vous êtes au milieu de la porte, la couche a l'air parfaite — puis vous la voyez commencer à glisser.",
-   "Une coulure, c'est la gravité qui gagne : le film est tout simplement trop mouillé pour tenir sur une pièce verticale. Tout peintre l'a vu arriver et a su instantanément laquelle de ces trois choses il venait de faire :",
-   "1. Trop de produit en un seul passage — deux couches moyennes valent mieux qu'une couche épaisse, à tous les coups.\n2. Pistolet trop près et trop lent — la distance et la vitesse décident de l'épaisseur du film plus que le bouton de débit.\n3. Pas de désolvantage entre les couches — la deuxième couche arrive sur une première encore mouillée et tout le film bouge.",
-   "Rattrapage d'une coulure durcie : laissez-la durcir complètement, poncez-la à plat au grain 1500–2000 sur une cale dure, puis polissez. À la source : respectez les temps de désolvantage de la TDS — ils sont écrits pour votre cabine, pas pour l'étiquette.",
-   "Notre TDS de vernis 2K donne les temps de désolvantage couche par couche pour différentes températures, pour que vous puissiez planifier vos couches selon votre cabine au lieu de deviner.",
-   "Coulures ou peau d'orange — qu'est-ce qui apparaît le plus souvent dans votre cabine ?"
-  ]
+  "title": "Coulures et affaissements : pourquoi la peinture glisse, et comment l'arrêter avant qu'elle ne commence"
  },
  {
+  "points": [
+   "La plupart des voilements sont du solvant emprisonné qui s'échappe tard : le film continue de se rétracter après que vous l'avez poli à plat",
+   "Sec en surface ne veut pas dire durci — le vernis 2K durcit de haut en bas sur plusieurs jours, et polir dans cette fenêtre emprunte le brillant de demain",
+   "Le sauvetage honnête, c'est d'abord la patience : laissez-le finir de durcir, repolissez une fois, et ne revernissez que quand le film lui-même est le problème"
+  ],
+  "sections": [
+   {
+    "h": "L'appel téléphonique que tout atelier redoute",
+    "paras": [
+     "La voiture est partie parfaite. Vous vous en souvenez sous les lumières de la cabine — profonde, d'aspect mouillé, le genre de finition que le client photographie dans la cour. Une semaine plus tard, il est de retour, ou pire, il raconte simplement autour de lui : « Elle était superbe quand je l'ai récupérée, mais elle est déjà devenue terne. » Rien n'a été rayé. Rien n'a été repeint. L'élément a simplement perdu son éclat tout seul, garé dans son allée. Ce défaut a un nom — le voilement (dieback) — et le comprendre signifie comprendre ce qu'un film de vernis 2K continue de faire pendant des jours après que vous pensez le travail terminé."
+    ]
+   },
+   {
+    "h": "Ce qu'un film de vernis 2K fait réellement après que vous l'avez pisté",
+    "paras": [
+     "Un vernis 2K durcit de deux façons à la fois. Les solvants s'évaporent du film — c'est le séchage. La résine se réticule avec le durcisseur — c'est le durcissement. Ils tournent sur des horloges différentes. La surface peut être sèche à la poussière en 20–30 minutes, assez dure pour masquer en quelques heures, et polissable le lendemain, alors qu'au fond du film du solvant résiduel s'échappe encore et que la réticulation resserre encore la structure.",
+     "Les deux processus font légèrement se rétracter le film — quelques pourcents de son volume sur les premiers jours. En se rétractant, sa micro-texture de surface change : une surface polie miroir le premier jour n'est plus plate le cinquième jour, parce que le sol en dessous a bougé. La lumière qui se réfléchissait dans une seule direction nette se disperse maintenant — et une lumière dispersée est ce que votre œil lit comme de la ternissure. C'est ça, le voilement : la finition qui se tasse après que vous l'avez polie.",
+     "Un calendrier typique en séchage à l'air à 20 °C : sec en surface en moins d'une heure, assez dur pour un polissage prudent en 16–24 heures, environ 80–90 % de la dureté finale en 2–3 jours, durcissement complet en environ 7 jours. Un étuvage de 30–40 minutes à 60 °C de température d'élément comprime énormément les premières étapes — mais même un film étuvé continue de se réticuler et de se tasser pendant des jours."
+    ]
+   },
+   {
+    "h": "Les causes, une par une",
+    "paras": [
+     "**Emprisonnement de solvant — la grande.** Tout ce qui scelle la surface pendant que du solvant est encore en dessous prépare un voilement. Les couches épaisses sont le principal coupable : une couche lourde se peau par-dessus pendant que le bas est encore chargé de solvant, qui s'échappe ensuite lentement à travers la peau pendant des jours, rétractant le film au passage. Deux couches inondées avec une courte évaporation entre elles sont la recette classique. Un film sec total bien au-delà de 60–70 microns de vernis n'est pas une protection supplémentaire ; c'est du stockage de solvant supplémentaire.",
+     "**Diluant trop rapide pour le travail.** Un diluant rapide s'évapore vite de la surface et peut peauter le film encore plus tôt, emprisonnant les solvants plus lents en dessous.",
+     "**Polissage trop tôt.** Celui-là pique, parce qu'il ressemble à du bon service : pisté le matin, poli l'après-midi, livré étincelant le soir même. Mais vous avez poli un film qui se rétractait encore — vous avez nivelé une surface qui n'avait pas fini de bouger. Le brillant était réel ; il appartenait simplement à un film qui a continué de se tasser sous vos traces de polissage. Les marques de lustrage et les rayures de ponçage invisibles à la livraison peuvent aussi « revenir » de la même façon : le film s'est affaissé autour d'elles.",
+     "**Voile d'humidité (blushing) — un défaut différent souvent confondu avec le voilement.** Les jours humides, l'évaporation rapide du solvant refroidit le film humide, l'humidité s'y condense, et le vernis devient laiteux ou voilé, parfois par zones. Le blushing est présent immédiatement ou en quelques heures et paraît blanc ou trouble plutôt que simplement terne ; il est au pire avec des diluants rapides dans un air humide. Le voilement arrive des jours plus tard et est une perte uniforme de profondeur, pas un aspect laiteux.",
+     "**Voile venant du film lui-même.** Certains vernis bon marché sont fabriqués avec un faible extrait sec et des résines qui ne peuvent pas tenir un film dur et très brillant : ils se polissent magnifiquement et se relâchent en quelques jours, à chaque fois. Si le voilement suit un produit dans votre atelier alors que votre processus est identique ailleurs, croyez le motif.",
+     "**UV et lavage — les causes de fond lentes.** La lumière du soleil dégrade tout vernis au fil des années ; les vernis bon marché avec de mauvais packages UV farinent et ternissent en quelques mois sous un fort soleil. Un film frais dans sa première semaine est aussi encore tendre : des détergents agressifs, des essuyages au solvant ou un lavage haute pression chaud dans cette fenêtre peuvent arracher le dessus du brillant définitivement."
+    ]
+   },
+   {
+    "h": "Distinguer les trois avant de toucher quoi que ce soit",
+    "paras": [
+     "- **Voilement (dieback)** : brillant à la livraison, terne 3–10 jours plus tard, uniforme sur l'élément, surface toujours lisse, profondeur de couleur réduite. Cause : mouvement du film après polissage.",
+     "- **Blushing** : zones laiteuses, troubles, visibles le jour même, souvent pires sur les éléments horizontaux et les jours humides. Cause : humidité dans le film humide.",
+     "- **Voile / limite du produit** : la ternissure revient après chaque polissage en quelques jours, sur chaque travail avec ce produit, souvent avec un film légèrement mou."
+    ]
+   },
+   {
+    "h": "Le sauvetage : attendre, puis polir une fois, correctement",
+    "paras": [
+     "Pour un vrai voilement, ne saisissez pas la polisseuse le jour où le client se plaint — le film bouge encore, et polir maintenant programme la même plainte pour la semaine prochaine. La séquence correcte :",
+     "1. **Attendez que le durcissement soit terminé.** Au moins 7 jours depuis le pistolage à températures normales, plus longtemps par temps froid. Le brillant ne reviendra pas tout seul — mais il cessera d'empirer, et seulement alors la surface est assez stable pour tenir un polissage.",
+     "2. **Testez une petite zone.** Polish de finition sur un tampon souple, quelques passages, essuyez et inspectez en bonne lumière et à la lumière du jour. Sur un film complètement durci et voilé, le brillant revient normalement entièrement — parce que cette fois, le sol ne bouge pas.",
+     "3. **Puis faites tout l'élément une fois, complètement.** Pâte de finition fine, vitesse modérée, pas de décapage lourd sauf s'il y a des rayures à enlever.",
+     "4. **Ne cirez pas et ne scellez pas immédiatement comme « booster ».** De la cire sur un film qui se tasse encore cache le problème pendant une quinzaine de jours et le ramène.",
+     "**Quand le revernissage est la seule correction honnête :** si la zone d'essai ne revient pas — le film reste gris et sans vie, semble mou, ou le laiteux du blushing traverse tout le film — le polissage est de la décoration sur un film raté. Dites-le franchement, poncez le vernis (P600–P800 une fois complètement durci), et revernissez avec des temps d'évaporation et des poids de couche corrects. Une mauvaise journée en cabine vaut mieux qu'un client qui raconte l'histoire pendant un an. Un blushing de surface seulement répond parfois à un étuvage doux ou à une couche de voile au diluant lent qui refait couler le dessus du film — cela vaut un essai sur une petite zone, avec des attentes honnêtes."
+    ]
+   },
+   {
+    "h": "Prévention : intégrer le durcissement au travail",
+    "paras": [
+     "1. **Discipline du poids de couche.** Deux couches normales de vernis, 50–60 microns de film sec total. Si un travail a besoin de plus de brillant, il a besoin de meilleures couches, pas de plus de couches.",
+     "2. **Évaporation entre couches jusqu'à ce que la surface vire.** 5–10 minutes à 20 °C minimum, jusqu'à ce que l'aspect mouillé se pose en un satiné régulier sur le papier de brouillard.",
+     "3. **Diluant adapté à la température et à la taille de l'élément.** Diluant standard ou lent les jours chauds et sur les grands éléments ; gardez le diluant rapide pour les petites pièces et les ateliers froids.",
+     "4. **Étuvez si vous l'avez, respectez le séchage à l'air si vous ne l'avez pas.** Un cycle d'étuvage correct (la température d'élément et le temps indiqués par le produit) chasse le solvant selon votre calendrier au lieu de celui du film.",
+     "5. **Polissez selon le calendrier du durcissement, pas celui du client.** Polir le lendemain un film correctement construit est un travail normal. Polir et livrer le jour même des couches lourdes emprunte le brillant de la semaine prochaine — quand le client montre la voiture à ses amis.",
+     "6. **Dites deux phrases au client à la remise.** Pas de cire, pas de scellant, pas de produits chimiques forts pendant les premières semaines ; lavage à la main en douceur s'il faut la laver. Les clients abîment rarement une peinture fraîche par malveillance — ils l'abîment parce que personne ne leur a dit que la peinture durcissait encore dans leur allée.",
+     "Le brillant n'est pas quelque chose que vous pistez le matin — c'est quelque chose que le film garde ou rend pendant la semaine qui suit. Construisez le film fin, faites-le évaporer honnêtement, polissez-le quand il a fini de bouger, et l'éclat que vous livrez est l'éclat qui reste."
+    ]
+   }
+  ],
   "slug": "gloss-loss",
-  "title": "Perte de brillant : brillante à midi, terne la semaine suivante — c'est la retombée de brillant",
-  "points": [
-   "Solvant piégé sous la peau",
-   "Polissage trop tôt",
-   "Mauvais durcisseur pour la météo"
-  ],
-  "paras": [
-   "Vous avez rendu la voiture étincelante. Une semaine plus tard, elle est de retour dans votre cour — et la pièce est devenue terne. Pourquoi ?",
-   "C'est la retombée de brillant (perte de brillant) : le solvant piégé dans le film continue de s'échapper après que la surface a formé sa peau. En partant, il fait s'affaisser la surface de façon microscopique et le brillant chute. Si ça vous est arrivé, vous soupçonnez probablement déjà l'une de ces trois causes :",
-   "Les trois causes habituelles :\n1. Des couches épaisses avec un désolvantage court — le dessus sèche, le dessous reste mouillé.\n2. Polir ou livrer trop tôt — le film respire encore ; laissez le temps de durcissement complet avant de lustrer.\n3. Vitesse du durcisseur inadaptée à la température — un durcisseur trop rapide dans une cabine chaude fait former la peau de surface encore plus tôt.",
-   "Le remède, c'est la patience et le bon grade de durcisseur selon la saison. Notre système propose des durcisseurs lents, standard et rapides exactement pour cette raison — et la TDS vous dit lequel choisir à quelle température, pour que le brillant que vous polissez le vendredi soit encore là le mois prochain.",
-   "Une voiture est-elle déjà revenue dans votre atelier avec une peinture terne ? Quelle en était la cause ?"
-  ]
+  "title": "Perte de brillant et voilement : pourquoi un élément devient terne une semaine après la livraison"
  },
  {
+  "points": [
+   "Le prix au litre est le plus petit chiffre du travail — la main-d'œuvre, les heures de cabine et les retours sont les gros chiffres",
+   "Un faible pouvoir couvrant et des couleurs à côté de la teinte vous facturent en couches supplémentaires et en temps de teintage, à chaque travail",
+   "La peinture bon marché a des usages honnêtes ; le savoir-faire est de savoir sur quels travaux elle a sa place et lesquels elle ruine en silence"
+  ],
+  "sections": [
+   {
+    "h": "L'économie qui s'évapore avant midi",
+    "paras": [
+     "Tout patron d'atelier connaît le calcul qui lance cette histoire. Une marque de base coûte sensiblement moins cher au litre que celle que vous utilisez depuis des années. Sur un mois chargé, la différence sur la facture ressemble à de l'argent réel — un salaire à temps partiel, un train de pneus pour le fourgon. Alors vous essayez. Et rien de dramatique ne se passe. La peinture se piste. La voiture part. C'est seulement au fil des mois suivants, en petites charges dispersées sur différents travaux, que le bidon moins cher reprend son argent — avec des intérêts. Cet article parle de l'endroit où ces charges se cachent, de la façon de les compter honnêtement, et des cas où la peinture bon marché est réellement le bon outil pour le travail."
+    ]
+   },
+   {
+    "h": "Pouvoir couvrant : la couche que vous n'aviez pas prévu de pister",
+    "paras": [
+     "La première taxe est la couverture. Le travail d'une base est de cacher ce qu'il y a en dessous — apprêt, bords de mastic, ancienne couleur — et d'atteindre la vraie teinte. Les bonnes bases sont chargées en pigment et cachent typiquement en deux couches sur un fond correctement teinté. Les faibles sont étirées avec des charges bon marché, et elles cachent en trois, parfois quatre couches.",
+     "Faites le calcul sur un travail moyen — un pare-chocs et une aile, disons. Chaque couche supplémentaire n'est pas que de la peinture. C'est le mélange, le chargement du pistolet, le pistolage, et une évaporation de 5–10 minutes avant que la couche suivante puisse partir. Une troisième couche non planifiée ajoute facilement 25–40 minutes au travail. Votre cabine gagne de l'argent à l'heure ou elle n'en gagne pas ; une cabine occupée par une couche supplémentaire ne commence pas le prochain travail payant. Multipliez ces 30 minutes sur un mois de travaux et la peinture « bon marché » a consommé le salaire qu'elle était censée économiser — avant même de compter le produit supplémentaire lui-même, qui mange discrètement l'économie au litre, litre par litre.",
+     "Il y a un second problème de couverture : la teinte. Certaines couleurs économiques n'atteignent le bon ton qu'à couverture totale — un rouge qui semble juste à trois couches et orange à deux. Vous ne pouvez pas économiser en pistolet moins ; la peinture impose son prix plein en couches, que vous les ayez planifiées ou non."
+    ]
+   },
+   {
+    "h": "Précision des couleurs : le temps de teintage est votre pigment le plus cher",
+    "paras": [
+     "Demandez à n'importe quel peintre ce qu'il facture réellement à une peinture, et après la couverture il dira : est-ce qu'elle sort du bidon juste ? Une couleur qui arrive sur la voiture en ayant besoin d'une heure d'ajustement n'est pas une couleur bon marché.",
+     "Le schéma est familier. La plaquette semble proche en cabine, fausse à la lumière du jour. Retour à la salle de mélange : une goutte de cette teinte, une touche de celle-là, une autre plaquette, un autre contrôle. Quarante-cinq minutes envolées — des minutes qualifiées, les minutes les plus chères de l'atelier — plus trois plaquettes de produit, plus la cabine immobile avec une voiture masquée dedans. Et un accord teinté à la main porte un risque qu'une couleur précise d'usine n'a pas : elle peut correspondre de face et dériver dans le flop, ce que vous découvrez à la livraison — le pire moment possible.",
+     "Les systèmes de peinture gagnent leur différence de prix en grande partie ici, dans les bibliothèques de couleurs, les nuanciers de variantes et la force constante des teintes d'un lot à l'autre. Rien de tout cela ne se voit sur le bidon. Tout se voit sur votre horloge."
+    ]
+   },
+   {
+    "h": "Comportement au séchage et taux de retouches",
+    "paras": [
+     "Les produits économiques réduisent souvent les coûts dans le package résine et solvant, et l'atelier le paie en comportement : séchage à cœur plus lent qui garde un travail en cabine plus longtemps ; un vernis qui reste mou et ramasse la saleté et les marques de polissage ; des bases capricieuses sur les fenêtres de recouvrement, qui se soulèvent quand la couche suivante part quelques minutes trop tard.",
+     "Chacun de ces points devient une retouche à un certain taux. Gardez vos propres chiffres pendant un mois et vous trouverez le vôtre — mais même un schéma modeste raconte l'histoire : si un travail sur dix demande une heure supplémentaire d'égrenage, de repolissage ou un élément refait à cause du comportement du produit, cette heure sort directement de l'économie. La retouche est le travail le moins bien payé de tout atelier : elle consomme cabine, main-d'œuvre et produits, et produit une voiture que vous avez déjà vendue une fois."
+    ]
+   },
+   {
+    "h": "Retours : la facture qui arrive avec votre nom dessus",
+    "paras": [
+     "Les charges ci-dessus sont ennuyeuses. Celle-ci est dangereuse. Un retour — un écaillage sur une arête huit mois plus tard, un capot décoloré de deux teintes plus clair que les ailes après un été, un vernis devenu laiteux sur une voiture que vous avez peinte l'hiver dernier — coûte quatre choses à la fois :",
+     "1. **La réparation elle-même**, faite gratuitement : décaper, repréparer, repeindre. Une journée complète de cabine et de main-d'œuvre, minimum, pour un travail payé une fois.",
+     "2. **Le trou dans le planning** : cette journée gratuite repousse le travail payant, et d'autres clients attendent et ronchonnent.",
+     "3. **La conversation** : vous expliquant à un client pourquoi la peinture que vous avez choisie a échoué, sur un ton qui décide s'il vous fera encore confiance un jour.",
+     "4. **L'histoire qu'il raconte** : les gens répètent une histoire d'échec de peinture pendant des années, avec le nom de votre atelier dedans.",
+     "L'adhérence et la durabilité aux UV sont exactement les propriétés sur lesquelles les formulations bon marché économisent, parce qu'elles sont invisibles le jour de la plaquette. La peinture ne sait pas que vous avez économisé de l'argent. Elle sait seulement de quoi elle est faite, et elle l'annoncera sur la voiture du client, dans la rue du client, selon un calendrier que vous ne contrôlez pas.",
+     "La peinture n'est pas un produit unique — c'est une base, un durcisseur, un diluant, un vernis et un apprêt conçus pour se tolérer les uns les autres. Mélanger un vernis économique par-dessus la base d'une autre marque, ou étirer un durcisseur bon marché sur plusieurs produits, fonctionne généralement — jusqu'au jour où ça ne fonctionne plus : une arête qui se soulève, un élément voilé, un brillant qui ne tient pas. Quand ce travail échoue, aucun fournisseur n'en prend la responsabilité, parce que techniquement vous avez construit le système vous-même. L'économie vous a acheté le risque de garantie qu'un système assorti aurait porté."
+    ]
+   },
+   {
+    "h": "Où la peinture bon marché est honnêtement très bien",
+    "paras": [
+     "Rien de tout cela ne rend la peinture économique inutile. Cela en fait un outil avec une liste de travaux corrects :",
+     "- **Les vieux véhicules de travail et les camions de chantier**, où le standard est « une couleur, présentable, protégé » et où personne n'inspecte l'angle du flop.",
+     "- **Les pièces intérieures et cachées** — éléments intérieurs, bords de compartiment moteur, intérieurs de coffre — où les UV et l'apparence comptent à peine.",
+     "- **Les pare-chocs et enjoliveurs sur les reprises** retouchées pour une vente à un prix qui ne peut pas porter des produits premium.",
+     "- **Les travaux d'apprêt et non critiques** où la faiblesse du produit n'atteint pas la surface visible.",
+     "Sur ces travaux, la peinture premium est de l'argent dépensé là où personne ne verra jamais le bénéfice, et un bon patron d'atelier le sait.",
+     "Le piège est la liste opposée :",
+     "- **Les couleurs nacrées et métallisées sur les voitures de clients**, où le pouvoir couvrant, le contrôle du flop et la précision des couleurs décident si le travail correspond tout court.",
+     "- **Les peintures complètes**, où chaque faiblesse est multipliée par le plus gros volume de produit que vous pisterez jamais — et le client regardera cette voiture chaque jour pendant des années.",
+     "- **Tout travail que vous garantissez**, formellement ou par réputation. Si votre nom est la garantie, le produit doit pouvoir tenir votre promesse.",
+     "La ligne de partage est simple : si un échec reviendrait à votre porte avec votre nom dessus, le prix du bidon est le mauvais endroit pour économiser."
+    ]
+   },
+   {
+    "h": "Jugez-la en chiffres, sur un travail, avant de changer",
+    "paras": [
+     "Ne débattez pas de la peinture dans l'abstrait — testez-la comme vous testeriez un nouveau peintre, sur un travail réel, et tenez le score. Choisissez un travail représentatif, une réparation de couleur de taille moyenne, et notez six chiffres : litres utilisés pour atteindre la couverture ; nombre de couches ; minutes passées à teinter et contrôler ; temps total de cabine ; heures de retouche dans la semaine suivante ; et votre confiance honnête en remettant les clés. Faites le même type de travail avec votre peinture actuelle et comparez les totaux.",
+     "Cette unique page de chiffres vous en dira plus que n'importe quelle liste de prix. Parfois elle vous dira que la peinture moins chère est vraiment moins chère pour votre atelier, sur votre travail — et alors vous devriez changer en toute bonne conscience. Mais la plupart des peintres qui tiennent le score trouvent la même chose : le prix au litre était depuis le début le plus petit chiffre du travail."
+    ]
+   }
+  ],
   "slug": "cheap-paint-costs-more",
-  "title": "Pourquoi une base pas chère vous coûte plus cher par travail",
-  "points": [
-   "Faible pouvoir couvrant = couches supplémentaires",
-   "Couches supplémentaires = plus de peinture, plus de main-d'œuvre",
-   "Jugez la peinture au coût par travail, pas au prix par litre"
-  ],
-  "paras": [
-   "Deux bidons sur l'étagère. L'un est moins cher au litre. Alors pourquoi le travail fait avec lui coûte-t-il plus cher dès le vendredi ?",
-   "Si vous achetez de la peinture, vous comparez les prix au litre — tout le monde le fait. Mais suivez un travail jusqu'au bout, comme vous le compteriez dans votre propre atelier. Une base un peu moins chère au litre mais qui couvre faiblement peut transformer une couleur en 2–3 couches en une couleur en 4–5 couches. Comptez ce que ces couches supplémentaires consomment réellement : plus de peinture sortie du bidon, plus de temps de cabine avec la voiture qui occupe l'espace, et plus de minutes de désolvantage entre les couches.",
-   "Sur une semaine de travaux, cette « économie » au litre est dépensée en silence plusieurs fois — et vous gardez en plus le risque d'une couleur qui ne couvre jamais tout à fait uniformément sur les bords.",
-   "La mesure honnête, c'est le coût par travail fini : peinture utilisée + minutes de main-d'œuvre + temps de cabine. C'est sur le pouvoir couvrant qu'une base vous rembourse.",
-   "Nos bases de teinte sont conçues pour un fort pouvoir couvrant, avec un soutien gratuit aux formules de teinte sur 22,900+ couleurs — pour que les couches que vous prévoyez soient les couches que vous pulvérisez.",
-   "Jugez-vous la peinture au prix par litre ou au coût par travail ?"
-  ]
+  "title": "Pourquoi la peinture bon marché coûte plus cher à un atelier au bout du compte"
  },
  {
+  "points": [
+   "Réglez la pression d'entrée au pistolet, gâchette tirée — le régulateur mural ment",
+   "La taille de buse suit le produit : apprêt 1,6–1,8, base 1,3–1,4, vernis 1,3–1,5",
+   "Lisez l'éventail sur papier avant la voiture ; un mauvais éventail signifie un pistolet sale ou abîmé, pas une mauvaise peinture"
+  ],
+  "sections": [
+   {
+    "h": "Le travail que vous perdez avant que la peinture quitte le godet",
+    "paras": [
+     "La couleur est bonne, l'élément est préparé, vous posez la première couche de vernis et elle sort comme une peau d'orange d'un côté et une coulure de l'autre. Ou la base part granuleuse et sombre, et vous vous demandez si l'atelier de peinture l'a mal mélangée. Neuf fois sur dix, la peinture est innocente — le pistolet n'a jamais été réglé pour ce produit, ce jour-là, cette alimentation d'air. Mettez l'air, le débit et l'éventail au point pour le produit dans le godet, et la plupart des problèmes de finition « mystérieux » disparaissent."
+    ]
+   },
+   {
+    "h": "Anatomie et taille de buse : le réglage suit le produit",
+    "paras": [
+     "Ce qui compte, c'est le circuit du produit et la tête d'air. La **buse de produit** est le trou par lequel la peinture sort, sa taille est gravée dessus — 1,3, 1,4, 1,8. L'**aiguille** est dedans et ouvre ou ferme le débit ; ils forment une paire assortie, et une aiguille usée ou un siège entaillé gouttera et crachera. La **tête d'air** fait le vrai travail d'atomisation : ses trous centraux brisent le jet de produit en gouttelettes, et les deux trous « cornes » compriment ce nuage en un éventail. Un trou de corne à moitié bouché par de la peinture séchée piste un éventail de travers toute la journée, et vous le poursuivrez avec la technique sans jamais le trouver.",
+     "Traitez la buse, l'aiguille et la tête comme un seul système, dimensionné pour le produit, pas par habitude. L'apprêt est épais et chargé en solides ; il lui faut un gros trou, pas une atomisation fine — vous le poncerez à plat de toute façon. La base est fine, et ses paillettes ont besoin de place pour passer et s'orienter. Le vernis est une question d'étalement et de nivellement : un éventail contrôlé et régulier, pas un débit maximal.",
+     "- **Apprêt / apprêt garnissant : 1,6–1,8 mm.** 1,8 pour le garnissant épais, 1,6 pour le mouillé-sur-mouillé ou le sealer.",
+     "- **Base : 1,3–1,4 mm.** Une 1,2 convient pour les petits raccords, mais affame les couleurs fines sur les grands éléments.",
+     "- **Vernis : 1,3–1,5 mm.** 1,3 pour le contrôle sur les verticales, 1,4–1,5 pour l'étalement sur les grands éléments plats par temps chaud.",
+     "Le type de pistolet compte aussi. Un pistolet **HVLP** fonctionne avec une basse pression de tête (environ 0,7 bar / 10 psi à la tête), dépose plus de peinture sur l'élément avec moins de brouillard, mais boit du volume d'air. Un pistolet **RP (pression réduite)** atomise plus fin, piste plus vite et plus mouillé, et est souvent le pistolet le plus facile pour le vernis. Un HVLP alimenté par un petit compresseur est pire que les deux, parce qu'il est affamé."
+    ]
+   },
+   {
+    "h": "Pression : réglez-la au pistolet, gâchette tirée",
+    "paras": [
+     "C'est le réglage le plus mal compris de la cabine. Le chiffre du régulateur mural n'est pas la pression que votre pistolet voit : l'air perd de la pression à chaque mètre de tuyau et de raccord, et en perd encore au moment où vous tirez la gâchette. Régler 2,5 bar au mur, c'est comme ça que des éléments se retrouvent pistés à 1,6 bar sans que personne le sache.",
+     "1. Montez un manomètre à l'entrée du pistolet, ou utilisez un pistolet avec manomètre intégré.",
+     "2. Tirez la gâchette à fond — l'air circule — et lisez le manomètre dans cet état. C'est votre vraie pression d'entrée.",
+     "3. Réglez-la pour le produit : comme plage de travail, **base HVLP autour de 2,0 bar (29 psi) d'entrée, vernis HVLP 2,0–2,2 bar, pistolets RP 2,2–2,5 bar**. L'apprêt peut tourner à 2,2–2,8 bar.",
+     "Trop haut est aussi mauvais que trop bas. Un excès de pression éclate l'éventail et sèche les gouttelettes avant qu'elles atterrissent — base granuleuse, vernis sec, mauvaise orientation des métallisés — et gaspille un tiers de votre peinture en brouillard. Trop bas donne de grosses gouttelettes, de la peau d'orange, des métallisés marbrés et des coulures. Revérifiez quand vous changez de tuyaux ou partagez la ligne."
+    ]
+   },
+   {
+    "h": "Lisez l'éventail avant de lire l'élément",
+    "paras": [
+     "Ne faites jamais de la voiture votre pièce d'essai. Collez du papier de masquage au mur, tenez le pistolet à distance normale de pistolage, et tirez une salve d'environ une seconde à pleine gâchette. Lisez-la comme un bulletin :",
+     "- **Bon éventail :** une ellipse haute et régulière, mouillée au milieu, s'estompant régulièrement aux deux extrémités.",
+     "- **Lourd aux deux extrémités, léger au milieu (fendu) :** pression trop élevée pour le débit de produit, ou éventail trop ouvert. Fermez un peu le produit ou baissez la pression.",
+     "- **Lourd au centre, bords faibles :** pression trop basse, produit trop ouvert, ou produit trop épais.",
+     "- **Courbé comme un croissant :** un trou de corne est bouché ou abîmé. Nettoyez la tête ; s'il reste courbé, la tête est abîmée.",
+     "- **Plus lourd d'un côté :** un port latéral est bouché, ou la tête n'est pas montée d'équerre.",
+     "- **Crachat ou pulsation :** de l'air entre dans le circuit de produit — buse desserrée, garniture d'aiguille abîmée, joint de godet fissuré.",
+     "Ajustez dans un ordre fixe : la pression d'abord, puis la largeur de l'éventail, puis le débit de produit. Éventail plein — environ 25–30 cm de haut à distance de pistolage — pour les portes et les capots ; réduisez-le pour les montants et les petites pièces. Réglez le bouton de produit pour qu'une pleine gâchette donne une couche mouillée et régulière à votre rythme normal, puis n'y touchez plus."
+    ]
+   },
+   {
+    "h": "Distance, vitesse et la règle des 50 %",
+    "paras": [
+     "- **Distance : 15–20 cm (6–8 pouces)** de la tête à l'élément pour la base et le vernis. Gardez le pistolet d'équerre par rapport à l'élément et bougez tout le bras, pas le poignet, pour que la distance reste constante sur le passage.",
+     "- **Vitesse : régulière, environ un élément d'un mètre de large en une seconde et demie.** Plus lent construit mouillé et coule ; plus rapide part sec et fin.",
+     "- **Recouvrement : 50 % minimum, 60–75 % pour le vernis et les métallisés.** Moins de recouvrement laisse des bandes d'épaisseur différente — des bandes dans les métallisés, des différences de brillant dans le vernis qu'aucun polissage n'égalise.",
+     "Commencez chaque passage hors de l'élément avec la gâchette déjà tirée, et relâchez avant la fin tout en continuant de bouger. Déclencher à l'arrêt déverse un point lourd qui devient une coulure ou une zone sombre dans un métallisé."
+    ]
+   },
+   {
+    "h": "Alimentation d'air et nettoyage : le système derrière le pistolet",
+    "paras": [
+     "Un pistolet affamé d'air ne peut pas atomiser, quel que soit votre réglage. Les pistolets HVLP ont couramment besoin de **350–450 litres par minute (12–16 cfm)** d'air libre au pistolet. Un petit compresseur dont la plaque affiche ce chiffre en délivre souvent beaucoup moins en usage continu, et le réservoir se vide au milieu d'un élément — voilà pourquoi la première moitié d'un capot semble bonne et la seconde moitié vire à la peau d'orange.",
+     "Trois choses décident si votre air est utilisable. **Air sec :** installez un filtre/purgeur d'eau à la cabine et vidangez-le chaque jour ; de l'eau à travers le pistolet se manifeste en yeux de poisson, cloques et crachats qui imitent un pistolet sale. **Diamètre du tuyau :** un long parcours de tuyau étroit de 6 mm peut perdre un bar entier avant le pistolet — utilisez **8–10 mm de diamètre intérieur**, aussi court que pratique, avec des raccords à haut débit. Si la pression au pistolet chute de plus d'environ 0,3–0,5 bar entre gâchette relâchée et gâchette tirée, la ligne étrangle le pistolet. **Capacité avec marge :** dimensionnez le compresseur pour la demande du pistolet plus au moins 30 %. Si le moteur tourne en permanence pendant que vous pistez, il est déjà trop petit.",
+     "Le nettoyage est l'autre moitié. La plupart des défauts d'éventail remontent à de la peinture séchée dans la tête d'air. Nettoyez le pistolet le jour même, chaque jour : rincez le godet, pistez du nettoyant dans le circuit de produit, trempez la tête, et dégagez ses trous avec des brosses douces ou des cure-dents en bois — jamais de fil d'acier, qui alèse les trous et ruine l'éventail définitivement. Ne trempez pas tout le corps du pistolet pendant la nuit ; cela détruit les joints, et alors le pistolet crache quelle que soit la propreté de la tête. Un pistolet sale contamine aussi la couleur — une paillette de vieil argent dans un blanc nacré vous coûte l'élément — et les paillettes de vernis séché venant de la tête deviennent les « grains de poussière » que vous reprochez à la cabine."
+    ]
+   },
+   {
+    "h": "La check-list de deux minutes avant le travail",
+    "paras": [
+     "Faites-la avant le premier élément de chaque travail :",
+     "1. Jeu de buse correct pour le produit (apprêt 1,6–1,8 / base 1,3–1,4 / vernis 1,3–1,5), aiguille et buse assorties et en place.",
+     "2. Tête d'air propre, trous dégagés, tête montée d'équerre.",
+     "3. Manomètre au pistolet ; gâchette tirée ; pression d'entrée réglée — pas devinée depuis le mur.",
+     "4. Salve d'essai d'une seconde sur papier : ellipse régulière, pas de fente, pas de croissant, pas de crachat.",
+     "5. Largeur d'éventail adaptée à la taille de l'élément ; produit réglé pour une couche mouillée et régulière à votre vitesse normale.",
+     "6. Purgeur d'eau vidangé ; tuyau large monté ; compresseur qui suit.",
+     "7. Joint de godet intact, peinture filtrée.",
+     "Deux minutes. L'alternative est de découvrir les mêmes défauts au prix fort, sur la voiture, avec le client qui l'attend pour ce soir."
+    ]
+   }
+  ],
   "slug": "spray-gun-setup",
-  "title": "Réglage du pistolet : distance, recouvrement, vitesse — le triangle du peintre",
-  "points": [
-   "15–20 cm, à garder constants",
-   "Recouvrez chaque passage de 50–75%",
-   "Même vitesse, poignet verrouillé bien droit"
-  ],
-  "paras": [
-   "Même peinture, même pistolet, deux peintres — deux finitions complètement différentes. Qu'est-ce qui fait la différence ?",
-   "Regardez un grand peintre travailler et c'est presque ennuyeux : même distance, même recouvrement, même vitesse, à chaque passage. Ce n'est pas du talent, c'est une habitude. La technique décide de la finition plus que la marque sur le bidon — les bandes, la pulvérisation sèche et les zones sombres ne sont pas des problèmes de peinture, ce sont des problèmes de réglage. Le triangle qui compte :",
-   "1. Distance — 15–20 cm pour la plupart des pistolets de retouche. Plus près donne des coulures et des bandes sombres ; plus loin donne une pulvérisation sèche et de la peau d'orange.\n2. Recouvrement — chaque nouveau passage doit couvrir 50–75% du précédent, pour que l'épaisseur du film reste régulière et que les métallisés se posent uniformément.\n3. Vitesse et angle — déplacez-vous à vitesse constante avec le pistolet perpendiculaire à la pièce. Éventer avec le poignet rend les bords fins et le centre épais — c'est là que naissent les bandes de couleur.",
-   "Testez sur un panneau de papier de masquage avant la voiture : trente secondes qui vous disent si votre réglage est honnête aujourd'hui.",
-   "Nos fiches de formation distributeur couvrent le réglage du pistolet pour la base, la nacre et le vernis — parce que la plupart des problèmes de finition se règlent avant même d'appuyer sur la gâchette.",
-   "Distance, recouvrement ou vitesse — qu'est-ce que les nouveaux peintres ratent le plus ?"
-  ]
+  "title": "Réglage du pistolet : le guide complet avant de blâmer la peinture"
  },
  {
+  "points": [
+   "La formule standard n'est qu'un point de départ sur ces couleurs — ce sont les plaquettes d'essai qui décident, pas la base de données",
+   "Les finitions mates et satinées suivent d'autres règles : pas de polissage, pas de fondu de brillant, raisonnement en élément complet",
+   "Trouvez d'abord le code (montant de porte, trappe de charge, menu de service), puis fixez les attentes du client avant de pister"
+  ],
+  "sections": [
+   {
+    "h": "Les voitures qui retournaient chez le concessionnaire sont maintenant dans votre cabine",
+    "paras": [
+     "Il y a cinq ans, une BYD, NIO, XPeng, Li Auto ou Zeekr avec une porte éraflée retournait à l'atelier agréé du constructeur, si elle allait quelque part. Maintenant, elles sont sur votre pont. Les voitures sont sorties de leur première propriété, le réseau de concessionnaires est mince hors des grandes villes, et l'atelier indépendant qui dit « oui, on peut égaler cette couleur » décroche le travail. Le hic : ces marques traitent la couleur comme une partie du lancement du produit. Leurs palettes changent vite, s'appuient sur des effets spéciaux, et n'ont jamais été pensées pour votre poste de mélange.",
+     "Cela ne les rend pas impossibles. Cela les rend impitoyables envers les raccourcis. Les travaux tournent mal à des endroits prévisibles : une formule crue sans plaquette d'essai, un élément mat poli par habitude, un vernis teinté pisté comme un vernis normal. Travaillez la couleur correctement et la plupart sont simplement des travaux plus lents, pas plus durs."
+    ]
+   },
+   {
+    "h": "Ce qui rend ces couleurs difficiles",
+    "paras": [
+     "Quatre choses reviennent encore et encore.",
+     "**Construction multicouche.** Beaucoup de couleurs de lancement sont en trois couches ou plus : une couche de fond colorée, une couche d'effet translucide, puis le vernis. Certaines ajoutent un vernis teinté par-dessus. Chaque couche est une variable — si votre couche de fond est légèrement à côté, aucun ajustement de la couche d'effet ne sauvera la couleur finale, parce que vous regardez à travers une couche vers une autre.",
+     "**Pigments à effet avec un fort travel.** Les pigments à changement de couleur (caméléon), l'aluminium très fin et les nacres denses sont courants. Ces couleurs bougent beaucoup entre la face et le flop — claires de face, foncées ou grises en angle. Égaler la face seule n'est pas un accord.",
+     "**Finitions d'usine mates et satinées.** Le mat n'est pas un problème de couleur, c'est un problème de brillant, et il ne peut pas être corrigé par le polissage — le polissage ne fait que le rendre plus brillant par zones.",
+     "**Aucun historique de variantes.** Sur une couleur européenne de dix ans, votre système propose cinq variantes parce que des milliers de peintres ont fait des retours. Sur une couleur du marché chinois de deux ans, il peut n'y avoir qu'une formule standard et rien d'autre — pas de « variante plus claire », pas de « flop plus grossier ». Traitez la formule unique comme une hypothèse, pas comme une réponse."
+    ]
+   },
+   {
+    "h": "Trouver le code de peinture",
+    "paras": [
+     "Ne mélangez pas à partir d'un nom de couleur sur une brochure commerciale ; les noms sont du marketing, et le même nom peut recouvrir des constructions différentes selon les années-modèles. Trouvez le code sur la voiture :",
+     "- **Étiquette de conformité / VIN sur le montant de porte** — zone du pied milieu côté conducteur ou passager. Sur beaucoup de ces marques, le code de peinture est imprimé sur cette étiquette, parfois sous forme d'un court code alphanumérique après un intitulé peinture ou couleur.",
+     "- **Sous le capot et dans le coffre** — un autocollant séparé de couleur de carrosserie vit parfois sur l'aile intérieure, la traverse de fermeture, ou près du logement de la roue de secours.",
+     "- **Zone de la trappe de charge** — vaut un coup d'œil sur les VE récents ; certains constructeurs y mettent des étiquettes d'information de service.",
+     "- **Les écrans de la voiture et l'application** — plusieurs marques enfouissent les informations du véhicule, y compris la désignation de la couleur extérieure, dans les menus service ou « ma voiture » du système d'infodivertissement et de l'application du propriétaire.",
+     "- **Le VIN lui-même** — votre fournisseur de peinture ou le canal pièces de la marque peut souvent décoder la couleur d'usine à partir du VIN quand l'étiquette manque.",
+     "Photographiez l'étiquette avant de commencer. S'il y a deux codes, l'un est généralement la couleur de carrosserie et l'autre une couleur de garniture ou de toit — les toits bitons sont courants sur ces modèles, et pister la couleur du toit sur une porte est une leçon coûteuse."
+    ]
+   },
+   {
+    "h": "Pourquoi la formule standard n'est qu'un point de départ",
+    "paras": [
+     "Même avec le bon code, la voiture devant vous n'est pas celle pour laquelle la formule a été écrite. Le soleil et le lavage décolorent d'abord les éléments horizontaux ; une réparation précédente peut déjà se trouver sous la vôtre ; et l'usine fonctionne avec des tolérances de production, si bien que deux voitures avec le même code ne sont pas toujours de la même couleur.",
+     "Donc le flux de travail est fixe et non négociable sur ces travaux :",
+     "1. Mélangez une petite quantité de la formule standard.",
+     "2. Pistez une plaquette d'essai exactement comme vous pisterez la voiture — même couche de fond, même nombre de couches d'effet, même vernis, vernis teinté aussi si la construction en utilise un. Une plaquette pistée différemment ne prouve rien.",
+     "3. Laissez-la sécher complètement. La couleur et le flop bougent tous les deux pendant que le film sèche et que le vernis part.",
+     "4. Tenez la plaquette contre l'élément voisin de la réparation, à la lumière du jour, et lisez-la sous trois angles : de face, à 45 degrés, en rasant. Vous égalez l'élément voisin tel qu'il est aujourd'hui, pas la voiture telle qu'elle a quitté l'usine.",
+     "5. Ajustez par petits pas, et refaites une plaquette après chaque changement. Deux plaquettes, c'est normal. Quatre coûtent moins cher qu'une repeinture.",
+     "Si la face correspond mais que le flop est trop foncé, le problème est généralement l'orientation des paillettes ou l'épaisseur de la couche d'effet — la technique, ou un pigment à effet plus grossier/plus fin, pas plus de couleur. Si la face elle-même est à côté en teinte, la formule change : des ajouts de teintage petits et consignés sont le seul moyen de répéter le résultat sur l'élément suivant."
+    ]
+   },
+   {
+    "h": "Mat et satiné : un autre livre de règles",
+    "paras": [
+     "Tout ce que vos mains veulent faire sur une finition normale est faux sur le mat.",
+     "- **Pas de polissage.** Une zone polie sur un élément mat est une zone brillante pour toujours ; il n'y a pas de fondu de brillant en retour. Les grains de poussière que vous poliriez hors d'un vernis ne peuvent pas être polis hors du mat — vivez avec, ou refaites l'élément.",
+     "- **Le niveau de brillant fait partie de la couleur.** Les vernis mats existent en différents niveaux de satinage, et le mauvais satinage se lit comme la mauvaise couleur même si la base est parfaite. Testez sur plaquette le vernis mat exact que vous utiliserez, comparez le satinage à côté de l'élément voisin à la lumière du jour, et jugez la plaquette bien sèche — le satinage bouge pendant que le film durcit.",
+     "- **Logique d'élément complet.** Parce que le satinage ne peut pas se fondre localement comme le brillant, les réparations mates vous poussent à pister tout l'élément, d'un bord à l'autre, en une application régulière. Les différences de mouillage deviennent des différences de satinage, donc la distance et le recouvrement doivent être réguliers comme un métronome.",
+     "- **Le nettoyage fait partie de la finition.** Le mat montre la contamination de graisse et de cire sous forme de marques brillantes. Dégraissez parfaitement avant de pister, et avertissez le client que la cire et les produits de lavage standard changeront la finition avec le temps."
+    ]
+   },
+   {
+    "h": "Vernis teinté : une couche de plus à contrôler",
+    "paras": [
+     "Un vernis teinté porte une petite quantité de couleur transparente dans le vernis lui-même — il approfondit la couleur, la déplace vers le chaud ou le froid, et c'est un truc favori pour les rouges, bleus et verts riches de ces marques. Respectez deux faits : la teinte se construit avec l'épaisseur du film, donc deux couches lourdes sont plus foncées que trois couches légères ; et il ne peut pas être poncé pour le corriger.",
+     "Pistez la plaquette d'essai avec le nombre exact de couches de vernis teinté que vous prévoyez pour la voiture, à vos vrais réglages de pistolet. Sur la voiture, gardez le nombre de couches et le recouvrement identiques sur la réparation et la zone de raccord, ou le raccord apparaîtra comme un saut de couleur exactement là où le vernis teinté s'arrête. Emmenez-le jusqu'au bord de l'élément ou dans un fondu complet — un arrêt net au milieu d'un élément se verra."
+    ]
+   },
+   {
+    "h": "Fixer les attentes avant de pister",
+    "paras": [
+     "La conversation honnête a lieu avant le mélange, pas après la livraison. Dites trois choses au client en langage simple : la couleur est une construction multicouche et l'égaler est un travail de plaquettes d'essai, qui prend le temps qu'il prend ; sur le mat, les petites marques ne peuvent pas être polies comme sur une voiture brillante, donc le standard est « régulier et propre », pas « lustré miroir » ; et sur une voiture décolorée ou déjà réparée, vous égalez l'élément voisin de la réparation, ce qui est le mieux que n'importe quel atelier puisse faire. Les clients acceptent presque tout cela quand ils l'entendent d'abord. Ils n'en acceptent rien comme excuse à la remise des clés.",
+     "Puis faites le travail comme vous avez dit que vous le feriez : code photographié, plaquette pistée et gardée avec le dossier du travail, ajustements écrits. La plaquette et les notes sont la différence entre un atelier qui peut répéter son résultat et un atelier qui repart de zéro sur la prochaine voiture identique."
+    ]
+   }
+  ],
   "slug": "new-chinese-car-colours",
-  "title": "Nouvelles couleurs des voitures chinoises : BYD, Chery, Jaecoo — les formules sont déjà là",
-  "points": [
-   "De nouvelles couleurs de véhicules électriques arrivent chaque mois",
-   "Les fournisseurs locaux peuvent attendre des semaines pour une formule",
-   "Envoyez-nous le code couleur — nous vérifions gratuitement"
-  ],
-  "paras": [
-   "Une BYD flambant neuve entre dans votre atelier pour une seule pièce. Vous allez mélanger la couleur — et la formule n'est pas dans votre livre. Et maintenant ?",
-   "Cette scène devient courante. Les rues d'Afrique du Sud, du Golfe et d'Amérique latine se remplissent de marques chinoises — BYD, Chery, Jaecoo, GWM et bien d'autres — et chaque lancement apporte des couleurs que les livres de formules locaux n'ont jamais vues. Pour un atelier de carrosserie, le problème est brutalement pratique : la voiture est sur votre pont, le propriétaire attend, et la réponse de votre fournisseur est « quelques semaines ». Alors vous restez là, avec une voiture que vous ne pouvez pas chiffrer.",
-   "Notre bibliothèque de formules couvre 668 marques automobiles — y compris les marques chinoises — avec 22,900+ couleurs, et les distributeurs bénéficient d'un soutien gratuit aux formules de teinte. Si la couleur est dans la bibliothèque, vous pouvez pulvériser pendant que d'autres ateliers attendent encore une réponse.",
-   "Quelle couleur de voiture récente votre atelier a-t-il eu du mal à trouver ?"
-  ]
+  "title": "Les nouvelles couleurs des voitures chinoises : pourquoi elles sont difficiles, et comment les aborder"
  },
  {
+  "points": [
+   "La face est la couleur de face ; le flop est la couleur en angle — vous devez égaler les deux, et ils échouent pour des raisons différentes",
+   "Le flop est contrôlé par la taille des paillettes, leur orientation et l'épaisseur de la couche d'effet — la plupart des défauts de flop sont de la technique, pas de la formule",
+   "Jugez la plaquette d'essai sous trois angles à la lumière du jour, avant le vernis, ou vous jugez une supposition"
+  ],
+  "sections": [
+   {
+    "h": "La plainte que vous avez déjà entendue",
+    "paras": [
+     "Le client récupère la voiture le soir, sous les lumières de votre atelier, et il est content. Le lendemain matin, il vous appelle : au soleil, à la station-service, la porte réparée n'est pas de la même couleur que l'aile. Vous vous placez devant et elle semble bonne. Puis vous vous accroupissez, vous vous déplacez sur le côté, et la voilà — la porte devient sombre et grise là où l'aile reste claire. La face correspondait. Le flop, non.",
+     "La face et le flop sont deux couleurs différentes produites par un seul film de peinture, et elles répondent à des choses différentes. Comprenez ce qui construit chacune et une plaquette qui échoue vous dit s'il faut changer la technique, les réglages du pistolet ou la formule — au lieu de teinter à l'aveugle et d'aggraver les deux angles."
+    ]
+   },
+   {
+    "h": "Ce que sont réellement la face et le flop",
+    "paras": [
+     "Une base métallisée ou nacrée est pleine de minuscules paillettes plates — des plaquettes d'aluminium dans un métallisé, du mica enrobé dans une nacre. Chaque paillette est un petit miroir. Regardez **de face (la face)** et vous voyez la lumière réfléchie directement par les paillettes posées à plat face à vous, mélangée à la lumière des pigments. La face est claire, et c'est là que vit principalement la teinte.",
+     "Marchez sur le côté et regardez le long de l'élément à un **angle rasant (le flop)**. Maintenant les paillettes plates réfléchissent la lumière loin de votre œil, comme un miroir incliné dans le mauvais sens. Vous voyez beaucoup moins de réflexion des paillettes et beaucoup plus de pigment en dessous, donc le flop est plus foncé, et souvent légèrement différent en teinte. La différence entre la face et le flop s'appelle le **travel**. L'argent voyage beaucoup ; un or champagne fin voyage moins ; un métallisé grossier voyage de façon spectaculaire.",
+     "Deux choses fixent le travel : **la taille des paillettes** et **l'orientation des paillettes**. Les paillettes grossières donnent un fort scintillement, une face claire et un flop foncé et contrasté. Les paillettes fines donnent une face lisse et satinée et un flop plus proche de la face. L'orientation est la façon dont les paillettes se posent à plat : plates et parallèles, elles agissent comme une nappe de miroirs — face claire, flop foncé. Debout à des angles aléatoires, elles dispersent la lumière partout — face plus terne et plus grise, flop plus clair et plus laiteux. Presque tout ce que vous faites avec le pistolet change l'orientation."
+    ]
+   },
+   {
+    "h": "Pourquoi une réparation correspond de face et échoue à 45 degrés",
+    "paras": [
+     "Votre réparation et l'élément d'usine peuvent partager la même formule et voyager quand même différemment, parce que le travel se construit pendant le pistolage, pas dans le bidon. L'usine a pisté sous une distance, une vitesse et une épaisseur de film contrôlées par robot ; vous pistez à la main, et chaque variable que vous changez réarrange les paillettes.",
+     "Pistez **plus mouillé, plus près, ou plus lentement**, et les paillettes ont le temps et le solvant pour couler, flotter et se poser, finissant aléatoires et noyées : la face s'assombrit, le flop devient boueux. Pistez **plus sec, de plus loin**, et les gouttelettes arrivent à moitié sèches ; les paillettes se figent là où elles atterrissent en une couche plus plate et plus uniforme : la face s'éclaircit, le flop s'aiguise."
+    ]
+   },
+   {
+    "h": "Lire une plaquette d'essai sous trois angles",
+    "paras": [
+     "Ne jugez jamais une couleur à effet depuis le bidon, un échantillon, ou un seul angle. Pistez la plaquette exactement comme vous pisterez le travail — mêmes couches, réglages et couche d'effet finale — laissez-la sécher, vernissez-la si le travail reçoit du vernis, puis lisez-la à la lumière du jour contre l'élément voisin de la réparation :",
+     "1. **Face (environ 90°) :** plaquette à plat contre l'élément, regardez-la droit. Cela juge la teinte et la luminosité.",
+     "2. **45 degrés :** l'angle sous lequel les clients voient la voiture en s'en approchant, et où vivent la plupart des écarts.",
+     "3. **En rasant (presque le long de la surface) :** le vrai flop — à quel point il devient foncé, et si sa teinte penche vers le gris, le brun, le bleu ou le vert contre l'élément.",
+     "Lisez d'abord la luminosité, puis la teinte, à chaque angle séparément. Une plaquette peut être juste en luminosité et fausse en teinte au flop seulement — cette combinaison est une information, pas un échec. Elle vous dit quel levier tirer."
+    ]
+   },
+   {
+    "h": "Ajuster le flop : vos quatre leviers",
+    "paras": [
+     "**Levier 1 — La taille des paillettes dans la formule.** Flop trop foncé et contrasté avec un scintillement grossier : le pigment est trop grossier. Couleur plate, flop trop proche de la face : trop fin. C'est un changement de formule — basculez vers la variante plus fine ou plus grossière. Aucune technique n'imite une autre taille de paillettes.",
+     "**Levier 2 — Le ratio de nacre.** Ajouter de la nacre renforce l'effet et éclaircit et illumine généralement le flop ; trop en met rend le flop laiteux et pousse la face vers le pâle. Travaillez par petits pas — quelques pourcents à la fois — et refaites une plaquette après chacun.",
+     "**Levier 3 — La couche tombée (couche d'effet).** Votre levier de technique le plus fort. Après l'évaporation de vos couches de couverture, finissez par une **couche tombée** légère et régulière : distance portée à **25–30 cm**, pression d'entrée légèrement baissée (autour de **1,5–1,8 bar** sur un HVLP), vitesse du pistolet augmentée — une fine brume qui atterrit presque sèche. Les paillettes de cette dernière couche se posent plates et uniformes, et c'est cette couche que l'œil lit principalement. Une couche tombée absente, ou pistée mouillée, est la cause numéro un d'écart de flop sur des couleurs par ailleurs correctes.",
+     "**Levier 4 — La rapidité du diluant.** Un diluant plus lent garde le film ouvert plus longtemps : les paillettes s'orientent plus à plat, mais peuvent flotter et marbrer sur les grands éléments. Un diluant plus rapide fige les paillettes plus tôt — plus sûr contre le marbrage quand il fait frais, mais il peut laisser la face granuleuse et le flop faible. Adaptez le diluant à la température et à la taille de l'élément, identique entre la plaquette et la voiture, ou la plaquette vous ment."
+    ]
+   },
+   {
+    "h": "Pourquoi pister plus mouillé assombrit le flop",
+    "paras": [
+     "« Donne-lui juste une autre couche mouillée » est l'instinct qui ruine les couleurs à effet. Dans un film mouillé et lourd, trois choses arrivent en même temps : les paillettes sont emportées plus profond, donc davantage siègent sous le pigment et réfléchissent moins ; le solvant supplémentaire garde le film en mouvement, donc les paillettes basculent et s'agglutinent au lieu de se poser à plat ; et le film plus épais fait traverser plus de pigment à la lumière avant et après la réflexion. Les trois poussent dans le même sens : face un peu plus foncée, flop beaucoup plus foncé et plus sale. Donc si le flop de votre plaquette est trop foncé, votre prochain geste n'est presque jamais « plus de peinture » — c'est une couche finale plus sèche, plus de distance, ou une paillette plus grossière, dans cet ordre."
+    ]
+   },
+   {
+    "h": "Pièges spécifiques aux couleurs, et le dernier contrôle avant le vernis",
+    "paras": [
+     "**Argent.** La couleur au plus fort travel que vous rencontrerez, et la moins tolérante. Elle montre chaque défaut d'orientation comme une zone visible, et son flop vire au gris-bleu quand les paillettes sont désorientées. Pistez-la sèche et régulière, couche tombée complète, fondu large — une réparation de bord en argent pistée mouillée est une repeinture en attente.",
+     "**Champagnes et ors clairs.** Paillettes fines, flop chaud, et un piège : le flop penche vers le brun et le sale en application mouillée, ce que le client lit comme « une couleur différente » même quand la face est parfaite. Gardez les couches fines et comptez-les — une couche de plus approfondit visiblement le flop.",
+     "**Blanc nacré (trois couches).** Couche de fond, couche de nacre, vernis — et le nombre de couches de nacre *est* la couleur. Une de trop : crémeux et jaune de face, flop laiteux. Une de moins : plat et gris à côté de l'élément d'usine. Pistez une plaquette avec une, deux et trois couches de nacre côte à côte, choisissez le nombre à la lumière du jour, puis reproduisez-le exactement sur la voiture.",
+     "Et la règle de décision : si la **face** est fausse en teinte ou en luminosité sur une plaquette correctement séchée et vernie, la formule est fausse — ajustez la couleur. Si la face est juste et que seul le **flop** est à côté, commencez par la technique — couche tombée, distance, pression, diluant, nombre de couches — et ne changez la taille des paillettes ou le ratio de nacre que quand la technique a été maintenue constante sur la plaquette et que le flop ne vient toujours pas. Teinter des pigments pour corriger un problème de flop corrompt la face que vous aviez déjà juste, et vous finissez par courir après les deux angles en cercle.",
+     "Le vernis approfondit tout : il assombrit légèrement la face et rend les défauts de flop plus visibles, pas moins. Donc le point de décision est **avant** que le vernis parte. Emmenez la plaquette séchée et l'élément à la vraie lumière du jour et lisez les trois angles une dernière fois. Les lumières de cabine sont gentilles ; la lumière du jour est honnête, et c'est la lumière sous laquelle le client vous jugera. Corrigez un mauvais flop au stade de la base, où il coûte une couche de peinture — après le vernis, il coûte une journée de votre vie."
+    ]
+   }
+  ],
   "slug": "pearl-metallic-flop",
-  "title": "Flop des nacrées et métallisées : face claire, côté sombre — c'est le flop, maîtrisez-le",
-  "points": [
-   "Le flop est normal — l'écart ne l'est pas",
-   "Pulvérisez le panneau d'essai comme la voiture",
-   "Couches d'effet : plus légères, plus loin, régulières"
-  ],
-  "paras": [
-   "Dans la cabine, ça correspond. Sur le parking, la face est juste et le côté est faux. Ça vous dit quelque chose ?",
-   "Le flop, c'est le changement de couleur que vous voyez quand l'angle de vision change : les paillettes métalliques et nacrées reflètent la lumière de façon directionnelle, donc le ton de face et le ton de côté diffèrent. Cette partie-là est normale — une couleur ne « correspond » vraiment que lorsque le ton de face ET le ton de côté correspondent tous les deux à la voiture. Le piège, c'est que votre contrôle en cabine ne vous montre qu'un seul de ces angles.",
-   "D'où viennent les écarts :\n1. Pulvériser le panneau d'essai différemment de la voiture — la distance et le nombre de couches changent l'orientation des paillettes, alors le panneau vous ment.\n2. Des couches épaisses et mouillées — les paillettes coulent et s'aplatissent, le ton de côté devient sombre et boueux.\n3. Des couches d'effet sèches appliquées irrégulièrement — le dernier voile léger de finition fixe le flop ; gardez-le régulier et à la pression de la TDS.",
-   "C'est pourquoi nos formules nacrées précisent le nombre de couches et l'étape du voile de finition — 22,900+ couleurs, chacune avec ses notes de pulvérisation, pour que la correspondance survive au tour complet de la voiture, pas seulement au contrôle en cabine.",
-   "Quelle couleur nacrée donne le plus de fil à retordre à votre atelier ?"
-  ]
+  "title": "Flop des nacres et métallisés : pourquoi ça correspond de face et échoue à 45 degrés"
  },
  {
+  "points": [
+   "Les marques de ponçage ne sont presque jamais la faute de la couche de finition : ce sont des rayures grossières enterrées trop tôt, regonflées par le solvant",
+   "Ne sautez jamais une étape de l'échelle des grains — chaque grain existe pour effacer les rayures du précédent",
+   "Le guide de ponçage et une main nue vous disent la vérité que vos yeux sous la lumière de cabine ne vous diront pas"
+  ],
+  "sections": [
+   {
+    "h": "Le travail qui semblait parfait hier",
+    "paras": [
+     "Vous connaissez celui-là. La voiture a quitté la cabine lisse et brillante, la réparation invisible. Puis — parfois le lendemain matin, parfois une semaine plus tard quand le client la lave — de fines lignes apparaissent dans la zone réparée, suivant exactement le motif des coups de ponçage de quelqu'un. Parfois on voit même la forme de la réparation au mastic fantômer à travers, un contour comme une carte sous le vernis. Le client n'a pas les mots pour ça, mais il le voit, et maintenant vous vous expliquez.",
+     "Ces lignes sont des marques de ponçage qui ont toujours été là — enterrées sous l'apprêt et la peinture, puis elles sont revenues. Comprendre pourquoi elles reviennent est tout l'enjeu, parce qu'une fois que vous comprenez le mécanisme, vous arrêtez de blâmer la peinture et vous commencez à corriger le processus qui les crée."
+    ]
+   },
+   {
+    "h": "Pourquoi les rayures reviennent : le mécanisme",
+    "paras": [
+     "Une rayure est une rainure. Poncer du mastic avec un grain grossier — disons P80 ou P120 — creuse des rainures dans la surface, et chaque grain plus fin qui suit a un seul travail : remplacer ces rainures par des rainures moins profondes, jusqu'à ce qu'elles soient trop fines pour l'œil et trop peu profondes pour compter. Des marques qui transparaissent signifient que cette chaîne a été rompue quelque part. Cela arrive de quatre façons :",
+     "1. **La rayure a été enterrée, pas enlevée.** L'apprêt garnissant pisté sur des rayures trop grossières coule dans les rainures et semble lisse à l'état humide. Puis il durcit et se rétracte — tous les produits 2K se rétractent en se réticulant et en perdant leur solvant — en descendant dans les rainures, les reproduisant fidèlement à la surface. Vous avez poncé l'apprêt à plat, mais la planéité était temporaire.",
+     "2. **Le solvant fait gonfler les bords des rayures.** Les solvants de la base ramollissent le produit au fond et sur les bords d'une rayure enterrée. Les bords gonflent, la rayure s'ouvre effectivement, et quand le solvant part elle se repose en forme de rainure. C'est pourquoi les marques apparaissent souvent seulement après le passage de la couleur, sur un élément qui semblait parfait en apprêt.",
+     "3. **Le mastic se rétracte dans ses propres rayures.** Le mastic polyester continue de se rétracter lentement pendant des heures après avoir semblé dur. Finissez-le trop tôt, apprêtez-le trop tôt, ou finissez-le trop grossier, et le mastic descend dans ses propres rainures de ponçage en se tassant — emportant tout ce qui est au-dessus avec lui.",
+     "4. **Vous avez poncé à travers.** Sur une arête ou un point haut, l'apprêt est poncé jusqu'au mastic, ou le mastic jusqu'au métal. La couche exposée boit le solvant différemment, la frontière gonfle inégalement, et le contour de la réparation apparaît — la « carte » sous la peinture.",
+     "Remarquez ce que les quatre ont en commun : le problème est créé des heures avant que la couleur soit pistée, et aucune technique de pistolet ne le corrige."
+    ]
+   },
+   {
+    "h": "L'échelle des grains : chaque étape, aucun saut",
+    "paras": [
+     "L'échelle existe parce que chaque grain ne peut enlever que les rayures du grain environ un pas plus grossier. Sautez une étape et le papier fin polit le haut des rainures profondes sans jamais atteindre leur fond — la surface semble poncée, et les rainures sont toujours là.",
+     "**Étape mastic.** Formez au P80–P120. Puis affinez au P180, puis au P240. N'apprêtez jamais sur un mastic fini plus grossier que P240 ; les rayures de P180 sous l'apprêt sont la cause unique la plus fréquente du retour des marques. Sur les grandes surfaces planes, utilisez une longue cale et des coups croisés — une ponceuse orbitale seule laisse son propre motif d'arcs qui adore réapparaître.",
+     "**Étape apprêt garnissant.** L'apprêt a besoin d'assez d'épaisseur de film pour remplir les rayures de P240 — de vraies couches, généralement 2–3, pas un voile. Puis il doit durcir complètement avant que vous le touchiez avec du papier : à 20 °C, c'est typiquement 3–4 heures de séchage à l'air, ou suivez le programme d'étuvage/IR du produit. Poncer un apprêt non durci est un piège : il se ponce magnifiquement à plat parce qu'il est encore mou, puis il finit de se rétracter après que vous avez peint, et emporte votre surface plate dans chaque rayure avec lui.",
+     "**Préparation finale.** Calez l'apprêt durci au P320–P400 à sec, puis finissez au P500 à sec (ou P600–P800 à l'eau) sous la base. Les couleurs unies pardonnent le P400 à sec ; les métallisés et les nacres, non — sous un métallisé, arrêtez-vous au P500 à sec ou au P800 à l'eau, parce que les paillettes se posent dans les rayures et les dessinent à la lumière. Ce qui appartient sous la base est un champ uniforme de rayures fines et régulières — rien de plus grossier nulle part, y compris les endroits que vous avez « juste retouchés vite fait » avec un morceau de papier grossier.",
+     "**Entre chaque étape, nettoyez.** Soufflez et essuyez avant de passer plus fin. Un grain de P80 emporté sous votre papier P240 creuse une rainure profonde aléatoire sur tout l'élément — la fameuse rayure errante qui apparaît de nulle part. Changez souvent l'eau du ponçage à l'eau pour la même raison."
+    ]
+   },
+   {
+    "h": "Guide de ponçage : arrêtez de deviner",
+    "paras": [
+     "Vos yeux vous mentent sous la lumière de cabine, surtout sur un apprêt gris, qui cache tout. Un guide de ponçage — un léger voile de poudre sèche ou un voile de spray noir bon marché — se dépose dans chaque rayure et chaque point bas. Poncez à la cale : là où le guide disparaît, la surface est de niveau ; là où il reste, une rainure retient encore une rayure. Continuez de poncer jusqu'à ce qu'il ait disparu partout — pas presque disparu, disparu. Cette étape de dix secondes remplace tous les plissements d'yeux et les espoirs.",
+     "Le toucher est le second contrôle. Passez une paume nue à plat sur la zone, lentement — une paume lit les crêtes et les marches bien mieux que les yeux ne lisent un apprêt gris. Le vieux truc du gant marche aussi : un gant en coton fin ou un sac plastique sur votre main enlève la friction de la peau et fait ressortir chaque ondulation et chaque bord de rayure. Si votre main le trouve, les yeux du client le trouveront au soleil."
+    ]
+   },
+   {
+    "h": "Diagnostiquer : étape mastic ou étape préparation ?",
+    "paras": [
+     "Quand les marques reviennent, lisez-les d'abord :",
+     "- **De longues lignes droites et directionnelles sur toute la réparation, visibles aussi dans l'apprêt** — des rayures grossières de mastic (P80/P120) qui n'ont jamais été affinées. Étape mastic.",
+     "- **De fines lignes apparues seulement après la couleur ou le vernis, suivant votre motif de ponçage final** — préparation finale trop grossière pour la couleur, ou apprêt poncé avant d'avoir durci et rétracté ensuite. Étape préparation.",
+     "- **Le contour de la réparation elle-même, un anneau ou un bord de carte** — ponçage à travers au bord en plume, ou rétraction du mastic qui tire tout le patch vers le bas. Regardez le bord, pas le milieu.",
+     "- **Une seule ligne profonde aléatoire parmi des fines** — un grain emporté ou un bord de papier déchiré. Un problème de ménage, pas un problème de système.",
+     "Le diagnostic décide de la correction."
+    ]
+   },
+   {
+    "h": "La correction : ré-apprêter et caler, ou décaper",
+    "paras": [
+     "Si les marques sont dans la structure apprêt/mastic — la plupart des cas — il n'y a pas de raccourci : laissez la peinture durcir complètement, poncez la zone à plat au P320–P400 à la cale jusqu'à ce que les marques aient vraiment disparu (guide de ponçage à nouveau — vérifiez, n'espérez pas), réappliquez l'apprêt garnissant avec une épaisseur correcte, laissez-le durcir complètement cette fois, et remontez l'échelle correctement. Plus de couleur sur des marques visibles ne les cache jamais ; chaque nouvelle couche de solvant les rouvre.",
+     "Si la même zone est revenue deux fois, ou si le contour vient d'une rétraction profonde du mastic, décapez la réparation jusqu'à une couche saine et reconstruisez-la — mastic, temps de durcissement, échelle, apprêt, temps de durcissement. Un second échec sur le même élément coûte plus cher que le décapage ne coûtera jamais.",
+     "Si les marques sont seulement dans le vernis — très fines, venant du polissage final ou d'un égrainage trop grossier — c'est le seul cas que vous pouvez corriger en surface : ponçage à l'eau au P2000 et repolissage. Mais soyez honnête sur la couche que vous regardez avant de choisir l'option facile."
+    ]
+   },
+   {
+    "h": "Prévention : la discipline qui ne coûte rien",
+    "paras": [
+     "Tout ce qui précède se réduit à quatre habitudes. Ne sautez jamais une étape de grain, quelle que soit l'heure tardive du travail — l'étape que vous sautez est la rayure qui revient. Donnez au mastic et à l'apprêt leur temps de durcissement complet avant de poncer ; « sec au toucher » n'est pas durci. Guidez chaque étape d'apprêt et faites confiance à votre paume plutôt qu'à vos yeux. Et gardez les étapes propres — papier frais, eau propre, éléments essuyés. Rien de tout cela ne coûte d'argent. Cela ne coûte que la patience que vous alliez de toute façon dépenser dans la retouche."
+    ]
+   }
+  ],
   "slug": "sanding-marks",
-  "title": "Traces de ponçage : des rayures qui n'apparaissent qu'APRÈS le vernis",
-  "points": [
-   "L'apprêt se rétracte dans les rayures",
-   "Progressez dans les grains — ne sautez jamais d'étape",
-   "Le guide de ponçage montre ce que les yeux ratent"
-  ],
-  "paras": [
-   "La pièce était parfaite quand elle est sortie de votre cabine. Sous les lampes de la station-service, des rayures apparaissent que personne n'a poncées là. D'où viennent-elles ?",
-   "Les traces de ponçage qui transparaissent dans la finition sont généralement dues au retrait de l'apprêt : l'apprêt garnissant remplit la rayure, puis se rétracte dedans en durcissant, imprimant la rayure à travers chaque couche au-dessus. Le plus cruel : vous ne le voyez qu'après le vernis, quand la preuve a été enterrée des heures plus tôt.",
-   "Prévention :\n1. Progressez correctement dans les grains — passer directement du 240 au papier fin laisse des vallées profondes que le papier fin ne peut pas enlever. Chaque étape doit effacer les rayures de l'étape précédente.\n2. Laissez l'apprêt durcir complètement avant le ponçage final — poncer un apprêt encore en retrait, c'est dessiner la carte des futures rayures.\n3. Utilisez un guide de ponçage — un voile de couleur contrastée montre chaque rayure restante et chaque point bas avant que la peinture cache la preuve.",
-   "Un apprêt garnissant à fort pouvoir remplissant qui se rétracte peu, c'est la moitié de la bataille — le nôtre est conçu exactement pour cela, avec les programmes de ponçage complets sur la TDS.",
-   "Quelle est votre séquence de grains avant l'apprêt ?"
-  ]
+  "title": "Marques de ponçage qui transparaissent : pourquoi les rayures reviennent après la peinture, et comment les arrêter"
  },
  {
+  "points": [
+   "Égalez d'abord la couleur, pistez ensuite : la plaquette d'essai doit être complètement sèche et vernie, puis contrôlée sous trois angles à la lumière du jour",
+   "Plus vous allez vers l'extérieur, plus c'est fin, sec et rapide : étalez la différence sur 20–30 cm et laissez-la se dissoudre",
+   "Vernissez tout l'élément neuf fois sur dix ; un raccord de vernis n'est que pour les petites réparations contre la montre"
+  ],
+  "sections": [
+   {
+    "h": "Le moment que vous redoutez",
+    "paras": [
+     "Cela se passe généralement comme ça : une voiture, une porte ou une aile à réparer. La couleur semble bonne toute seule, mais garez la voiture à côté du reste d'elle-même et il y a un léger anneau entre la zone réparée et la peinture d'origine. Le client ne sait pas ce qu'est un raccord fondu, mais ses yeux trouveront ce bord tout seuls — il fait le tour de la voiture à la récupération, passe un doigt sur l'élément que vous avez réparé, fronce les sourcils, et tout votre travail est gâché. Vous partez pour une repeinture complète en retouche. Le raccord fondu est le savoir-faire qui vous protège de ce moment.",
+     "D'abord, comprenez le principe, pour savoir contre quoi chaque étape vous défend. Ce bord n'est pas une ligne ; c'est l'endroit où les différences apparaissent toutes en même temps. Entre la peinture neuve et l'ancienne, la couleur est un peu à côté, les paillettes métalliques sont un peu plus grossières ou plus fines, la nacre scintille un peu différemment, l'épaisseur du film est un peu plus forte ou plus faible, la peau d'orange est un peu plus grosse ou plus petite — si l'une de ces choses change brusquement à la frontière, l'œil le capte. Les vieilles voitures sont encore plus dures : la peinture d'origine a passé trois à cinq ans au soleil et la couleur a dérivé, tandis que la peinture que vous avez mélangée depuis le code d'usine est la couleur qu'avait la voiture le jour où elle a quitté l'usine. Elles n'ont jamais été la même couleur dès le départ. Donc toute l'idée du raccord fondu tient en une phrase : n'essayez pas de correspondre parfaitement en un point précis — étalez chaque différence sur 20 à 30 centimètres et laissez-la se dissoudre progressivement, pour que chaque pas de changement soit plus petit que ce que l'œil peut résoudre. Alors le bord n'existe pas."
+    ]
+   },
+   {
+    "h": "Première porte : si la couleur est fausse, tout ce qui suit est perdu",
+    "paras": [
+     "Beaucoup de peintres se sont brûlés ici : la formule était bonne, le pistolage était bon, mais reculez devant la voiture finie et ce sont toujours deux couleurs — parce que l'égalisation de la couleur a été précipitée.",
+     "Vous devez pister une plaquette d'essai. Agiter un échantillon de couleur ne constitue pas une égalisation. Pistez la peinture mélangée sur une plaquette d'essai, laissez-la s'évaporer, posez une couche de vernis par-dessus, et attendez qu'elle soit complètement sèche. Une peinture humide paraît plus profonde et plus riche ; ce n'est qu'après séchage et vernissage que la couleur se pose dans son état final. Comparez avec une plaquette humide, ou une plaquette sans vernis, et vous vous tromperez presque à tous les coups.",
+     "Contrôlez la couleur sous deux lumières. Emmenez-la d'abord à la lumière du jour (ou à la lumière naturelle à la porte de l'atelier), puis regardez à nouveau sous les lumières de la cabine. Certaines couleurs tiennent parfaitement sous la lumière de cabine et s'effondrent au soleil — c'est le métamérisme : la peinture d'origine et la vôtre sont construites à partir de combinaisons de pigments différentes, donc quand le spectre lumineux change, la différence apparaît. Les voitures sont livrées à la lumière du jour, donc la lumière du jour a le dernier mot ; la lumière de cabine n'est qu'une référence.",
+     "Les métallisés et les nacres doivent être contrôlés sous trois angles. De face, c'est la couleur de face ; à 45°, vous voyez la teinte latérale (le flop) ; presque à plat contre l'élément, c'est l'angle rasant. La plainte la plus fréquente sur les nacres est « ça correspond de face, mais la zone réparée semble foncée ou jaune de côté » — c'est un mauvais ratio de nacre ou une mauvaise granulométrie de nacre, pas votre pistolage. Si la plaquette montre une mauvaise teinte latérale, retournez ajuster la formule honnêtement : une teinte latérale qui part vers le profond ou le jaune signifie généralement trop de nacre, ou une granulométrie trop grossière ; une teinte latérale qui semble pâle et délavée signifie pas assez de nacre, ou un métallisé trop fin. N'essayez pas de sauver une erreur de formule avec la technique de pistolage — la technique peut affiner, elle ne peut pas corriger une mauvaise direction.",
+     "Avec les vieilles voitures, apprenez à rencontrer la voiture là où elle est. Si la peinture d'origine est très décolorée, ne vous accrochez pas à la formule du code — teintez votre peinture vers l'état décoloré. Vous égalez la voiture telle qu'elle paraît aujourd'hui, pas telle qu'elle paraissait en quittant l'usine. Pistez deux plaquettes d'essai de plus s'il le faut ; c'est bien moins cher que de le regretter une fois la peinture sur la voiture."
+    ]
+   },
+   {
+    "h": "Deuxième porte : la préparation décide de la durée de vie du raccord",
+    "paras": [
+     "Le problème d'après-vente le plus fréquent dans une zone de raccord n'est pas un bord visible — c'est le bord qui se soulève et pèle quelques mois plus tard. Les causes sont toutes dans la préparation.",
+     "Amenez le mastic en plume au P400 à P500 jusqu'à ce qu'il n'y ait plus aucune marche. Si le bord du mastic a une marche, rien de ce que vous pistez ne la cachera, et après que la peinture sèche et se rétracte, la marche se verra encore plus.",
+     "La zone de raccord (au moins 20–30 cm à l'extérieur de la réparation) doit être complètement dépolie. Utilisez du papier à l'eau P800–P1000, ou un tampon abrasif gris avec de la pâte à dépoli, et enlevez chaque trace de brillant du vernis dans cette zone jusqu'à obtenir un mat régulier. Votre couleur de raccord se pose sur cette zone ; si elle n'est pas dépolie, la couleur flotte sur une surface brillante, et après quelques lavages et polissages le bord commence à se soulever.",
+     "Les arêtes, les joints d'éléments et les lignes de carrosserie que le papier ne peut pas atteindre — travaillez-les petit à petit avec le tampon abrasif. Le pelage commence toujours dans les coins que personne ne s'est donné la peine de préparer.",
+     "Dégraissez avec deux chiffons. Essuyez avec un chiffon humidifié de dégraissant, et pendant qu'il est encore humide, retirez-le avec un second chiffon sec — essuyer sans retirer ne fait qu'étaler la contamination uniformément. Après l'essuyage, attendez que le solvant s'évapore complètement (au moins 5 minutes, plus longtemps par temps froid) avant d'essuyer à la tamponneuse et de pister. Sautez cette étape pour gagner du temps et vous aurez quelques yeux de poisson dans la zone de raccord, et la retouche vous coûtera dix fois le temps économisé."
+    ]
+   },
+   {
+    "h": "Troisième porte : le masquage — c'est de là que viennent les bords",
+    "paras": [
+     "Beaucoup de « bords de raccord » ne sont pas un problème de couleur du tout ; ils sont imprimés dans la peinture par le bord dur du papier de masquage.",
+     "Le long du bord extérieur de la zone de raccord, masquez toujours en retour : roulez le bord du papier de masquage vers l'extérieur et fixez le rouleau au ruban, pour que le brouillard de pistolage dérive sur un bord mou et s'amincisse naturellement. Collez le bord du papier à plat et droit, et la peinture s'accumule contre lui — décollez le papier et voilà votre ligne, quel que soit celui qui a pisté.",
+     "Les joints d'éléments et les coutures des éléments voisins : bouchez-les d'abord avec du ruban mousse ou scellez-les au ruban adhésif. Le brouillard qui entre dans un joint sèche en un bord rugueux que vous ne pouvez pas essuyer, et le client le sent la première fois qu'il passe la main sur la voiture et sait que l'élément a été touché.",
+     "Masquez plus large que ce que vous pensez nécessaire. Le brouillard voyage plus loin que vous l'imaginez, et la poussière de pistolage sèche posée sur l'élément voisin ne peut être sauvée que par le polissage — un travail lent et coûteux."
+    ]
+   },
+   {
+    "h": "Quatrième porte : le pistolage — le cœur du métier",
+    "paras": [
+     "Réglez d'abord le pistolet correctement. Si vous ratez cela, aucune technique ne vous sauvera.",
+     "Taille de buse : 1,3–1,4 pour la base. Ouvrez l'éventail à fond, puis reculez-le légèrement. Faites un essai de pistolage sur papier d'abord : l'éventail doit être un ovale régulier, pas lourd aux extrémités et pas creux au milieu. Surveillez le manomètre au pistolet : pour une base HVLP, environ 2,0 bar est la pression des passages normaux ; pour les passages de raccord, descendez à 1,5–1,8 bar. Une pression trop élevée et la peinture arrive sèche, donnant un bord grossier et rugueux ; une pression trop basse et le métallisé ne se pose pas correctement et la couleur devient foncée. Choisissez votre diluant selon la température : lent par temps chaud d'été, standard ou rapide en hiver. La zone de raccord craint une chose par-dessus tout — une peinture qui sèche à l'instant où elle atterrit. Un bord pisté à sec est poudreux, et il paraîtra grossier quel que soit le vernis que vous mettez dessus. Allez plutôt un cran plus lent dans l'ensemble et donnez au raccord le temps de s'étaler et de fondre. Gardez la viscosité autour de 16–18 secondes à la coupe Ford n°4 (pour la base) : trop épaisse et elle ne s'atomisera ni ne s'étalera ; trop fine et le pouvoir couvrant souffre, il vous faut plus de couches, et le bord devient plus dur à contrôler.",
+     "La séquence de pistolage et la technique :",
+     "1. Le premier passage ne couvre que la zone de réparation. Pression normale, distance normale (15–20 cm). Couvrez juste les marques de mastic et construisez la couleur — ne partez pas vers l'extérieur. Ce passage concerne le pouvoir couvrant, pas le raccord.",
+     "2. Le deuxième passage commence à s'étendre vers l'extérieur. Étendez de 5–8 cm au-delà du premier, baissez la pression, déplacez le pistolet un peu plus vite, et la partie critique est la façon dont vous terminez le passage : ne vous arrêtez jamais net au bord. Roulez votre poignet et écartez le pistolet en balançant, en ouvrant le jet en angle pour que la peinture s'estompe comme une brume — le bord s'estompe, il ne s'arrête pas. Chaque arrêt net est une ligne.",
+     "3. Le troisième passage s'étend encore de 5–8 cm, plus fin, plus rapide, plus léger encore. Laissez un temps d'évaporation correct entre les passages : touchez légèrement la surface du dos d'un doigt — si elle file et semble collante mais qu'aucune peinture ne se transfère, vous pouvez repartir. C'est généralement 5–10 minutes, plus longtemps par temps froid ou avec un diluant lent. Pistez le passage suivant sur un bord humide et le solvant se retrouve emprisonné entre les couches ; des semaines plus tard, la zone de raccord devient voilée et perd son brillant, et le client revient après quelques lavages.",
+     "4. Les métallisés et les nacres ont besoin d'un dernier passage de « dépoussiérage » à eux seuls : reculez le pistolet à 25–30 cm, remontez légèrement la pression, et déposez une brume fine et régulière pour que les particules métalliques se tiennent naturellement et s'arrangent régulièrement. Ne pistez jamais ce passage mouillé — mouillées, les particules basculent et s'agglutinent, et le bord devient foncé et grossier ; c'est la façon classique dont un raccord métallisé meurt. Si l'effet nacré manque d'éclat, c'est aussi dans ce passage que vous le corrigez — ne retournez pas ajouter d'autres couches pleines en le tassant.",
+     "Gardez un rythme dans votre tête pendant tout le travail : plus vous allez vers l'extérieur, plus c'est fin, plus c'est sec, plus c'est rapide. Vous peignez un dégradé, vous ne recouvrez pas un mur."
+    ]
+   },
+   {
+    "h": "Cinquième porte : finir le vernis — deux façons de vivre",
+    "paras": [
+     "Vernissez tout l'élément — choisissez cela neuf fois sur dix. À moins d'être complètement sûr de vous, ne fondez pas le vernis au milieu d'un élément. Pistez tout l'élément et la texture et le brillant sont réguliers partout ; une fois durci et poli, c'est sans couture, et c'est le taux de retouche le plus bas de tout ce que vous pouvez faire. La couche de vernis supplémentaire coûte bien moins cher qu'une journée complète de retouche.",
+     "Un raccord de vernis n'est que pour les petites réparations contre la montre. Pistez le vernis jusqu'à la zone de raccord et laissez délibérément le bord fin et effilé ; pendant que le vernis est encore humide, pistez du diluant de raccord (diluant de fondu) sur le bord pour que le nouveau vernis fonde et coule dans l'ancienne surface. Trois choses à surveiller : mieux vaut moins de diluant de raccord que plus — trop en met lave le bord et le rend blanc ; ne le faites pas en dessous de 15 °C ou par forte humidité, le risque de blushing et de perte de brillant est élevé ; et laissez-le au moins une nuit avant de polir. Le lendemain, poncez légèrement la ligne de raccord au P2000, puis polissez toute la zone pour enlever la dernière trace de marche.",
+     "Le moment du polissage compte aussi. Trop tôt et le film se rétracte encore — il semble brillant quand vous le polissez, et des jours plus tard la peau d'orange refait surface. Trop tard (au-delà d'une semaine) et la peinture est si dure que le polissage est une lutte et que vous risquez de polir à travers une arête. En général, 24–48 heures est la meilleure fenêtre de travail."
+    ]
+   },
+   {
+    "h": "Sixième porte : l'inspection — par les yeux du client",
+    "paras": [
+     "Ne déclarez pas le travail terminé dans la cabine. Poussez la voiture à la lumière du jour : regardez-la de face, puis à 45°, puis accroupissez-vous et visez le long de l'élément — c'est exactement comme ça que le client regardera sa voiture, et en lumière rasante, les différences de teinte latérale et de texture n'ont nulle part où se cacher. Passez votre paume lentement sur la zone de raccord : elle doit être plate. Si vous pouvez sentir une marche, la plume du mastic ou le polissage n'était pas fini. Tout ce que vous ne pouvez pas voir sous la lumière de cabine mais qui se montre à la lumière du jour est presque toujours un problème de teinte latérale (nacre/métallisé), et une couche de plus ne le corrigera pas — vous devez retourner ré-égaler la couleur. Ne remettez pas la voiture sur un espoir ; le client reviendra dès le premier jour ensoleillé."
+    ]
+   },
+   {
+    "h": "Enfin : quand ne pas faire de raccord du tout",
+    "paras": [
+     "Votre gagne-pain dépend de votre réputation, alors dites les choses dures d'avance : si les éléments voisins ont déjà changé de couleur eux-mêmes, si la voiture a déjà été repeinte dans une autre couleur, si une nacre trois couches est endommagée sur une grande surface, ou si la peinture d'origine est devenue farineuse — un raccord dans ces cas n'est jamais qu'un compromis. Pister tout l'élément, ou inclure l'élément voisin aussi, le fait correctement en une fois. Dire la partie laide d'abord, c'est du professionnalisme ; être rappelé après la livraison est ce qui détruit un nom."
+    ]
+   }
+  ],
   "slug": "blending",
-  "title": "Le raccord noyé : cachez la réparation dans la pièce, pas à son bord",
-  "points": [
-   "Ne stoppez jamais la couleur sur un bord net",
-   "Fondez en réduisant la pression",
-   "Fondez le bord avec le blender"
-  ],
-  "paras": [
-   "La couleur est juste à 95% — mais votre œil accroche sans cesse le bord où la réparation s'arrête. Comment faire disparaître ce bord ?",
-   "Quand la nouvelle couleur ne peut pas correspondre parfaitement bord à bord (et sur les voitures plus anciennes, c'est rarement possible), c'est le bord qui trahit la réparation. Le raccord noyé étale la différence si progressivement que l'œil renonce à la chercher.",
-   "La méthode :\n1. Gardez la couleur petite — pulvérisez seulement la zone de réparation, puis étendez chaque couche suivante un peu plus loin, en baissant la pression et en éloignant le pistolet en arc au bord, pour que la peinture se pose en fondu, pas en ligne.\n2. Vernissez la pièce entière — n'essayez jamais de raccorder un vernis au milieu d'une pièce sans plan ; un vernis sur toute la pièce garde la texture et le brillant uniformes.\n3. Utilisez un solvant de raccord sur le bord de la couleur si nécessaire — il fond le bord du fondu dans l'ancienne peinture, pour que le polissage ne révèle pas de halo.",
-   "Le raccord noyé est un savoir-faire ; le bon comportement de la base aide. Nos bases sont formulées pour un fondu en douceur, et la formation des distributeurs couvre la méthode complète — pour que la réparation disparaisse dans la pièce.",
-   "Vous faites des raccords noyés, ou vous pulvérisez tout le côté ?"
-  ]
+  "title": "Raccord fondu : comment faire vraiment disparaître un bord de réparation"
  },
  {
-  "slug": "dust-and-polishing",
-  "title": "Poussière et polissage : les grains de poussière arrivent — les enlever, c'est le métier",
   "points": [
-   "Laissez le vernis durcir avant d'y toucher",
-   "Éliminez les grains au 1500–2000 sur une cale",
-   "Un polissage en deux étapes ramène le brillant"
+   "La plupart de la poussière dans votre peinture était déjà dans la cabine, sur la voiture, ou sur vous — elle tombe rarement du ciel",
+   "Un grain dans la base et un grain dans le vernis sont deux problèmes différents avec deux corrections différentes",
+   "Le polissage est un ponçage contrôlé : petite zone, étapes fines, et ne vous appuyez jamais sur une arête"
   ],
-  "paras": [
-   "Le travail est fini, la voiture est propre — et le bout de votre doigt trouve un grain de poussière. Tout peintre connaît cette sensation.",
-   "Même la meilleure cabine laisse passer quelques grains de poussière. Un grain ne fait pas un mauvais travail — la façon dont vous l'enlevez fait la différence entre une correction invisible et un creux poncé dans le brillant. Le métier :",
-   "1. Attendez le durcissement complet — éliminer un grain sur un vernis encore mou déchire le film et laisse un cratère bien pire que le grain. Vérifiez le temps de durcissement de la TDS pour votre température.\n2. Éliminez à plat — grain 1500–2000 sur une petite cale dure, avec de l'eau et une goutte de savon. Les doigts creusent ; une cale garde la surface plane, pour ne pas poncer un creux dans le brillant.\n3. Polissez en deux étapes — une pâte à polir de coupe pour effacer le voile de ponçage, puis un polish de finition pour ramener le brillant complet. Travaillez par petites zones et contrôlez sous une lumière forte, pas sous les lampes flatteuses de la cabine.",
-   "Le but : que la pièce ait l'air intacte, parce que la réparation est restée plus petite qu'une pièce de monnaie.",
-   "Combien de temps laissez-vous le vernis durcir avant d'éliminer les grains ?"
-  ]
+  "sections": [
+   {
+    "h": "Le grain qui ruine un élément parfait",
+    "paras": [
+     "La peinture s'est posée magnifiquement. Couleur régulière, vernis comme du verre. Puis la lumière le capte : un minuscule grain en relief, juste au milieu de la porte, avec votre nom dessus. Un grain de poussière ne fait pas que mal paraître — il dit au client exactement où commencer à chercher les autres. Et le polissage, la chose censée sauver l'élément, a détruit plus de belles peintures sur les arêtes que la poussière ne l'a jamais fait. Les deux problèmes se gagnent ou se perdent sur la discipline : d'où vient réellement la poussière, quoi en faire à chaque étape, et comment égrener et polir sans créer un plus gros travail."
+    ]
+   },
+   {
+    "h": "D'où vient réellement la poussière",
+    "paras": [
+     "Les peintres blâment « l'air », mais si vous retracez les grains, ils viennent presque toujours de cinq endroits que vous contrôlez :",
+     "1. **La cabine elle-même.** Des filtres d'admission chargés ou déchirés arrêtent de filtrer et commencent à se délester ; un sol et des murs sales retiennent une poussière que le flux d'air ramasse dès que vous commencez à pister. Une cabine qui n'est jamais lavée est un réservoir de poussière avec un ventilateur attaché.",
+     "2. **La voiture.** Passages de roue, joints d'éléments, fermetures de porte, dessous d'un capot — la poussière se cache dans chaque recoin et votre soufflette soit l'enlève avant le masquage, soit la livre dans votre peinture humide pendant le pistolage. La poussière arrive aussi sur les pneus et sur le papier de masquage lui-même.",
+     "3. **Vous.** Les vêtements de ville sont une usine à fibres. Une combinaison de pistolage antistatique correcte, une capuche et des gants ne sont pas une coquetterie d'uniforme — le peintre se penche sur chaque élément, et tout ce que sa manche déleste atterrit dans le vernis.",
+     "4. **Le mauvais usage du chiffon d'essuyage.** Un chiffon d'essuyage traîné fort sur un élément laisse des résidus collants qui deviennent des grains. Pire est le chiffon sec et usé que l'on secoue au-dessus de la voiture, ou le chiffon utilisé sur du mastic nu puis sur la surface finale, emportant des grains abrasifs avec lui.",
+     "5. **Le tuyau d'air.** Il traîne sur le sol, ramasse tout, puis fouette le bord de l'élément pendant que vous travaillez. Un tuyau qui a été sur le sol est une corde sale que vous tirez sur de la peinture humide."
+    ]
+   },
+   {
+    "h": "Réduire la poussière avant qu'elle atterrisse",
+    "paras": [
+     "La prévention est une routine, pas un événement. Gardez la cabine sur un programme : filtres changés aux heures, pas à l'apparence ; sol arrosé ou serpillière passée et murs soufflés régulièrement ; rien stocké dans la cabine qui n'appartient pas au travail. Préparez la voiture comme si la poussière était déjà coupable : soufflez chaque joint, passage et fermeture à la soufflette *avant* le masquage, lavez et dégraissez, puis soufflez à nouveau après le masquage, parce que le masquage lui-même dérange la poussière. Gardez les portes de la cabine fermées et laissez la cabine tourner et se poser quelques minutes avant que la voiture entre et avant de commencer.",
+     "Essuyez à la tamponneuse aux bons moments, avec le bon toucher. Essuyez la surface légèrement — chiffon ouvert complètement, effleurant à peine l'élément, sans pression — après le soufflage et avant la première couche, et entre les couches seulement quand l'évaporation est complètement sèche et que le produit le permet. N'essuyez jamais une couche humide ou collante : vous traînerez la surface et planterez des fibres. N'essuyez jamais du mastic nu ou de la poussière d'apprêt avec le même chiffon que vous utiliserez avant la couleur. Et changez le chiffon quand il cesse de sembler légèrement collant — un chiffon mort ne fait que déplacer la poussière.",
+     "Enfilez la combinaison avant de mélanger, pas après. Discipline du tuyau : gardez-le hors de l'élément, alimentez-le par-dessus votre épaule ou par le haut quand vous pouvez, et ne le laissez jamais claquer un bord humide."
+    ]
+   },
+   {
+    "h": "Un grain dans la base n'est pas un grain dans le vernis",
+    "paras": [
+     "**Dans la base :** si un grain atterrit dans la couleur, n'essayez pas de le retirer avec un ongle ou une lame pendant qu'il est humide — vous laisserez un cratère et une marque dix fois plus gros que le grain. Laissez la couche s'évaporer complètement, puis poncez le grain à plat au P800–P1000 (à sec, sur une petite cale ou une lime à grains/pierre à poncer), soufflez, essuyez légèrement à la tamponneuse, et continuez avec votre couche suivante. L'étape couleur pardonne cela complètement parce que plus de couleur arrive.",
+     "**Dans le vernis :** un grain dans un vernis humide est laissé tranquille. Point final. Tout ce que vous touchez pendant que le vernis est humide devient une traînée, une coulure, ou une empreinte de doigt dans un film que vous ne pouvez pas réparer invisiblement. Le vernis s'égrène après durcissement — c'est à cela que sert l'étape suivante. La seule exception est un gros insecte ou une fibre posée sur la surface dans les premiers instants, soulevée droit vers le haut avec une pince fine ou une pointe d'aiguille sans traîner — et même cela est un jugement que vous regretterez la moitié du temps."
+    ]
+   },
+   {
+    "h": "Égrainage et polissage du vernis durci : la procédure complète",
+    "paras": [
+     "Travaillez seulement sur un vernis complètement durci — la fenêtre de 24–48 heures après étuvage ou séchage à l'air, quand le film est assez dur pour se poncer proprement mais pas encore dur comme la pierre. Puis :",
+     "1. **Isolez le grain.** Poncez à l'eau au P1500 sur une petite cale dure ou une cale d'égrainage dédiée, seulement sur le grain lui-même, avec de l'eau et une goutte de savon. Gardez la zone poncée de la taille d'une pièce de monnaie. Dès que vous commencez à poncer tout l'élément « par sécurité », vous avez transformé une correction de deux minutes en un travail de polissage d'élément complet avec un écart de peau d'orange.",
+     "2. **Affinez la rayure.** Enchaînez au P2000, puis au P3000 (disque ou feuille, humide), chaque étape légèrement plus large que la précédente, jusqu'à ce que la rayure de ponçage soit uniforme et fine. Passer du P1500 directement à la pâte à polir est la raison pour laquelle les éléments reviennent voilés : la pâte ne peut pas enlever une rayure de P1500, elle ne peut que l'arrondir et la cacher jusqu'au premier lavage.",
+     "3. **Pâte à polir.** Utilisez une pâte abrasive sur un tampon en mousse ferme ou en laine. Vitesse de machine modérée — environ 1 200–1 800 tr/min sur une rotative, ou les réglages du milieu sur une polisseuse orbitale. Laissez la pâte faire le travail : pression légère, passages lents, gardez le tampon à plat et en mouvement. Une forte pression et une vitesse élevée construisent de la chaleur, et la chaleur dans le vernis signifie voile, perçage, ou un élément qui gonfle et retombe terne.",
+     "4. **Respectez les arêtes absolument.** Ne passez jamais le tampon sur une arête, une ligne de style ou un coin d'élément sous puissance — le film y est le plus fin et le tampon y coupe le plus vite. Polissez *jusqu'aux* arêtes, protégez-les au ruban si l'élément le permet, et finissez les derniers centimètres à la main. Plus de peinture est percée au polissage sur les arêtes en cinq secondes d'inattention que dans une heure de travail sur élément plat.",
+     "5. **Affinez et finissez.** Enchaînez l'étape abrasive par un polish de finition fin sur un tampon souple pour enlever les marques propres de la pâte. Essuyez avec une microfibre propre et un nettoyant pour éléments pour enlever les huiles de polissage — les huiles remplissent les micro-rayures et vous mentent ; l'élément doit être jugé propre."
+    ]
+   },
+   {
+    "h": "Micro-rayures, hologrammes, et l'inspection finale",
+    "paras": [
+     "Les marques de lustrage et les hologrammes sont les rayures propres du polissage : des motifs circulaires venant d'un tampon rotatif, de résidus de pâte, ou d'un tampon sale. Ils se cachent sous la lumière de cabine et explosent sous la lumière du soleil et l'éclairage des stations-service — exactement là où le client les verra. La correction est l'étape de finition faite correctement : polish fin, tampon souple, tampons propres (un tampon chargé de vieille pâte est un outil à rayer), et pour les couleurs foncées un dernier passage à l'orbitale, parce que l'orbite aléatoire d'une orbitale ne laisse aucun motif directionnel pour capter la lumière.",
+     "Puis inspectez comme le client le fera. Pas sous les lumières de cabine — sortez la voiture à la lumière du jour. Regardez le long des éléments à angle bas, regardez de face, et contrôlez les reflets : un élément propre montre un reflet net et ininterrompu ; les hologrammes le brouillent, les micro-rayures le font rayonner en toile d'araignée sous un soleil direct. Faites le même contrôle en trois angles que vous utiliseriez pour la couleur. Le client se tiendra dans son allée demain matin, café à la main, soleil en angle, et regardera sa voiture avec des yeux frais. Tout ce que cette lumière lui montrerait, trouvez-le d'abord — tant que la correction est encore un tampon et cinq minutes, pas une repeinture et des excuses."
+    ]
+   }
+  ],
+  "slug": "dust-and-polishing",
+  "title": "Grains de poussière et polissage : d'où vient vraiment la saleté, et comment finir propre"
  }
 ]

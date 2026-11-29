@@ -1632,11 +1632,6 @@ onMounted(async () => {
           <h4>{{ t('contact') }}</h4>
           <p><span v-if="siteConfig.whatsapp">{{ t('whatsappLabel') }}<br />{{ siteConfig.whatsapp }}<br /></span><span v-if="siteConfig.email">{{ t('emailLabel') }}<br />{{ siteConfig.email }}</span></p>
         </div>
-        <div>
-          <h4>{{ t('note') }}</h4>
-          <p>{{ footerNoteText }}</p>
-          <p v-if="demoMode" class="demo-flag">{{ t('demoFlag') }}</p>
-        </div>
       </div>
       <p class="wrap copyright">{{ footerCopyrightText }}</p>
     </footer>
