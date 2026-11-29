@@ -10,6 +10,7 @@ import VideoCard from './components/VideoCard.vue'
 import { VIDEOS } from './data/videos.js'
 import { DOCS, DOC_PAGES, VIEW_BTN, DOC_LANGS } from './data/docs.js'
 import { MSG } from './data/message.js'
+import { ARTICLES, NEWS_STR } from './data/articles.js'
 import { fetchCategories, fetchKeywords, fetchProducts, fetchProductDetail, fetchBrands, demoBrands, fetchFormulaBrands, fetchFormulaModels, fetchFormulaSearch, fetchFormulaDetail, fetchCustomPage, submitRfq } from './api.js'
 import { siteConfig } from './siteConfig.js'
 import { LANGS, locale, setLocale, t, tx, localizedConfig, specKeyLabel } from './i18n.js'
@@ -70,6 +71,25 @@ async function submitMessage() {
 function resetMessage() {
   msgForm.value = { name: '', company: '', country: '', contact: '', message: '' }
   msgState.value = 'idle'
+}
+// News: TECH TALK article list + article detail (data/articles.js).
+const newsStr = computed(() => NEWS_STR[locale.value] || NEWS_STR.en)
+const articleSlug = ref('')
+const currentArticle = computed(() => ARTICLES.find((a) => a.slug === articleSlug.value) || null)
+const articleTitle = (a) => (locale.value === 'zh' ? a.titleZh : a.title)
+function openNews() {
+  view.value = 'news'
+  currentPageLabel.value = 'news'; trackView('news')
+  window.scrollTo({ top: 0 })
+  if (window.location.pathname !== '/news') history.pushState(null, '', '/news')
+}
+function openArticle(slug) {
+  articleSlug.value = slug
+  view.value = 'article'
+  currentPageLabel.value = 'news'; trackView('news')
+  window.scrollTo({ top: 0 })
+  const path = '/news/' + slug
+  if (window.location.pathname !== path) history.pushState(null, '', path)
 }
 const categories = ref([])
 const products = ref([])
@@ -215,6 +235,7 @@ async function onNav(item) {
     if (item.link === '#tds') { openDocs('tds'); return }
     if (item.link === '#sds') { openDocs('sds'); return }
     if (item.link === '#message') { openMessage(); return }
+    if (item.link === '#news') { openNews(); return }
     // The RFQ form is a modal now, not a page section: #rfq opens it
     // from whatever view the visitor is on.
     if (item.link === '#rfq') { openRfqModal(); return }
@@ -513,7 +534,7 @@ function openDocs(kind) {
 }
 async function goHome() {
   view.value = 'home'
-  if (['/videos', '/tds', '/sds', '/message'].includes(window.location.pathname)) history.pushState(null, '', '/')
+  if (['/videos', '/tds', '/sds', '/message', '/news'].includes(window.location.pathname) || window.location.pathname.startsWith('/news/')) history.pushState(null, '', '/')
   clearPageHash()
   // Landing on home must match what a refresh shows: clear any
   // catalogue filter (category / brand / search), restart paging and
@@ -905,6 +926,17 @@ onMounted(async () => {
     view.value = 'message'
     currentPageLabel.value = 'message'; trackView('message')
   }
+  const newsSlugFromPath = () => {
+    const m = window.location.pathname.replace(/\/+$/, '').match(/^\/news\/(.+)$/)
+    return m ? m[1] : ''
+  }
+  const onNewsPath = () => window.location.pathname.replace(/\/+$/, '') === '/news' || !!newsSlugFromPath()
+  if (onNewsPath()) {
+    const s = newsSlugFromPath()
+    if (s && ARTICLES.some((a) => a.slug === s)) { articleSlug.value = s; view.value = 'article' }
+    else view.value = 'news'
+    currentPageLabel.value = 'news'; trackView('news')
+  }
   await refreshCatalogue()
   if (!demoMode.value) initFx(siteConfig.baseCurrency, locale.value)
   window.addEventListener('popstate', () => {
@@ -924,6 +956,13 @@ onMounted(async () => {
       view.value = 'message'
       currentPageLabel.value = 'message'; trackView('message')
     } else if (!onMessagePath() && view.value === 'message') {
+      view.value = 'home'
+    } else if (onNewsPath() && view.value !== 'news' && view.value !== 'article') {
+      const s = newsSlugFromPath()
+      if (s && ARTICLES.some((a) => a.slug === s)) { articleSlug.value = s; view.value = 'article' }
+      else view.value = 'news'
+      currentPageLabel.value = 'news'; trackView('news')
+    } else if (!onNewsPath() && (view.value === 'news' || view.value === 'article')) {
       view.value = 'home'
     }
   })
@@ -1463,6 +1502,45 @@ onMounted(async () => {
           <p v-if="msgState === 'error'" class="rfq-error" role="alert">{{ msgStr.error }}</p>
           <button class="btn btn-primary btn-block" type="submit" :disabled="msgState === 'sending'">{{ msgState === 'sending' ? msgStr.sending : msgStr.submit }}</button>
         </form>
+      </div>
+    </main>
+
+    <main v-else-if="view === 'news'" class="wrap docs-page">
+      <button class="btn btn-ghost btn-sm" @click="goHome">{{ t('back') }}</button>
+      <h1 class="page-title">{{ newsStr.title }}</h1>
+      <p class="docs-sub">{{ newsStr.sub }}</p>
+      <div class="news-grid">
+        <article v-for="a in ARTICLES" :key="a.slug" class="news-card" @click="openArticle(a.slug)">
+          <img :src="a.cover" :alt="articleTitle(a)" loading="lazy" />
+          <div class="news-card-body">
+            <span class="news-tag">{{ newsStr.series }} #{{ a.n }}</span>
+            <h3>{{ articleTitle(a) }}</h3>
+            <span class="news-read">{{ newsStr.read }} →</span>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <main v-else-if="view === 'article' && currentArticle" class="wrap docs-page">
+      <button class="btn btn-ghost btn-sm" @click="openNews">← {{ newsStr.backList }}</button>
+      <h1 class="page-title article-title">{{ articleTitle(currentArticle) }}</h1>
+      <img class="article-cover" :src="currentArticle.cover" :alt="articleTitle(currentArticle)" />
+      <div class="article-points">
+        <h4>{{ newsStr.pointsTitle }}</h4>
+        <ul>
+          <li v-for="(p, i) in currentArticle.points" :key="i">{{ p }}</li>
+        </ul>
+      </div>
+      <div class="article-body">
+        <p v-for="(para, i) in currentArticle.paras" :key="i" :class="{ 'article-lead': i === 0 }">{{ para }}</p>
+      </div>
+      <div class="article-cta">
+        <h4>{{ newsStr.ctaTitle }}</h4>
+        <p>{{ newsStr.ctaText }}</p>
+        <div class="article-cta-btns">
+          <a class="btn btn-primary" href="https://wa.me/8619311621630" target="_blank" rel="noopener">{{ newsStr.waBtn }}</a>
+          <button class="btn btn-ghost" @click="openMessage">{{ newsStr.msgBtn }}</button>
+        </div>
       </div>
     </main>
 
