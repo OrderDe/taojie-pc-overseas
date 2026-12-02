@@ -136,6 +136,136 @@ const selected = ref(null)
 // Detail page renders as 面议 when the product is negotiable OR the
 // admin's global price switch (showPrices) is off.
 const selectedNegotiable = computed(() => showAsNegotiable(selected.value))
+// ---- Detail-page spec groups ----
+// The API's specs map carries far more than the old flat table showed
+// well: a free-form "Customization options" blob mixing duplicated
+// basics with the real application/construction/attention notes and
+// the OEM min-order lines, and a "Packaging and delivery" blob with
+// quantity-tiered lead times. buildSpecGroups() routes every key into
+// a display group, parses those two blobs into readable rows (never
+// dumps them raw), hides noise rows (MF / EINECS-style entries whose
+// value is just "NO", the tag field, empty values) and never shows a
+// "Free" sample line — samples are quoted on request (site rule).
+// Unknown keys fall through to the basic group, so any of the 428
+// products' spec combinations renders without blanks or errors.
+function specNormKey(k) {
+  return String(k ?? '').trim().toLowerCase().replace(/\s+/g, ' ').replace(/[:：]+$/, '').trim()
+}
+function specVal(v) {
+  if (v === null || v === undefined) return ''
+  if (typeof v === 'object') return String(tx(v) ?? '').trim()
+  return String(v).trim()
+}
+const SPEC_HIDDEN_KEYS = new Set(['mf', 'einecs no.', 'einecs no', 'tag'])
+const SPEC_NO_VALUES = new Set(['', 'no', 'n/a', 'na', 'none', '-', '—'])
+const SPEC_BASIC_ORDER = ['model number', 'brand name', 'brand', 'type', 'color', 'colour', 'size', 'weight', 'main raw material', 'state', 'shelf life', 'place of origin', 'origin']
+function parseCustomizationBlob(text) {
+  const out = { customs: [], appMethod: '', construction: '', attention: '', mixRatio: '', packing: '' }
+  for (const seg of String(text).split(';')) {
+    const s = seg.trim()
+    if (!s) continue
+    // "Customized logo (+ from /Min. order: 100 liters)" — test before
+    // the label:value split, its inner colon would corrupt the label.
+    if (/customi[sz]|graphic/i.test(s) && /min\.?\s*order/i.test(s)) {
+      const name = s.split('(')[0].trim()
+      const mo = s.match(/min\.?\s*order\s*:\s*([^)]+)\)?\s*$/i)
+      if (name) out.customs.push({ name, minOrder: mo ? mo[1].trim() : '' })
+      continue
+    }
+    const m = s.match(/^([^:]{2,40}):\s*(.+)$/)
+    if (!m) continue
+    const label = m[1].trim().toLowerCase().replace(/\s+/g, ' ')
+    const val = m[2].trim()
+    if (label === 'application method') out.appMethod = val
+    else if (label === 'construction methods' || label === 'construction method') out.construction = val
+    else if (label === 'attention') out.attention = val
+    else if (label === 'mixing ratio' || label === 'mix ratio') out.mixRatio = val
+    else if (label === 'packing' || label === 'packaging') out.packing = val
+    // Remaining segments duplicate top-level keys (Brand Name, Color,
+    // Type, …) — intentionally dropped, the originals render already.
+  }
+  return out
+}
+function parseLeadTimeTiers(text) {
+  // Tier lists use commas both as separators and as thousand marks
+  // ("501 - 1,000"), so protect digit-group commas before splitting.
+  const splitList = (s) => s.replace(/(\d),(\d{3})(?!\d)/g, '$1\u0001$2').split(',').map((x) => x.replace(/\u0001/g, ',').trim()).filter(Boolean)
+  let qty = null, lead = null
+  for (const seg of String(text).split(';')) {
+    const m = seg.trim().match(/^([^:]+):\s*(.+)$/)
+    if (!m) continue
+    const label = m[1].trim().toLowerCase()
+    if (label.startsWith('quantity')) qty = splitList(m[2])
+    else if (label.startsWith('lead time')) lead = splitList(m[2])
+  }
+  if (qty && lead && qty.length === lead.length && qty.length >= 2) {
+    return qty.map((q, i) => ({ qty: q, time: lead[i] }))
+  }
+  return null
+}
+function buildSpecGroups(specs) {
+  if (!specs || typeof specs !== 'object') return []
+  const basic = [], mixing = [], packing = [], custom = []
+  let ratio = '', ratioLabel = ''
+  const entries = Object.entries(specs)
+  const hasPackingKey = entries.some(([k]) => ['packing', 'packaging', 'standard packaging', 'package'].includes(specNormKey(k)))
+  const sortBasic = (rows) => rows.sort((a, b) => {
+    const ia = SPEC_BASIC_ORDER.indexOf(a.norm), ib = SPEC_BASIC_ORDER.indexOf(b.norm)
+    return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib) || a.seq - b.seq
+  })
+  entries.forEach(([rawKey, rawVal], seq) => {
+    const norm = specNormKey(rawKey)
+    const value = specVal(rawVal)
+    if (SPEC_HIDDEN_KEYS.has(norm)) return
+    if (SPEC_NO_VALUES.has(value.toLowerCase())) return
+    if (norm === 'customization options' || norm === 'customisation options') {
+      const p = parseCustomizationBlob(value)
+      for (const c of p.customs) custom.push({ label: tx(c.name), value: c.minOrder ? `Min. order: ${tx(c.minOrder)}` : '', seq })
+      if (p.appMethod) mixing.push({ label: specKeyLabel('Application Method'), value: tx(p.appMethod), seq })
+      if (p.construction) mixing.push({ label: specKeyLabel('Construction methods'), value: tx(p.construction), seq })
+      if (p.attention) mixing.push({ label: specKeyLabel('Attention'), value: tx(p.attention), seq })
+      if (p.mixRatio && !ratio) { ratio = tx(p.mixRatio); ratioLabel = specKeyLabel('Mixing ratio') }
+      if (p.packing && !hasPackingKey) packing.push({ label: specKeyLabel('Packing'), value: tx(p.packing), seq })
+      return
+    }
+    if (norm === 'packaging and delivery') {
+      const tiers = parseLeadTimeTiers(value)
+      if (tiers) {
+        const text = tiers.map(({ qty: q, time }) => `${q}: ${/^\d+$/.test(time) ? `${time} ${t('daysUnit')}` : tx(time)}`).join(' · ')
+        packing.push({ label: specKeyLabel('Lead time'), value: text, seq })
+      } else {
+        packing.push({ label: specKeyLabel(rawKey), value: tx(value), seq })
+      }
+      return
+    }
+    if (norm === 'mixing ratio' || norm === 'mix ratio' || norm === 'dilution ratio' || norm === 'dilution') {
+      if (!ratio) { ratio = tx(value); ratioLabel = specKeyLabel(rawKey) }
+      return
+    }
+    if (norm === 'packing' || norm === 'packaging' || norm === 'standard packaging' || norm === 'package' || norm === 'delivery time') {
+      packing.push({ label: specKeyLabel(rawKey), value: tx(value), seq })
+      return
+    }
+    if (norm === 'service') {
+      custom.push({ label: specKeyLabel(rawKey), value: tx(value.replace(/\\+/g, '/')), seq })
+      return
+    }
+    if (norm === 'sample') {
+      // Never render the raw value ("Free") — samples are on request.
+      basic.push({ label: specKeyLabel(rawKey), value: t('sampleOnRequest'), norm, seq })
+      return
+    }
+    basic.push({ label: specKeyLabel(rawKey), value: tx(value), norm, seq })
+  })
+  sortBasic(basic)
+  const groups = []
+  if (basic.length) groups.push({ id: 'basic', titleKey: 'specGroupBasic', rows: basic })
+  if (ratio || mixing.length) groups.push({ id: 'mixing', titleKey: 'specGroupMixing', ratio, ratioLabel, rows: mixing })
+  if (packing.length) groups.push({ id: 'packing', titleKey: 'specGroupPacking', rows: packing })
+  if (custom.length) groups.push({ id: 'custom', titleKey: 'specGroupCustom', rows: custom })
+  return groups
+}
+const specGroups = computed(() => buildSpecGroups(selected.value?.specs))
 const expandedCategoryIds = ref(new Set())
 const navigationCategories = computed(() => {
   const result = []
@@ -1220,10 +1350,21 @@ onMounted(async () => {
             <p>{{ t('tiersText', { moq: selected.moq, unit: tx(selected.unit), moq5: selected.moq * 5, moq20: selected.moq * 20 }) }}</p>
           </div>
 
-          <table v-if="selected.specs && Object.keys(selected.specs).length" class="spec-table">
-            <tr v-for="(v, k) in selected.specs" :key="k"><th>{{ specKeyLabel(k) }}</th><td>{{ tx(v) }}</td></tr>
-          </table>
+          <div v-if="specGroups.length" class="spec-groups">
+            <section v-for="g in specGroups" :key="g.id" class="spec-group" :class="{ 'spec-group-mix': g.id === 'mixing' }">
+              <h3 class="spec-group-title">{{ t(g.titleKey) }}</h3>
+              <p v-if="g.ratio" class="spec-ratio"><span>{{ g.ratioLabel }}</span><b>{{ g.ratio }}</b></p>
+              <table v-if="g.rows.length" class="spec-table">
+                <tr v-for="(r, i) in g.rows" :key="i"><th>{{ r.label }}</th><td>{{ r.value }}</td></tr>
+              </table>
+            </section>
+          </div>
           <p v-else class="detail-blurb">{{ t('tdsNote') }}</p>
+
+          <div class="detail-docs">
+            <button class="btn btn-ghost btn-sm" @click="openDocs('tds')">{{ t('viewTds') }}</button>
+            <button class="btn btn-ghost btn-sm" @click="openDocs('sds')">{{ t('viewSds') }}</button>
+          </div>
 
           <div v-if="siteConfig.showCart || siteConfig.showRfq" class="detail-actions" :class="{ 'actions-solo': !siteConfig.showCart }">
             <button v-if="siteConfig.showCart && !selectedNegotiable" class="btn btn-primary" @click="addToCart(selected)">{{ t('addToCart') }}</button>

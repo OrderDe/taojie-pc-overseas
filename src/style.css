@@ -212,6 +212,16 @@ body { background: #f3f3f5; }
 .spec-table { width: 100%; border-collapse: collapse; margin: 18px 0; }
 .spec-table th, .spec-table td { text-align: start; padding: 10px 12px; border-bottom: 1px solid var(--line); }
 .spec-table th { color: var(--muted); font-weight: 600; width: 40%; }
+.spec-groups { margin: 18px 0 4px; }
+.spec-group { margin: 0 0 26px; }
+.spec-group-title { font-size: 20px; margin: 0 0 4px; padding-bottom: 8px; border-bottom: 2px solid var(--brand); }
+.spec-group .spec-table { margin: 6px 0 0; }
+.spec-group-mix { border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px 6px; background: var(--surface); }
+.spec-group-mix .spec-group-title { border-bottom: none; padding-bottom: 0; }
+.spec-ratio { display: flex; align-items: baseline; gap: 14px; margin: 8px 0 4px; }
+.spec-ratio span { color: var(--muted); font-weight: 600; }
+.spec-ratio b { font-size: 26px; color: var(--brand); }
+.detail-docs { display: flex; gap: 12px; flex-wrap: wrap; margin: 4px 0 8px; }
 .detail-actions { display: flex; gap: 12px; margin-top: 20px; }
 .detail-actions.actions-solo .btn { flex: 1; }
 .trust { color: var(--brand); font-weight: 600; }

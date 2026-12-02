@@ -422,5 +422,69 @@ export const VIDEOS = [  {
     "poster": "/media/posters/20240104_7320170149661789445.jpg",
     "views": 72,
     "duration": 24
+  },
+  {
+    "rank": 52,
+    "title": "Our Factory Gate — Wengyuan County, Shaoguan, Guangdong",
+    "src": "/media/factory-gate.mp4",
+    "poster": "/media/posters/factory-gate.jpg",
+    "views": 0,
+    "duration": 15
+  },
+  {
+    "rank": 53,
+    "title": "Factory Exterior — Shaoguan Sunyes Chemical, Our Production Base",
+    "src": "/media/factory-exterior.mp4",
+    "poster": "/media/posters/factory-exterior.jpg",
+    "views": 0,
+    "duration": 15
+  },
+  {
+    "rank": 54,
+    "title": "Inside the Mixing Hall — Stainless Toner Tanks in Rows",
+    "src": "/media/mixing-tanks.mp4",
+    "poster": "/media/posters/mixing-tanks.jpg",
+    "views": 0,
+    "duration": 15
+  },
+  {
+    "rank": 55,
+    "title": "Raw Material Warehouse — Drums Ready for Production",
+    "src": "/media/warehouse-drums.mp4",
+    "poster": "/media/posters/warehouse-drums.jpg",
+    "views": 0,
+    "duration": 5
+  },
+  {
+    "rank": 56,
+    "title": "Filling Line: COOLVI C-300 Fast Dry Hardener",
+    "src": "/media/filling-hardener.mp4",
+    "poster": "/media/posters/filling-hardener.jpg",
+    "views": 0,
+    "duration": 10
+  },
+  {
+    "rank": 57,
+    "title": "Filling Line: COOLVI B-9800 High Gloss Clearcoat",
+    "src": "/media/filling-clearcoat.mp4",
+    "poster": "/media/posters/filling-clearcoat.jpg",
+    "views": 0,
+    "duration": 8
+  },
+  {
+    "rank": 58,
+    "title": "Filling Line: COOLVI B-400",
+    "src": "/media/filling-b400.mp4",
+    "poster": "/media/posters/filling-b400.jpg",
+    "views": 0,
+    "duration": 12
+  },
+  {
+    "rank": 59,
+    "title": "MoonColor Warehouse — Our Company's Brand for Home & Building Coatings",
+    "src": "/media/mooncolor-warehouse.mp4",
+    "poster": "/media/posters/mooncolor-warehouse.jpg",
+    "views": 0,
+    "duration": 7
   }
 ];
