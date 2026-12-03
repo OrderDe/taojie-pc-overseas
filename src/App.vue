@@ -690,6 +690,16 @@ const videosPage = ref(1)
 const VIDEOS_PER_PAGE = 20
 const videosPages = computed(() => Math.max(1, Math.ceil(VIDEOS.length / VIDEOS_PER_PAGE)))
 const pagedVideos = computed(() => VIDEOS.slice((videosPage.value - 1) * VIDEOS_PER_PAGE, videosPage.value * VIDEOS_PER_PAGE))
+// Media Library page: the 11 factory films downloaded from the quick-app
+// shop lead the page as their own playable block (the custom-page API has
+// no video field, so the block is keyed by the page slug in the template).
+const LIBRARY_VIDEO_SRCS = [
+  '/media/factory-gate.mp4', '/media/factory-exterior.mp4', '/media/mixing-tanks.mp4',
+  '/media/warehouse-drums.mp4', '/media/filling-hardener.mp4', '/media/filling-clearcoat.mp4',
+  '/media/filling-b400.mp4', '/media/mooncolor-warehouse.mp4', '/media/qimo-copper-pearl.mp4',
+  '/media/stone-paint-cards.mp4', '/media/showroom-interior.mp4',
+]
+const libraryVideos = VIDEOS.filter((v) => LIBRARY_VIDEO_SRCS.includes(v.src))
 function goVideosPage(n) {
   videosPage.value = Math.min(Math.max(1, n), videosPages.value)
   window.scrollTo({ top: 0 })
@@ -1645,6 +1655,12 @@ onMounted(async () => {
           </div>
         </section>
         <main class="wrap profile-page">
+          <section v-if="customPage.slug === 'library' && libraryVideos.length" class="profile-block">
+            <h2 class="profile-block-title">{{ t('factoryVideos') }}</h2>
+            <div class="video-grid">
+              <VideoCard v-for="v in libraryVideos" :key="v.rank" :video="v" />
+            </div>
+          </section>
           <section v-for="(s, i) in customPageSections" :key="i" class="profile-block">
             <h2 v-if="tx(s.title)" class="profile-block-title">{{ tx(s.title) }}</h2>
             <img v-if="sectionImage(s)" class="profile-section-img" :src="sectionImage(s)" :alt="tx(s.title)" loading="lazy" />
