@@ -362,12 +362,24 @@ const DEMO_CUSTOM_PAGES = {
         title: { zh: '仓储与发货', en: 'Warehousing & Shipping' },
         body: { zh: '专业的生产设备与经验丰富的生产团队，产品质量有保障，发货速度快。', en: 'Professional production equipment and an experienced team — guaranteed product quality and fast shipment.' },
         image: '/images/cases/warehouse.jpg'
+      },
+      {
+        title: { zh: '工厂实景 — 广东韶关翁源县', en: 'Inside Our Factory — Wengyuan County, Shaoguan, Guangdong' },
+        body: { zh: '这里是我们位于广东韶关翁源县的自有工厂实景——调漆车间、灌装线和仓库，每一罐漆都在这里生产、包装。欢迎来中国时联系 Ryan，亲自带您参观工厂。', en: 'Real shots from our own plant in Wengyuan County, Shaoguan, Guangdong — the mixing hall, filling lines and warehouses where every tin is produced and packed. Visiting China? Ryan will walk you through the factory in person.' },
+        image: '/images/factory/mixing-tanks.jpg'
       }
     ],
     gallery: [
       '/images/cases/gallery-1.jpg',
       '/images/cases/gallery-2.jpg',
-      '/images/cases/gallery-3.jpg'
+      '/images/cases/gallery-3.jpg',
+      '/images/factory/factory-gate.jpg',
+      '/images/factory/factory-exterior.jpg',
+      '/images/factory/warehouse-drums.jpg',
+      '/images/factory/filling-hardener.jpg',
+      '/images/factory/filling-clearcoat.jpg',
+      '/images/factory/filling-b400.jpg',
+      '/images/factory/mooncolor-warehouse.jpg'
     ]
   }
 }
