@@ -486,5 +486,29 @@ export const VIDEOS = [  {
     "poster": "/media/posters/mooncolor-warehouse.jpg",
     "views": 0,
     "duration": 7
+  },
+  {
+    "rank": 60,
+    "title": "Copper Pearl — Pouring a Fresh Batch",
+    "src": "/media/qimo-copper-pearl.mp4",
+    "poster": "/media/posters/qimo-copper-pearl.jpg",
+    "views": 0,
+    "duration": 12
+  },
+  {
+    "rank": 61,
+    "title": "Stone Paint Colour Cards — Building Coatings Range",
+    "src": "/media/stone-paint-cards.mp4",
+    "poster": "/media/posters/stone-paint-cards.jpg",
+    "views": 0,
+    "duration": 15
+  },
+  {
+    "rank": 62,
+    "title": "Inside the Showroom — Wall Finishes on Display",
+    "src": "/media/showroom-interior.mp4",
+    "poster": "/media/posters/showroom-interior.jpg",
+    "views": 0,
+    "duration": 15
   }
 ];
