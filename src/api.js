@@ -392,7 +392,14 @@ function normalizeCustomPage(raw) {
     titles: langMap(raw.titles),
     sections: (Array.isArray(raw.sections) ? raw.sections : [])
       .filter((s) => s && typeof s === 'object' && !Array.isArray(s))
-      .map((s) => ({ title: langMap(s.title), body: langMap(s.body), image: typeof s.image === 'string' ? localPageImage(s.image) : '' })),
+      .map((s) => ({
+        title: langMap(s.title),
+        body: langMap(s.body),
+        image: typeof s.image === 'string' ? localPageImage(s.image) : '',
+        // Optional per-section image grid (the Media Library page groups
+        // its photos this way — one gallery per section, not one per page).
+        gallery: (Array.isArray(s.gallery) ? s.gallery : []).filter((u) => typeof u === 'string' && u).map(localPageImage)
+      })),
     gallery: (Array.isArray(raw.gallery) ? raw.gallery : []).filter((u) => typeof u === 'string' && u).map(localPageImage)
   }
 }

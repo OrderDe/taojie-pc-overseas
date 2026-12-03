@@ -1649,6 +1649,9 @@ onMounted(async () => {
             <h2 v-if="tx(s.title)" class="profile-block-title">{{ tx(s.title) }}</h2>
             <img v-if="sectionImage(s)" class="profile-section-img" :src="sectionImage(s)" :alt="tx(s.title)" loading="lazy" />
             <p v-for="(para, j) in sectionParas(s)" :key="j">{{ para }}</p>
+            <div v-if="s.gallery && s.gallery.length" class="profile-factory-grid">
+              <img v-for="(img, k) in s.gallery" :key="k" :src="img" :alt="tx(s.title)" loading="lazy" />
+            </div>
           </section>
           <div v-if="customPage.gallery.length" class="profile-factory-grid">
             <img v-for="(img, i) in customPage.gallery" :key="i" :src="img" :class="{ wide: i === 0 }" :alt="tx(customPage.titles)" loading="lazy" />
