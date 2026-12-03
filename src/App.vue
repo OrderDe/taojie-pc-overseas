@@ -362,6 +362,9 @@ const meta = computed(() => THEMES[theme.value])
 const heroTitle = computed(() => localizedConfig(siteConfig.heroTitleI18n, siteConfig.heroTitle))
 const heroSub = computed(() => localizedConfig(siteConfig.heroSubtitleI18n, siteConfig.heroSubtitle))
 const heroEyebrow = computed(() => localizedConfig(siteConfig.heroEyebrowI18n, siteConfig.heroEyebrow))
+// Homepage redesign A: WhatsApp deep link shared by the A hero and the
+// closing CTA band (same construction as the intro section's button).
+const haWaLink = computed(() => siteConfig.whatsapp ? 'https://wa.me/' + siteConfig.whatsapp.replace(/\D/g, '') : '')
 // Top-bar announcement: same I18n-first resolution; the built-in
 // i18n announcement remains the theme default when nothing is set.
 const announcementText = computed(() => localizedConfig(siteConfig.announcementI18n, siteConfig.announcement) || t('announcement'))
@@ -661,6 +664,30 @@ async function openFormula() {
     formulaBrands.value = items
   }
   if (!formulaSearched.value) runFormulaSearch(1)
+}
+// Homepage redesign A: the formula band on the home view drives the
+// same formula state as the formula page — submitting it lands on the
+// formula view with the search already run.
+async function homeFormulaSearch() {
+  fModel.value = ''
+  await openFormula()
+  await runFormulaSearch(1)
+}
+// Homepage redesign A: system cards jump to the matching catalogue
+// category (matched on the raw category name in any language) and
+// scroll the catalogue into view; without a match they only scroll.
+function findCategoryId(keywords) {
+  const text = (c) => (c.name && typeof c.name === 'object' ? Object.values(c.name).join(' ') : String(c.name || '')).toLowerCase()
+  for (const kw of keywords) {
+    const hit = categories.value.find((c) => text(c).includes(kw))
+    if (hit) return String(hit.id)
+  }
+  return ''
+}
+async function goSystem(keywords) {
+  const id = findCategoryId(keywords)
+  if (id) await pickCategory(id)
+  scrollToAnchor('catalogue')
 }
 async function openFormulaDetail(row) {
   const request = ++formulaDetailRequest
@@ -1075,6 +1102,11 @@ async function refreshFormulaLanguage() {
     formulaRows.value = []
     formulaSearched.value = false
     formulaDetail.value = null
+    // The home formula band keeps its brand list across language
+    // switches: reload it in the new language instead of leaving the
+    // band's select empty until the formula view is opened.
+    const lang = locale.value
+    fetchFormulaBrands().then(({ items }) => { if (lang === locale.value) formulaBrands.value = items })
     return
   }
   const lang = locale.value
@@ -1147,6 +1179,12 @@ onMounted(async () => {
     })
   }
   await refreshCatalogue()
+  // Homepage redesign A: the home formula band needs the brand list
+  // before the visitor ever opens the formula view.
+  if (!formulaBrands.value.length) {
+    const lang = locale.value
+    fetchFormulaBrands().then(({ items }) => { if (lang === locale.value) formulaBrands.value = items })
+  }
   if (!demoMode.value) initFx(siteConfig.baseCurrency, locale.value)
   window.addEventListener('popstate', () => {
     const dk = onDocsPath()
@@ -1245,10 +1283,55 @@ onMounted(async () => {
     </div></nav>
 
     <main v-if="view === 'home'">
-      <!-- Hero -->
-      <section class="hero">
-        <div class="wrap hero-in" :class="{ 'no-side': !heroSideVisible }">
-          <aside class="rail">
+      <!-- Hero — prototype A "can shelf" (approved design): the five
+           system cans on a near-white shelf, product first. All copy
+           comes from i18n ha* keys; the old config-driven hero, its
+           category rail (now a bar above the catalogue) and its side
+           cards are replaced by this block. -->
+      <section class="ha-hero">
+        <div class="wrap">
+          <p class="ha-kicker">{{ t('haKicker') }}</p>
+          <h1>{{ t('haTitle') }}</h1>
+          <p class="ha-sub">{{ t('haSub') }}</p>
+          <div class="ha-shelf">
+            <figure><div class="ha-can"><img src="/images/home/can-clearcoat.jpg" :alt="t('haCanClear')" /></div><figcaption>{{ t('haCanClear') }}<small>{{ t('haCanClearSub') }}</small></figcaption></figure>
+            <figure><div class="ha-can"><img src="/images/home/can-basecoat.gif" :alt="t('haCanBase')" /></div><figcaption>{{ t('haCanBase') }}<small>{{ t('haCanBaseSub') }}</small></figcaption></figure>
+            <figure><div class="ha-can"><img src="/images/home/can-primer.jpg" :alt="t('haCanPrimer')" /></div><figcaption>{{ t('haCanPrimer') }}<small>{{ t('haCanPrimerSub') }}</small></figcaption></figure>
+            <figure><div class="ha-can"><img src="/images/home/can-clearcoat.jpg" :alt="t('haCanHardener')" /></div><figcaption>{{ t('haCanHardener') }}<small>{{ t('haCanHardenerSub') }}</small></figcaption></figure>
+            <figure><div class="ha-can"><img src="/images/home/can-thinner.jpg" :alt="t('haCanThinner')" /></div><figcaption>{{ t('haCanThinner') }}<small>{{ t('haCanThinnerSub') }}</small></figcaption></figure>
+          </div>
+          <div class="ha-shelfline"></div>
+          <div class="ha-hero-cta">
+            <a v-if="haWaLink" class="ha-btn ha-btn-red" :href="haWaLink" target="_blank" rel="noopener">{{ t('haCtaWhatsapp') }}</a>
+            <button type="button" class="ha-btn ha-btn-outline" @click="scrollToAnchor('home-search')">{{ t('haCtaFormulas') }}</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trust strip (prototype A): verifiable numbers only. -->
+      <div class="ha-strip"><div class="wrap ha-strip-in">
+        <div class="ha-facts"><span><b>428</b> {{ t('haFactProducts') }}</span><span><b>22,900+</b> {{ t('haFactFormulas') }}</span><span><b>12</b> {{ t('haFactLangs') }}</span><span><b>ISO</b> 9001 · 14001</span><span>{{ t('haFactExporting') }} <b>2017</b></span></div>
+        <span class="ha-chip">{{ t('haSamplesChip') }}</span>
+      </div></div>
+
+      <!-- Product system cards (prototype A): jump to the matching
+           catalogue category. -->
+      <section class="ha-sec">
+        <div class="wrap">
+          <h2 class="ha-h2">{{ t('haSysTitle') }}</h2>
+          <p class="ha-lead">{{ t('haSysLead') }}</p>
+          <div class="ha-sysgrid">
+            <article class="ha-syscard" @click="goSystem(['clear coat', 'clearcoat'])"><div class="ha-ph"><img src="/images/home/can-clearcoat.jpg" :alt="t('haCanClear')" loading="lazy" /></div><div class="ha-pb"><h3>{{ t('haCanClear') }}</h3><p>{{ t('haCardClearP') }}</p><div class="ha-tags"><span>{{ t('haTagRatio') }}</span><span>1L · 4L · 20L</span></div></div></article>
+            <article class="ha-syscard" @click="goSystem(['basecoat', '1k car paint'])"><div class="ha-ph"><img src="/images/home/can-basecoat.gif" :alt="t('haCanBase')" loading="lazy" /></div><div class="ha-pb"><h3>{{ t('haCanBase') }}</h3><p>{{ t('haCardBaseP') }}</p><div class="ha-tags"><span>1K · 2K</span><span>{{ t('haTagColourMatched') }}</span></div></div></article>
+            <article class="ha-syscard" @click="goSystem(['primer'])"><div class="ha-ph"><img src="/images/home/sys-primer.jpg" :alt="t('haCanPrimer')" loading="lazy" /></div><div class="ha-pb"><h3>{{ t('haCanPrimer') }}</h3><p>{{ t('haCardPrimerP') }}</p><div class="ha-tags"><span>Epoxy</span><span>{{ t('haTagFiller') }}</span></div></div></article>
+            <article class="ha-syscard" @click="goSystem(['hardener', 'thinner'])"><div class="ha-ph"><img src="/images/home/sys-hardener.jpg" :alt="t('haCardHardT')" loading="lazy" /></div><div class="ha-pb"><h3>{{ t('haCardHardT') }}</h3><p>{{ t('haCardHardP') }}</p><div class="ha-tags"><span>{{ t('haCanHardenerSub') }}</span><span>1L · 4L</span></div></div></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Product grid -->
+      <section id="catalogue" class="wrap catalogue">
+          <aside class="rail rail-bar">
             <h2>{{ t('allCategories') }}</h2>
             <button :class="{ active: !activeCategory }" @click="pickCategory('')">{{ t('allProducts') }}</button>
             <button v-for="c in navigationCategories" :key="c.id" :class="{ active: activeCategory === String(c.id) }"
@@ -1257,30 +1340,46 @@ onMounted(async () => {
               {{ tx(c.name) }} <span v-if="c.hasChildren">{{ expandedCategoryIds.has(String(c.id)) ? '⌄' : '›' }}</span>
             </button>
           </aside>
+        <div class="catalogue-head">
+          <h2>{{ resultsTitle }}</h2>
+          <span v-if="loading">{{ t('loading') }}</span>
+          <span v-else>{{ t('productsCount', { n: productsTotal }) }}</span>
+          <button v-if="siteConfig.showRfq" class="btn btn-primary btn-sm catalogue-rfq" @click="requestQuote(null)">{{ t('rfqTitle') }}</button>
+        </div>
+        <div v-if="brands.length" class="brands">
+          <button type="button" :class="{ active: !activeBrand }" @click="pickBrand('')">{{ t('allProducts') }}</button>
+          <button v-for="b in brands" :key="b.id" type="button" :class="{ active: activeBrand === String(b.id) }" @click="pickBrand(String(b.id))">{{ b.name }}</button>
+        </div>
+        <div v-if="!loading && !products.length" class="empty">{{ t('empty') }}</div>
+        <div class="grid">
+          <ProductCard v-for="p in products" :key="p.id" :product="p" :theme="theme"
+            @open="openProduct" @add="addToCart" @quote="requestQuoteChat" />
+        </div>
+        <div v-if="productsPages > 1" class="formula-pager">
+          <button class="btn btn-ghost btn-sm" :disabled="productsPage <= 1" @click="goProductsPage(productsPage - 1)">‹</button>
+          <span>{{ productsPage }} / {{ productsPages }}</span>
+          <button class="btn btn-ghost btn-sm" :disabled="productsPage >= productsPages" @click="goProductsPage(productsPage + 1)">›</button>
+        </div>
+      </section>
 
-          <div class="hero-main">
-            <p class="hero-eyebrow" v-if="heroEyebrow">{{ heroEyebrow }}</p>
-            <h1 v-if="heroTitle">{{ heroTitle }}</h1>
-            <p class="hero-sub" v-if="heroSub">{{ heroSub }}</p>
-            <p class="hero-stats" v-if="theme === 'b' || theme === 'h'"><b>1,038</b> {{ t('statFormulas') }} <b>128</b> {{ t('statToners') }} <b>50+</b> {{ t('statMarkets') }}</p>
+      <!-- Formula search band (prototype A): drives the real formula
+           state and lands on the formula view with results. -->
+      <section class="ha-sec ha-search-sec" id="home-search">
+        <div class="wrap">
+          <div class="ha-searchband">
+            <div>
+              <h3>{{ t('haSearchTitle') }}</h3>
+              <p>{{ t('haSearchText') }}</p>
+            </div>
+            <form class="ha-searchform" @submit.prevent="homeFormulaSearch">
+              <select v-model="fBrand" :aria-label="t('haBrandPh')">
+                <option value="">{{ t('haBrandPh') }} ▾</option>
+                <option v-for="b in formulaBrands" :key="b.id" :value="b.id">{{ b.name }}</option>
+              </select>
+              <input v-model="fKeyword" type="text" :placeholder="t('haCodePh')" :aria-label="t('haCodePh')" />
+              <button class="ha-btn ha-btn-dark" type="submit">{{ t('search') }}</button>
+            </form>
           </div>
-
-          <aside v-if="heroSideVisible" class="hero-side">
-            <div v-if="siteConfig.showContact" id="dealer" class="promo">
-              <h3>{{ t('contact') }}</h3>
-              <p>{{ t('contactText') }}</p>
-              <p v-if="siteConfig.hotline" class="promo-tel">{{ t('exportHotline') }}<br /><b>{{ siteConfig.hotline }}</b></p>
-              <p v-if="siteConfig.whatsapp" class="promo-tel">{{ t('whatsappLabel') }}<br /><b>{{ siteConfig.whatsapp }}</b></p>
-              <p v-if="siteConfig.email" class="promo-tel">{{ t('emailLabel') }}<br /><b>{{ siteConfig.email }}</b></p>
-              <button class="btn btn-light" @click="onSalesBtn">{{ t('talkToSales') }}</button>
-            </div>
-            <div v-else-if="siteConfig.showDealer" id="dealer" class="promo">
-              <h3>{{ siteConfig.dealerTitle || t('distributorTitle') }}</h3>
-              <p>{{ siteConfig.dealerText || t('distributorText') }}</p>
-              <button class="btn btn-light" @click="onSalesBtn">{{ siteConfig.dealerButton || t('talkToSales') }}</button>
-              <p class="promo-tel">{{ t('exportHotline') }}<br /><b>{{ siteConfig.hotline || '+86 XXX XXXX XXXX' }}</b></p>
-            </div>
-          </aside>
         </div>
       </section>
 
@@ -1300,6 +1399,22 @@ onMounted(async () => {
             <li>{{ t('introPoint3') }}</li>
           </ul>
           <a v-if="siteConfig.whatsapp" class="btn btn-primary" :href="'https://wa.me/' + siteConfig.whatsapp.replace(/\D/g, '')" target="_blank" rel="noopener">{{ t('introBtn') }}</a>
+        </div>
+      </section>
+
+      <!-- Video showcase: the most-watched dozen films; the full
+           set lives on the /videos view. Posters only until a tap —
+           nothing preloads over the 5 Mbps link. -->
+      <section id="videos" class="wrap video-section">
+        <div class="ha-videos-head">
+          <div>
+            <h2 class="ha-h2">{{ t('haVideosTitle') }}</h2>
+            <p class="ha-lead ha-lead-inline">{{ t('haVideosLead') }}</p>
+          </div>
+          <button type="button" class="btn btn-ghost btn-sm" @click="openVideos">{{ t('viewAllVideos') }} →</button>
+        </div>
+        <div class="video-grid">
+          <VideoCard v-for="v in homeVideos" :key="v.rank" :video="v" />
         </div>
       </section>
 
@@ -1333,40 +1448,14 @@ onMounted(async () => {
         <p>{{ siteConfig.storyText || t('storyText') }}</p>
       </section>
 
-      <!-- Product grid -->
-      <section id="catalogue" class="wrap catalogue">
-        <div class="catalogue-head">
-          <h2>{{ resultsTitle }}</h2>
-          <span v-if="loading">{{ t('loading') }}</span>
-          <span v-else>{{ t('productsCount', { n: productsTotal }) }}</span>
-          <button v-if="siteConfig.showRfq" class="btn btn-primary btn-sm catalogue-rfq" @click="requestQuote(null)">{{ t('rfqTitle') }}</button>
-        </div>
-        <div v-if="brands.length" class="brands">
-          <button type="button" :class="{ active: !activeBrand }" @click="pickBrand('')">{{ t('allProducts') }}</button>
-          <button v-for="b in brands" :key="b.id" type="button" :class="{ active: activeBrand === String(b.id) }" @click="pickBrand(String(b.id))">{{ b.name }}</button>
-        </div>
-        <div v-if="!loading && !products.length" class="empty">{{ t('empty') }}</div>
-        <div class="grid">
-          <ProductCard v-for="p in products" :key="p.id" :product="p" :theme="theme"
-            @open="openProduct" @add="addToCart" @quote="requestQuoteChat" />
-        </div>
-        <div v-if="productsPages > 1" class="formula-pager">
-          <button class="btn btn-ghost btn-sm" :disabled="productsPage <= 1" @click="goProductsPage(productsPage - 1)">‹</button>
-          <span>{{ productsPage }} / {{ productsPages }}</span>
-          <button class="btn btn-ghost btn-sm" :disabled="productsPage >= productsPages" @click="goProductsPage(productsPage + 1)">›</button>
-        </div>
-      </section>
-
-      <!-- Video showcase: the most-watched dozen films; the full
-           set lives on the /videos view. Posters only until a tap —
-           nothing preloads over the 5 Mbps link. -->
-      <section id="videos" class="wrap video-section">
-        <div class="catalogue-head">
-          <h2>{{ t('videosTitle') }}</h2>
-          <button type="button" class="btn btn-ghost btn-sm" @click="openVideos">{{ t('viewAllVideos') }} →</button>
-        </div>
-        <div class="video-grid">
-          <VideoCard v-for="v in homeVideos" :key="v.rank" :video="v" />
+      <!-- Closing CTA band (prototype A). -->
+      <section class="ha-ctaband">
+        <div class="wrap ha-cta-in">
+          <div>
+            <h2>{{ t('haCtaTitle') }}</h2>
+            <p>{{ t('haCtaText') }}</p>
+          </div>
+          <a v-if="haWaLink" class="ha-btn ha-btn-red" :href="haWaLink" target="_blank" rel="noopener">WhatsApp&nbsp; {{ siteConfig.whatsapp }}</a>
         </div>
       </section>
 
