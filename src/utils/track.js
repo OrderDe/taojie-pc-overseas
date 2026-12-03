@@ -72,7 +72,30 @@ function post(type, extra = {}) {
 /** Report a page view under `label` (also becomes the heartbeat label). */
 export function trackView(label) {
   if (label) currentLabel = String(label)
+  syncCanonical()
   post('view')
+}
+
+// Routes that have a standalone URL in sitemap.xml and should each
+// carry their own canonical. Hash-only views (#page/…, #brand/…,
+// #formula, #profile) have no standalone URL, so they keep the
+// homepage canonical. Silent by design — a failure here must never
+// affect the page or the beacon.
+const CANONICAL_ROUTES = ['/', '/news', '/tds', '/sds', '/videos', '/message']
+function syncCanonical() {
+  try {
+    let path = (window.location.pathname || '/').replace(/\/+$/, '') || '/'
+    const ok = path === '/' || CANONICAL_ROUTES.includes(path) || path.startsWith('/news/')
+    if (!ok) return
+    const href = 'https://paintcolormix.taojieyph.com' + (path === '/' ? '/' : path)
+    let link = document.querySelector('link[rel="canonical"]')
+    if (!link) {
+      link = document.createElement('link')
+      link.setAttribute('rel', 'canonical')
+      document.head.appendChild(link)
+    }
+    if (link.getAttribute('href') !== href) link.setAttribute('href', href)
+  } catch { /* silent by design */ }
 }
 
 /** Report a click; never counts as a page view on the backend. */
