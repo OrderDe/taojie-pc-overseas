@@ -333,6 +333,21 @@ export async function fetchFormulaDetail(id) {
 // "cases" page (same content the backend seeds) still renders, so the
 // feature is visible in demo mode; any other slug shows the not-found
 // state.
+// The cases page images used to be hot-linked from a third-party OSS
+// bucket in China (youjia-oss.youjiakj.com), which loads slowly or times
+// out for overseas visitors — the page rendered with broken images. The
+// five files now live in this site's own /images/cases/ (same pictures,
+// self-hosted); any backend payload still pointing at the old OSS URLs
+// is rewritten to the local copies here.
+const SELF_HOSTED_PAGE_IMAGES = {
+  'https://youjia-oss.youjiakj.com/williscarpaint/Upload/20260524/1779626894357.jpg': '/images/cases/factory.jpg',
+  'https://youjia-oss.youjiakj.com/williscarpaint/Upload/20260524/1779626894649.jpg': '/images/cases/warehouse.jpg',
+  'https://youjia-oss.youjiakj.com/williscarpaint/Upload/20260524/1779626894497.jpg': '/images/cases/gallery-1.jpg',
+  'https://youjia-oss.youjiakj.com/williscarpaint/Upload/20260524/1779626894850.jpg': '/images/cases/gallery-2.jpg',
+  'https://youjia-oss.youjiakj.com/williscarpaint/Upload/20260524/1779626894947.jpg': '/images/cases/gallery-3.jpg'
+}
+const localPageImage = (u) => SELF_HOSTED_PAGE_IMAGES[u] || u
+
 const DEMO_CUSTOM_PAGES = {
   cases: {
     slug: 'cases',
@@ -341,18 +356,18 @@ const DEMO_CUSTOM_PAGES = {
       {
         title: { zh: '我们的工厂', en: 'Our Factory' },
         body: { zh: '我们拥有专业的生产设备与经验丰富的生产团队。\n\n产品质量有保障，发货速度快！', en: 'WE HAVE PROFESSIONAL PRODUCTION EQUIPMENT AND EXPERIENCED MANUFACTURERS.\n\nTHE QUALITY OF THE PRODUCT IS GUARANTEED, AND THE SHIPMENT SPEED IS FAST!' },
-        image: 'https://youjia-oss.youjiakj.com/williscarpaint/Upload/20260524/1779626894357.jpg'
+        image: '/images/cases/factory.jpg'
       },
       {
         title: { zh: '仓储与发货', en: 'Warehousing & Shipping' },
         body: { zh: '专业的生产设备与经验丰富的生产团队，产品质量有保障，发货速度快。', en: 'Professional production equipment and an experienced team — guaranteed product quality and fast shipment.' },
-        image: 'https://youjia-oss.youjiakj.com/williscarpaint/Upload/20260524/1779626894649.jpg'
+        image: '/images/cases/warehouse.jpg'
       }
     ],
     gallery: [
-      'https://youjia-oss.youjiakj.com/williscarpaint/Upload/20260524/1779626894497.jpg',
-      'https://youjia-oss.youjiakj.com/williscarpaint/Upload/20260524/1779626894850.jpg',
-      'https://youjia-oss.youjiakj.com/williscarpaint/Upload/20260524/1779626894947.jpg'
+      '/images/cases/gallery-1.jpg',
+      '/images/cases/gallery-2.jpg',
+      '/images/cases/gallery-3.jpg'
     ]
   }
 }
@@ -365,8 +380,8 @@ function normalizeCustomPage(raw) {
     titles: langMap(raw.titles),
     sections: (Array.isArray(raw.sections) ? raw.sections : [])
       .filter((s) => s && typeof s === 'object' && !Array.isArray(s))
-      .map((s) => ({ title: langMap(s.title), body: langMap(s.body), image: typeof s.image === 'string' ? s.image : '' })),
-    gallery: (Array.isArray(raw.gallery) ? raw.gallery : []).filter((u) => typeof u === 'string' && u)
+      .map((s) => ({ title: langMap(s.title), body: langMap(s.body), image: typeof s.image === 'string' ? localPageImage(s.image) : '' })),
+    gallery: (Array.isArray(raw.gallery) ? raw.gallery : []).filter((u) => typeof u === 'string' && u).map(localPageImage)
   }
 }
 

@@ -14,7 +14,16 @@
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e1251b'/%3E%3Ctext x='16' y='22' font-size='17' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E" />
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app">
+      <!-- Boot shell: painted by the browser before the JS bundle loads,
+           so visitors see the brand + a loading hint instead of a blank
+           white page. Vue replaces this content on mount. -->
+      <div style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#f7f5f2;color:#1c1a17;font-family:Arial,Helvetica,sans-serif;text-align:center;padding:24px;box-sizing:border-box">
+        <div style="font-size:26px;font-weight:bold;letter-spacing:.02em">Car Paint <span style="color:#e1251b">Factory</span></div>
+        <div style="font-size:14px;color:#6f6a61">Guangdong Meishicai Auto Paint Co., Ltd. — Wengyuan County, Shaoguan, Guangdong, China</div>
+        <div style="font-size:13px;color:#6f6a61">Loading…</div>
+      </div>
+    </div>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

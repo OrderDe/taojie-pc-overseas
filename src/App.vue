@@ -8,9 +8,11 @@ import ChatWidget from './components/ChatWidget.vue'
 import SocialWidget from './components/SocialWidget.vue'
 import VideoCard from './components/VideoCard.vue'
 import { VIDEOS } from './data/videos.js'
-import { DOCS, DOC_PAGES, VIEW_BTN, DOC_LANGS } from './data/docs.js'
-import { MSG } from './data/message.js'
-import { ARTICLES, NEWS_STR, TECH_VIEWALL } from './data/articles.js'
+// data/docs.js, data/message.js and data/articles.js are code-split and
+// loaded on demand (ensureDocs / ensureMsg / ensureArticles below): the
+// TDS/SDS library, message-board strings and TECH TALK articles are only
+// fetched when a visitor actually opens those views, which keeps the
+// first-paint bundle small.
 import { fetchCategories, fetchKeywords, fetchProducts, fetchProductDetail, fetchBrands, demoBrands, fetchFormulaBrands, fetchFormulaModels, fetchFormulaSearch, fetchFormulaDetail, fetchCustomPage, submitRfq } from './api.js'
 import { siteConfig } from './siteConfig.js'
 import { LANGS, locale, setLocale, t, tx, localizedConfig, specKeyLabel } from './i18n.js'
@@ -37,7 +39,15 @@ const theme = computed(() => {
 
 const view = ref('home') // 'home' | 'detail' | 'formula' | 'profile' | 'page' | 'videos' | 'docs'
 const docsKind = ref('tds') // 'tds' | 'sds' — which document library the docs view shows
-const docsPage = computed(() => DOC_PAGES[docsKind.value])
+const docsData = ref(null) // data/docs.js module namespace, once lazy-loaded
+let docsLoading = null
+function ensureDocs() {
+  if (docsData.value) return Promise.resolve()
+  if (!docsLoading) docsLoading = import('./data/docs.js').then((m) => { docsData.value = m }).catch(() => {})
+  return docsLoading
+}
+const docsPage = computed(() => (docsData.value ? docsData.value.DOC_PAGES[docsKind.value] : { title: '', titleZh: '', sub: '', subZh: '', titleI: {}, subI: {} }))
+const docsList = computed(() => (docsData.value ? docsData.value.DOCS[docsKind.value] : []))
 // Docs view localization: zh uses the *Zh fields, en the plain fields,
 // the other ten languages use the t/d/titleI/subI maps in data/docs.js.
 const docLoc = (map, zh, en) => (locale.value === 'zh' ? zh : (map?.[locale.value] || en))
@@ -45,17 +55,25 @@ const docsTitle = computed(() => docLoc(docsPage.value.titleI, docsPage.value.ti
 const docsSub = computed(() => docLoc(docsPage.value.subI, docsPage.value.subZh, docsPage.value.sub))
 const docTitle = (d) => docLoc(d.t, d.titleZh, d.title)
 const docDesc = (d) => docLoc(d.d, d.descZh, d.desc)
-const viewBtnText = computed(() => (locale.value === 'zh' ? '在线查看' : (VIEW_BTN[locale.value] || 'View PDF')))
+const viewBtnText = computed(() => (locale.value === 'zh' ? '在线查看' : ((docsData.value && docsData.value.VIEW_BTN[locale.value]) || 'View PDF')))
 const docFile = (d, code) => d.files?.[code] || d.file
 // A language link is shown ONLY when a real file in that language
 // exists for the document (English always; others via the files map).
-const docLangs = (d) => DOC_LANGS.filter((l) => l.code === 'en' || d.files?.[l.code])
+const docLangs = (d) => (docsData.value ? docsData.value.DOC_LANGS.filter((l) => l.code === 'en' || d.files?.[l.code]) : [{ code: 'en', label: 'English' }])
 // Message board: a page-style form that posts into the RFQ inbox
 // (productName tagged), so messages land in the admin's RFQ list.
-const msgStr = computed(() => MSG[locale.value] || MSG.en)
+const msgData = ref(null) // data/message.js module namespace, once lazy-loaded
+let msgLoading = null
+function ensureMsg() {
+  if (msgData.value) return Promise.resolve()
+  if (!msgLoading) msgLoading = import('./data/message.js').then((m) => { msgData.value = m }).catch(() => {})
+  return msgLoading
+}
+const msgStr = computed(() => { const M = msgData.value && msgData.value.MSG; return M ? (M[locale.value] || M.en) : {} })
 const msgForm = ref({ name: '', company: '', country: '', contact: '', message: '' })
 const msgState = ref('idle') // 'idle' | 'sending' | 'done' | 'error'
-function openMessage() {
+async function openMessage() {
+  await ensureMsg()
   view.value = 'message'
   currentPageLabel.value = 'message'; trackView('message')
   document.title = 'Message Board — Leave Your Requirement | Car Paint Factory'
@@ -76,8 +94,16 @@ function resetMessage() {
 // News: TECH TALK article list + article detail (data/articles.js).
 // Non-English bodies load lazily from /i18n/articles-<lang>.json
 // (hand-translated, same standard as the TDS/SDS documents).
-const newsStr = computed(() => NEWS_STR[locale.value] || NEWS_STR.en)
-const techViewAll = computed(() => TECH_VIEWALL[locale.value] || TECH_VIEWALL.en)
+const articlesData = ref(null) // data/articles.js module namespace, once lazy-loaded
+let articlesLoading = null
+function ensureArticles() {
+  if (articlesData.value) return Promise.resolve()
+  if (!articlesLoading) articlesLoading = import('./data/articles.js').then((m) => { articlesData.value = m }).catch(() => {})
+  return articlesLoading
+}
+const articlesList = computed(() => (articlesData.value ? articlesData.value.ARTICLES : []))
+const newsStr = computed(() => { const N = articlesData.value && articlesData.value.NEWS_STR; return N ? (N[locale.value] || N.en) : {} })
+const techViewAll = computed(() => { const T = articlesData.value && articlesData.value.TECH_VIEWALL; return T ? (T[locale.value] || T.en) : '' })
 const articleSlug = ref('')
 const articleI18n = ref({})
 async function loadArticleI18n(lang) {
@@ -92,7 +118,7 @@ async function loadArticleI18n(lang) {
   } catch (e) { /* keep English fallback */ }
 }
 watch(locale, (l) => loadArticleI18n(l))
-const articlesView = computed(() => ARTICLES.map((a) => {
+const articlesView = computed(() => articlesList.value.map((a) => {
   const L = articleI18n.value[a.slug]
   return L ? { ...a, title: L.title, points: L.points, paras: L.paras, sections: L.sections } : a
 }))
@@ -109,7 +135,7 @@ function openArticle(slug) {
   articleSlug.value = slug
   view.value = 'article'
   currentPageLabel.value = 'news'; trackView('news')
-  const a = ARTICLES.find((x) => x.slug === slug)
+  const a = articlesList.value.find((x) => x.slug === slug)
   if (a) document.title = articleTitle(a) + ' | Car Paint Factory'
   window.scrollTo({ top: 0 })
   const path = '/news/' + slug
@@ -680,7 +706,8 @@ function openVideos() {
 // Static PDF library (see data/docs.js); the views answer to the /tds
 // and /sds paths like /videos does, so shared links and refreshes land
 // on them.
-function openDocs(kind) {
+async function openDocs(kind) {
+  await ensureDocs()
   docsKind.value = kind
   view.value = 'docs'
   currentPageLabel.value = kind; trackView(kind)
@@ -1059,6 +1086,9 @@ onMounted(async () => {
   currentPageLabel.value = 'home'
   startTracking(() => currentPageLabel.value)
   trackView('home')
+  // Start the TECH TALK chunk loading in the background (homepage tech
+  // section + news views); first paint does not wait for it.
+  ensureArticles()
   // Route FIRST, before any await: a slow or failing catalogue load
   // must never strand a deep link (/videos, /tds, /sds, #page/<slug>)
   // on the home view.
@@ -1077,12 +1107,14 @@ onMounted(async () => {
     docsKind.value = onDocsPath()
     view.value = 'docs'
     currentPageLabel.value = onDocsPath(); trackView(onDocsPath())
+    ensureDocs()
   }
   loadArticleI18n(locale.value)
   const onMessagePath = () => window.location.pathname.replace(/\/+$/, '') === '/message'
   if (onMessagePath()) {
     view.value = 'message'
     currentPageLabel.value = 'message'; trackView('message')
+    ensureMsg()
   }
   const newsSlugFromPath = () => {
     const m = window.location.pathname.replace(/\/+$/, '').match(/^\/news\/(.+)$/)
@@ -1091,9 +1123,18 @@ onMounted(async () => {
   const onNewsPath = () => window.location.pathname.replace(/\/+$/, '') === '/news' || !!newsSlugFromPath()
   if (onNewsPath()) {
     const s = newsSlugFromPath()
-    if (s && ARTICLES.some((a) => a.slug === s)) { articleSlug.value = s; view.value = 'article' }
+    if (s && articlesList.value.some((a) => a.slug === s)) { articleSlug.value = s; view.value = 'article' }
     else view.value = 'news'
     currentPageLabel.value = 'news'; trackView('news')
+    // Articles load lazily: on a deep link to one article the slug check
+    // above may run before the chunk arrives — re-check once it lands.
+    if (s) ensureArticles().then(() => {
+      if (view.value === 'news' && articlesList.value.some((a) => a.slug === s)) {
+        articleSlug.value = s; view.value = 'article'
+        const a = articlesList.value.find((x) => x.slug === s)
+        if (a) document.title = articleTitle(a) + ' | Car Paint Factory'
+      }
+    })
   }
   await refreshCatalogue()
   if (!demoMode.value) initFx(siteConfig.baseCurrency, locale.value)
@@ -1106,6 +1147,7 @@ onMounted(async () => {
       docsKind.value = dk
       view.value = 'docs'
       currentPageLabel.value = dk; trackView(dk)
+      ensureDocs()
     } else if (!onVideosPath() && view.value === 'videos') {
       view.value = 'home'
     } else if (!dk && view.value === 'docs') {
@@ -1113,13 +1155,17 @@ onMounted(async () => {
     } else if (onMessagePath() && view.value !== 'message') {
       view.value = 'message'
       currentPageLabel.value = 'message'; trackView('message')
+      ensureMsg()
     } else if (!onMessagePath() && view.value === 'message') {
       view.value = 'home'
     } else if (onNewsPath() && view.value !== 'news' && view.value !== 'article') {
       const s = newsSlugFromPath()
-      if (s && ARTICLES.some((a) => a.slug === s)) { articleSlug.value = s; view.value = 'article' }
+      if (s && articlesList.value.some((a) => a.slug === s)) { articleSlug.value = s; view.value = 'article' }
       else view.value = 'news'
       currentPageLabel.value = 'news'; trackView('news')
+      if (s && view.value === 'news') ensureArticles().then(() => {
+        if (view.value === 'news' && articlesList.value.some((a) => a.slug === s)) { articleSlug.value = s; view.value = 'article' }
+      })
     } else if (!onNewsPath() && (view.value === 'news' || view.value === 'article')) {
       view.value = 'home'
     }
@@ -1646,7 +1692,7 @@ onMounted(async () => {
       <h1 class="page-title">{{ docsTitle }}</h1>
       <p class="docs-sub">{{ docsSub }}</p>
       <div class="doc-list">
-        <article v-for="d in DOCS[docsKind]" :key="d.file" class="doc-card">
+        <article v-for="d in docsList" :key="d.file" class="doc-card">
           <div class="doc-info">
             <h3><a class="doc-title-link" :href="d.file" target="_blank" rel="noopener">{{ docTitle(d) }}</a></h3>
             <p>{{ docDesc(d) }}</p>
