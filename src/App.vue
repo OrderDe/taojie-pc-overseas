@@ -130,6 +130,20 @@ const heroSideVisible = computed(() => siteConfig.showContact || siteConfig.show
 // Top navigation: admin-configured navItems win; empty = i18n defaults
 // (label-only items with no click action).
 const zones = computed(() => navigationItems(siteConfig,t))
+// Balanced wrap for the zone nav: flex line-breaking is greedy, so
+// with content-sized items a language whose labels run long (en/de)
+// packs 9 items on the first row and strands 1 on the second. The
+// template instead hands CSS a per-item basis sized for
+// ceil(slots / 2) items per row (slots = zone items + the RFQ pill
+// when shown), so a wrapped nav always lands as two near-even rows
+// (10 slots -> 5+5, 11 slots -> 6+5) whatever the label lengths.
+// Literal numbers only in the calc string — plain CSS calc has
+// always allowed * and / on numbers, var()-based arithmetic has not.
+const zoneBasis = computed(() => {
+  const slots = zones.value.length + (siteConfig.showRfq ? 1 : 0)
+  const perRow = Math.max(1, Math.ceil(slots / 2))
+  return `calc((100% - ${(perRow - 1) * 8}px) / ${perRow})`
+})
 
 // Nav click dispatch. Items saved by the current admin carry an explicit
 // type; older items have none, so infer from link — http(s) → external,
@@ -560,7 +574,13 @@ const profileHasCustom = computed(() => customSections.value.length > 0 || profi
 // photo anywhere is skipped), and the featured row is picked from the
 // WILLIS brand by the prototype's model keywords, then filled from
 // the rest of the brand pool. Loads lazily on the first profile
-// visit; with no such data both blocks simply stay hidden.
+// visit and re-loads on every language switch after that: product
+// names (and the category line each card shows) are resolved
+// server-side per language, so a snapshot fetched under one locale
+// would otherwise stay frozen in that language forever — the rest
+// of the page follows the switch, which made the stale row stand
+// out. Category card images are language-neutral and are kept
+// across reloads.
 // Prototype models for the featured row. Hardener / thinner are
 // generic words (they match 100+ products via blurbs), so those two
 // picks go straight to their dedicated willis categories instead of
@@ -579,6 +599,7 @@ const willisCategories = computed(() => categories.value.filter((c) => String(c.
 const profileCatImages = ref({})
 const featuredProducts = ref([])
 let showcaseRequested = false
+let showcaseRequest = 0
 function isWillisProduct(p) {
   return String(p?.brandId || '') === 'willis' || /willis/i.test(String(p?.brand || ''))
     || String(p?.categoryId || '').startsWith('willis-')
@@ -592,8 +613,9 @@ async function fillCategoryImages(cats) {
   }))
 }
 async function loadProfileShowcase() {
-  if (showcaseRequested) return
   showcaseRequested = true
+  const request = ++showcaseRequest
+  const lang = locale.value
   const { items: pool } = await fetchProducts({ brandId: 'willis' })
   // One keyword search per prototype model; the backend matches
   // keywords against every stored language of a name, so the model
@@ -614,15 +636,21 @@ async function loadProfileShowcase() {
   const pushUnique = (p) => { if (p && !seen.has(String(p.id))) { seen.add(String(p.id)); picked.push(p) } }
   hits.forEach(pushUnique)
   for (const p of pool) { if (picked.length >= 8) break; pushUnique(p) }
-  featuredProducts.value = picked.slice(0, 8)
   // Category card images: brand pool + featured picks first, then a
-  // per-category fetch for whatever is still missing a photo.
+  // per-category fetch for whatever is still missing a photo. The
+  // images carry no language, so merging them is safe even when
+  // this run turns out to be a stale one.
   const images = { ...profileCatImages.value }
   for (const p of [...pool, ...picked]) {
     const cid = String(p?.categoryId || '')
     if (cid && p.image && !images[cid]) images[cid] = p.image
   }
   profileCatImages.value = images
+  // A run that started before a language switch (or a newer run)
+  // must not publish its featured row: those names belong to the
+  // locale the fetch started under.
+  if (request !== showcaseRequest || lang !== locale.value) return
+  featuredProducts.value = picked.slice(0, 8)
   await fillCategoryImages(willisCategories.value)
 }
 // Categories can land after the first profile visit (initial page
@@ -761,7 +789,12 @@ async function refreshFormulaLanguage() {
   }))
   await Promise.all(requests)
 }
-watch(locale, () => { refreshCatalogue(); refreshFormulaLanguage() })
+watch(locale, () => {
+  refreshCatalogue(); refreshFormulaLanguage()
+  // The profile showcase holds server-side-localised product
+  // snapshots; once it has been loaded it follows the switch too.
+  if (showcaseRequested) loadProfileShowcase()
+})
 onMounted(async () => {
   // Visitor statistics: report this landing and start the heartbeat.
   // The beacon is fire-and-forget, so it runs in demo mode too.
@@ -833,7 +866,7 @@ onMounted(async () => {
     </header>
 
     <!-- Zone nav -->
-    <nav class="zones"><div class="wrap zones-in">
+    <nav class="zones"><div class="wrap zones-in" :style="{ '--zone-basis': zoneBasis }">
       <button v-for="(item, idx) in zones" :key="idx" @click="onNav(item)">{{ item.label }}</button>
       <button v-if="siteConfig.showRfq" class="zones-rfq" @click="requestQuote(null)">{{ t('rfqTitle') }}</button>
     </div></nav>
@@ -1211,7 +1244,14 @@ onMounted(async () => {
       <div class="wrap footer-in">
         <div>
           <p class="logo logo-foot">MixonColor<span class="logo-dot">.</span></p>
-          <p>{{ footerBlurbText }}</p>
+          <p class="footer-blurb">{{ footerBlurbText }}</p>
+          <!-- The note rides under the blurb instead of taking its own
+               grid track: the freed width goes to the blurb (the longest
+               footer text by far), and the note reads as its footnote. -->
+          <div class="footer-note-inline">
+            <p>{{ footerNoteText }}</p>
+            <p v-if="demoMode" class="demo-flag">{{ t('demoFlag') }}</p>
+          </div>
         </div>
         <!-- Link columns from the site config (「页脚」 page in the
              admin); links dispatch through onNav like nav items, and
@@ -1241,11 +1281,6 @@ onMounted(async () => {
         <div v-if="siteConfig.whatsapp || siteConfig.email">
           <h4>{{ t('contact') }}</h4>
           <p><span v-if="siteConfig.whatsapp">{{ t('whatsappLabel') }}<br />{{ siteConfig.whatsapp }}<br /></span><span v-if="siteConfig.email">{{ t('emailLabel') }}<br />{{ siteConfig.email }}</span></p>
-        </div>
-        <div>
-          <h4>{{ t('note') }}</h4>
-          <p>{{ footerNoteText }}</p>
-          <p v-if="demoMode" class="demo-flag">{{ t('demoFlag') }}</p>
         </div>
       </div>
       <p class="wrap copyright">{{ footerCopyrightText }}</p>

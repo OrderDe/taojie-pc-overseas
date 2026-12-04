@@ -73,7 +73,13 @@ body { background: #f3f3f5; }
 .cart-btn b { background: var(--accent); color: #fff; border-radius: 999px; padding: 1px 8px; margin-inline-start: 6px; }
 .zones { background: var(--surface); border-bottom: 1px solid var(--line); }
 .zones-in { display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; }
-.zones-in button { border: 0; background: none; padding: 12px 8px; font-weight: 600; color: var(--ink); flex: 1 1 auto; text-align: center; white-space: nowrap; font-size: 15px; }
+/* Zone items share the row evenly: the flex basis comes from the
+   --zone-basis variable App.vue computes from the item count, so a
+   wrapped nav breaks into two balanced rows instead of packing the
+   first row and stranding one item on the second. A label longer
+   than its basis still takes its content width (automatic minimum
+   size), which only ever shifts the break by one item. */
+.zones-in button { border: 0; background: none; padding: 12px 8px; font-weight: 600; color: var(--ink); flex: 1 1 var(--zone-basis, auto); text-align: center; white-space: nowrap; font-size: 15px; }
 .zones-in button:hover { color: var(--brand); }
 /* Persistent RFQ call-to-action at the end of the zone nav: solid brand
    pill with a soft breathing halo, so the quote entry is always visible
@@ -381,15 +387,20 @@ body { background: #f3f3f5; }
    the previous language's names are not read as current content. */
 .grid { transition: opacity .18s ease; }
 .grid-loading { opacity: .45; pointer-events: none; }
-/* Footer: the live layout has five blocks (blurb, two link columns,
-   contact, note) — give them five tracks with a wider blurb column
-   and slightly smaller blurb type so the columns balance instead of
-   the blurb towering over the rest. Desktop only; the <=1020px
-   single-column rule above still applies below that width. */
+/* Footer: the blurb is by far the longest text, so it gets the
+   widest track and slightly smaller type; the note no longer takes
+   a track of its own — it sits under the blurb as a footnote (see
+   .footer-note-inline), which frees its old track's width for the
+   blurb. Four blocks remain: blurb+note, the config link columns,
+   contact. Desktop only; the <=1020px single-column rule above
+   still applies below that width. */
 @media (min-width: 1021px) {
-  .footer-in { grid-template-columns: 2.7fr 1fr 1fr 1.1fr 1.3fr; }
-  .footer-in > div:first-child p { font-size: 14.5px; line-height: 1.65; }
+  .footer-in { grid-template-columns: 3.4fr 1fr 1fr 1.2fr; }
+  .footer-blurb { font-size: 13.5px; line-height: 1.6; }
 }
+.footer-note-inline { margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255, 255, 255, .14); font-size: 13px; line-height: 1.6; color: #a9a9b2; }
+.footer-note-inline p { margin: 0 0 8px; }
+.footer-note-inline p:last-child { margin-bottom: 0; }
 /* Banner / hero titles sit on a red logo-photo background: deepen
    the shade gradient and add text shadows so the white title stays
    readable whatever the background image is. */
