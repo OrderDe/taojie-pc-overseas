@@ -87,7 +87,12 @@ export function normalizeProduct(raw, idx = 0) {
     // showed a tag even though demo data (which bypasses this function)
     // did.
     tag: String(pick(raw, ['tag'], '')),
-    blurb: String(pick(raw, ['storeInfo', 'description', 'intro', 'keyword'], '')).replace(/<[^>]*>/g, '').slice(0, 160),
+    // No length slice here: this text is the detail page's product
+    // description (its only rendered consumer — cards never show it),
+    // and a hard cut at 160 chars landed mid-word on the page
+    // ("...exclusive h"). The full text renders and wraps in the
+    // detail column however long it is.
+    blurb: String(pick(raw, ['storeInfo', 'description', 'intro', 'keyword'], '')).replace(/<[^>]*>/g, ''),
     specs,
     _raw: raw
   }

@@ -153,13 +153,15 @@ const zones = computed(() => navigationItems(siteConfig,t))
 // with content-sized items a language whose labels run long (en/de)
 // packs 9 items on the first row and strands 1 on the second. The
 // template instead hands CSS a per-item basis sized for
-// ceil(slots / 2) items per row (slots = zone items + the RFQ pill
-// when shown), so a wrapped nav always lands as two near-even rows
-// (10 slots -> 5+5, 11 slots -> 6+5) whatever the label lengths.
+// ceil(items / 2) items per row, so a wrapped nav always lands as
+// two near-even rows (10 items -> 5+5, 11 items -> 6+5) whatever the
+// label lengths. The RFQ pill is NOT a slot any more: it moved to the
+// top bar (round 4), because as a nav slot its long Russian label
+// kept dropping to a third row of its own.
 // Literal numbers only in the calc string — plain CSS calc has
 // always allowed * and / on numbers, var()-based arithmetic has not.
 const zoneBasis = computed(() => {
-  const slots = zones.value.length + (siteConfig.showRfq ? 1 : 0)
+  const slots = zones.value.length
   const perRow = Math.max(1, Math.ceil(slots / 2))
   return `calc((100% - ${(perRow - 1) * 8}px) / ${perRow})`
 })
@@ -868,6 +870,14 @@ onMounted(async () => {
             </span>
           </span>
           <span v-else class="topbar-cur">{{ siteConfig.currency }}</span>
+          <!-- The RFQ pill lives in the top bar, not in the zone nav:
+               three rounds of flex tuning inside the wrapping nav row
+               still stranded it on a third row in Russian (its label is
+               the longest string on the page). The top bar never wraps
+               it into the nav's row plan, so the link row below is at
+               most two rows in every language and the pill keeps one
+               fixed spot. -->
+          <button v-if="siteConfig.showRfq" type="button" class="topbar-rfq" @click="requestQuote(null)">{{ t('rfqTitle') }}</button>
         </span>
       </div>
     </div>
@@ -887,7 +897,6 @@ onMounted(async () => {
     <!-- Zone nav -->
     <nav class="zones"><div class="wrap zones-in" :style="{ '--zone-basis': zoneBasis }">
       <button v-for="(item, idx) in zones" :key="idx" @click="onNav(item)">{{ item.label }}</button>
-      <button v-if="siteConfig.showRfq" class="zones-rfq" @click="requestQuote(null)">{{ t('rfqTitle') }}</button>
     </div></nav>
 
     <main v-if="view === 'home'">
@@ -1290,9 +1299,26 @@ onMounted(async () => {
             <h4>{{ t('buyers') }}</h4><p>{{ t('rfqTitle') }}<br />{{ tx('Distributor Program') }}<br />{{ tx('Private Label') }}<br />{{ tx('Samples') }}</p>
           </div>
         </template>
-        <div v-if="siteConfig.whatsapp || siteConfig.email">
+        <!-- Contact column: every channel the site config actually
+             carries (hotline / WhatsApp / email / WeChat ID / social
+             profiles), each shown only when set. It used to render
+             WhatsApp + email only, which on the live config (WhatsApp
+             empty) left it at two lines — far shorter than the blurb
+             column, with a tall black void under it. Filling it from
+             the existing config data (nothing invented) brings the
+             four column bottoms back together. -->
+        <div v-if="siteConfig.hotline || siteConfig.whatsapp || siteConfig.email || siteConfig.wechat || siteConfig.facebook || siteConfig.tiktok || siteConfig.youtube || siteConfig.instagram">
           <h4>{{ t('contact') }}</h4>
-          <p><span v-if="siteConfig.whatsapp">{{ t('whatsappLabel') }}<br />{{ siteConfig.whatsapp }}<br /></span><span v-if="siteConfig.email">{{ t('emailLabel') }}<br />{{ siteConfig.email }}</span></p>
+          <p>
+            <span v-if="siteConfig.hotline">{{ t('exportHotline') }}<br />{{ siteConfig.hotline }}<br /></span>
+            <span v-if="siteConfig.whatsapp">{{ t('whatsappLabel') }}<br />{{ siteConfig.whatsapp }}<br /></span>
+            <span v-if="siteConfig.email">{{ t('emailLabel') }}<br />{{ siteConfig.email }}<br /></span>
+            <span v-if="siteConfig.wechat">{{ t('wechatLabel') }}<br />{{ siteConfig.wechat }}<br /></span>
+            <a v-if="siteConfig.facebook" :href="siteConfig.facebook" target="_blank" rel="noopener">Facebook<br /></a>
+            <a v-if="siteConfig.tiktok" :href="siteConfig.tiktok" target="_blank" rel="noopener">TikTok<br /></a>
+            <a v-if="siteConfig.youtube" :href="siteConfig.youtube" target="_blank" rel="noopener">YouTube<br /></a>
+            <a v-if="siteConfig.instagram" :href="siteConfig.instagram" target="_blank" rel="noopener">Instagram</a>
+          </p>
         </div>
       </div>
       <!-- Bottom bar: the note and the copyright run full-width under
