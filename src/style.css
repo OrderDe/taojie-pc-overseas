@@ -31,7 +31,7 @@ button { font: inherit; cursor: pointer; }
   --hero: linear-gradient(112deg, #a82e00, #ff5a00 52%, #ffb300); }
 /* F — editorial wholesale: serif, cream, showroom calm */
 .site[data-theme='f'] { --brand: #274435; --brand-2: #476b58; --accent: #b98a2f; --bg: #faf6ef; --surface: #fffdf8;
-  --radius: 8px; --price: 26px; --font: Georgia, 'Times New Roman', serif;
+  --radius: 8px; --price: 26px; --font: 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif;
   --hero: linear-gradient(115deg, #14231c, #274435 58%, #476b58); }
 /* G — port trade: deep blue port, cyan accent */
 .site[data-theme='g'] { --brand: #06335e; --brand-2: #0a5da8; --accent: #00c2d8; --radius: 8px;
