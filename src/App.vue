@@ -1,6 +1,6 @@
 <script setup>
 import { navigationItems } from './utils/navigation'
-import { computed, onMounted, ref, watch } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import ProductCard from './components/ProductCard.vue'
 import CartDrawer from './components/CartDrawer.vue'
 import RfqPanel from './components/RfqPanel.vue'
@@ -446,6 +446,20 @@ const customPageSections = computed(() => (customPage.value?.sections || [])
 // custom content exists at all, the profile view falls back to the
 // storyTitle/storyText text version.
 const profileGallery = computed(() => (siteConfig.profileContent?.gallery || []).filter((u) => typeof u === 'string' && u))
+const profileHeroImages = computed(() => (siteConfig.profileContent?.heroImages || []).filter((u) => typeof u === 'string' && u))
+// Top carousel (admin: 顶部轮播图): advance every 3s while the profile
+// page is on screen; a single always-on interval with guards.
+const heroIdx = ref(0)
+watch(profileHeroImages, () => { heroIdx.value = 0 })
+let heroTimer = null
+onMounted(() => {
+  heroTimer = setInterval(() => {
+    if (view.value !== 'profile' || !profileHasCustom.value) return
+    const n = profileHeroImages.value.length
+    if (n > 1) heroIdx.value = (heroIdx.value + 1) % n
+  }, 3000)
+})
+onBeforeUnmount(() => { if (heroTimer) clearInterval(heroTimer) })
 function sectionParas(s) {
   return String(tx(s?.body) || '').split(/\n+/).map((p) => p.trim()).filter(Boolean)
 }
@@ -534,6 +548,7 @@ function faqParas(f) {
   return String(tx(f?.a) || '').split(/\n+/).map((p) => p.trim()).filter(Boolean)
 }
 const profileHasCustom = computed(() => customSections.value.length > 0 || profileGallery.value.length > 0
+  || profileHeroImages.value.length > 0
   || profileTestimonials.value.length > 0 || profileFaqs.value.length > 0
   || !!tx(profileBanner.value.title) || !!profileBanner.value.image)
 
@@ -1013,6 +1028,13 @@ onMounted(async () => {
         </div>
       </section>
       <main class="wrap profile-page">
+        <div v-if="profileHeroImages.length" class="profile-carousel">
+          <img :src="profileHeroImages[heroIdx]" :alt="t('companyProfile')" />
+          <div v-if="profileHeroImages.length > 1" class="profile-dots">
+            <button v-for="(img, i) in profileHeroImages" :key="i" type="button"
+              :class="{ active: i === heroIdx }" :aria-label="String(i + 1)" @click="heroIdx = i"></button>
+          </div>
+        </div>
         <section v-if="willisCategoryCards.length" id="profile-categories" class="profile-block">
           <h2 class="profile-block-title">{{ t('productCategories') }}</h2>
           <div class="profile-cat-grid">
