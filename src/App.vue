@@ -340,6 +340,16 @@ watch(() => siteConfig.logo, (logo) => {
 
 const langOpen = ref(false)
 const currentLang = computed(() => LANGS.find((l) => l.code === locale.value) || LANGS[0])
+// Pager arrows (round 3): the glyphs are chosen in the template by layout
+// direction — in RTL the previous-page button shows › and next shows ‹.
+// (The old flip-rtl transform never worked on these buttons: they are the
+// only arrows carrying flip-rtl on the <button> element itself instead of
+// an inner span, and as flex items of .formula-pager their display is
+// blockified, so the inline-block transform path that flips the span
+// arrows never applied to the glyph.) Click handlers are unchanged.
+const isRTL = computed(() => locale.value === 'ar')
+const pagerPrevGlyph = computed(() => (isRTL.value ? '›' : '‹'))
+const pagerNextGlyph = computed(() => (isRTL.value ? '‹' : '›'))
 // Soft link: changing the language also brings its default currency
 // along (see LANG_CURRENCY in utils/currency.js). The currency pill
 // stays independently clickable afterwards — a manual pickCurrency is
@@ -1387,9 +1397,9 @@ onMounted(async () => {
             @open="openProduct" @add="addToCart" @quote="requestQuoteChat" />
         </div>
         <div v-if="productsPages > 1" class="formula-pager">
-          <button class="btn btn-ghost btn-sm flip-rtl" :disabled="productsPage <= 1" @click="goProductsPage(productsPage - 1)">‹</button>
+          <button class="btn btn-ghost btn-sm" :disabled="productsPage <= 1" @click="goProductsPage(productsPage - 1)">{{ pagerPrevGlyph }}</button>
           <span class="bidi-ltr">{{ productsPage }} / {{ productsPages }}</span>
-          <button class="btn btn-ghost btn-sm flip-rtl" :disabled="productsPage >= productsPages" @click="goProductsPage(productsPage + 1)">›</button>
+          <button class="btn btn-ghost btn-sm" :disabled="productsPage >= productsPages" @click="goProductsPage(productsPage + 1)">{{ pagerNextGlyph }}</button>
         </div>
       </section>
 
@@ -1583,9 +1593,9 @@ onMounted(async () => {
           </tbody>
         </table>
         <div v-if="formulaPages > 1" class="formula-pager">
-          <button class="btn btn-ghost btn-sm flip-rtl" :disabled="formulaPage <= 1" @click="runFormulaSearch(formulaPage - 1)">‹</button>
+          <button class="btn btn-ghost btn-sm" :disabled="formulaPage <= 1" @click="runFormulaSearch(formulaPage - 1)">{{ pagerPrevGlyph }}</button>
           <span class="bidi-ltr">{{ formulaPage }} / {{ formulaPages }}</span>
-          <button class="btn btn-ghost btn-sm flip-rtl" :disabled="formulaPage >= formulaPages" @click="runFormulaSearch(formulaPage + 1)">›</button>
+          <button class="btn btn-ghost btn-sm" :disabled="formulaPage >= formulaPages" @click="runFormulaSearch(formulaPage + 1)">{{ pagerNextGlyph }}</button>
         </div>
       </template>
       <template v-else>
@@ -1819,9 +1829,9 @@ onMounted(async () => {
         <VideoCard v-for="v in pagedVideos" :key="v.rank" :video="v" />
       </div>
       <div v-if="videosPages > 1" class="formula-pager">
-        <button class="btn btn-ghost btn-sm flip-rtl" :disabled="videosPage <= 1" @click="goVideosPage(videosPage - 1)">‹</button>
+        <button class="btn btn-ghost btn-sm" :disabled="videosPage <= 1" @click="goVideosPage(videosPage - 1)">{{ pagerPrevGlyph }}</button>
         <span class="bidi-ltr">{{ videosPage }} / {{ videosPages }}</span>
-        <button class="btn btn-ghost btn-sm flip-rtl" :disabled="videosPage >= videosPages" @click="goVideosPage(videosPage + 1)">›</button>
+        <button class="btn btn-ghost btn-sm" :disabled="videosPage >= videosPages" @click="goVideosPage(videosPage + 1)">{{ pagerNextGlyph }}</button>
       </div>
     </main>
 

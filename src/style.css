@@ -336,7 +336,15 @@ body { background: #f3f3f5; }
 .formula-table tbody tr { cursor: pointer; }
 .formula-table tbody tr:hover { background: color-mix(in srgb, var(--brand) 6%, transparent); }
 .formula-thumb { width: 64px; height: 44px; object-fit: cover; border-radius: 8px; display: block; }
-.formula-pager { display: flex; gap: 14px; align-items: center; justify-content: center; margin-top: 18px; }
+/* Pagers (products / formula / videos). The container's direction is
+   pinned to LTR so the flex axis never depends on the inherited document
+   direction; in RTL the row is then explicitly reversed, which puts the
+   previous-page button on the right and next on the left — exactly once,
+   with no double-flip risk. The glyphs are swapped in the template
+   (pagerPrevGlyph / pagerNextGlyph in App.vue); no transforms involved.
+   The counter span keeps .bidi-ltr so "1 / 5" stays in LTR order. */
+.formula-pager { display: flex; gap: 14px; align-items: center; justify-content: center; margin-top: 18px; direction: ltr; }
+[dir='rtl'] .formula-pager { flex-direction: row-reverse; }
 .formula-meta { color: var(--muted); margin: 0 0 14px; }
 .formula-photo { max-width: 420px; width: 100%; border-radius: var(--radius); display: block; margin-bottom: 18px; }
 .formula-num { margin-top: 26px; }
