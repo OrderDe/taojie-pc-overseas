@@ -118,6 +118,8 @@ const heroEyebrow = computed(() => localizedConfig(siteConfig.heroEyebrowI18n, s
 // Top-bar announcement: same I18n-first resolution; the built-in
 // i18n announcement remains the theme default when nothing is set.
 const announcementText = computed(() => localizedConfig(siteConfig.announcementI18n, siteConfig.announcement) || t('announcement'))
+const storyTitle = computed(() => localizedConfig(siteConfig.storyTitleI18n, locale.value === 'zh' ? siteConfig.storyTitle : ''))
+const storyText = computed(() => localizedConfig(siteConfig.storyTextI18n, locale.value === 'zh' ? siteConfig.storyText : ''))
 // Hero side column: the contact card (showContact, default on — contact
 // details only, no dealer wording), falling back to the dealer card only
 // when the contact card is off and the dealer card is on. (The RFQ form
@@ -484,7 +486,7 @@ const profileBanner = computed(() => {
     image: typeof o.image === 'string' ? o.image : ''
   }
 })
-const bannerTitle = computed(() => tx(profileBanner.value.title) || siteConfig.storyTitle || t('companyProfile'))
+const bannerTitle = computed(() => tx(profileBanner.value.title) || storyTitle.value || t('companyProfile'))
 const bannerSubtitle = computed(() => tx(profileBanner.value.subtitle))
 
 // Section → layout-slot matching by title keywords. Order matters:
@@ -870,8 +872,8 @@ onMounted(async () => {
 
       <!-- Brand story (all themes) -->
       <section id="story" class="wrap story">
-        <h2>{{ siteConfig.storyTitle || t('storyTitle') }}</h2>
-        <p>{{ siteConfig.storyText || t('storyText') }}</p>
+        <h2>{{ storyTitle || t('storyTitle') }}</h2>
+        <p>{{ storyText || t('storyText') }}</p>
       </section>
 
       <!-- Product grid -->
@@ -1143,8 +1145,8 @@ onMounted(async () => {
         <img v-if="siteConfig.logo" class="profile-logo" :src="siteConfig.logo" alt="TAOJIE" />
         <span v-else class="logo">TAOJIE<span class="logo-dot">.</span></span>
       </div>
-      <h1 class="page-title">{{ siteConfig.storyTitle || t('storyTitle') }}</h1>
-      <p class="profile-story">{{ siteConfig.storyText || t('storyText') }}</p>
+      <h1 class="page-title">{{ storyTitle || t('storyTitle') }}</h1>
+      <p class="profile-story">{{ storyText || t('storyText') }}</p>
       <div v-if="siteConfig.hotline || siteConfig.whatsapp || siteConfig.email" class="profile-contact">
         <p v-if="siteConfig.hotline">{{ t('exportHotline') }}: <b>{{ siteConfig.hotline }}</b></p>
         <p v-if="siteConfig.whatsapp">{{ t('whatsappLabel') }}: <b>{{ siteConfig.whatsapp }}</b></p>

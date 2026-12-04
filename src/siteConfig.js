@@ -34,6 +34,8 @@ export const siteConfig = reactive({
   hotline: '', // export hotline phone shown on the dealer card
   storyTitle: '', // brand story title (theme F section)
   storyText: '', // brand story body text
+  storyTitleI18n: {}, // brand story title per language ({lang: text})
+  storyTextI18n: {}, // brand story body text per language ({lang: text})
   profileUrl: 'https://williscarpaint.com/', // legacy: the profile page used to iframe this URL; kept only so old config files still parse — the storefront no longer reads it (profile is a native page now)
   profileContent: { banner: { title: {}, subtitle: {}, image: '' }, heroImages: [], sections: [], gallery: [], faqs: [], testimonials: [] }, // company profile content (native page): banner { title/subtitle: {lang: text}, image } (hero carousel URLs kept for data compatibility — the current layout no longer renders them), sections [{ title/body: {lang: text} (body paragraphs split on blank lines), bullets: [{lang: text}], image }], gallery URLs, faqs [{ q/a: {lang: text} }], testimonials [{ name, text: {lang: text} }]
   // "Start Chat with" floating panel (SocialWidget): full profile URLs;
