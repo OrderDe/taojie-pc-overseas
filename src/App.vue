@@ -868,8 +868,8 @@ onMounted(async () => {
         </div>
       </section>
 
-      <!-- Brand story (theme F) -->
-      <section v-if="theme === 'f'" id="story" class="wrap story">
+      <!-- Brand story (all themes) -->
+      <section id="story" class="wrap story">
         <h2>{{ siteConfig.storyTitle || t('storyTitle') }}</h2>
         <p>{{ siteConfig.storyText || t('storyText') }}</p>
       </section>
