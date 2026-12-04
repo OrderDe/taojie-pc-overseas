@@ -1388,7 +1388,7 @@ onMounted(async () => {
         </div>
         <div v-if="productsPages > 1" class="formula-pager">
           <button class="btn btn-ghost btn-sm flip-rtl" :disabled="productsPage <= 1" @click="goProductsPage(productsPage - 1)">‹</button>
-          <span>{{ productsPage }} / {{ productsPages }}</span>
+          <span class="bidi-ltr">{{ productsPage }} / {{ productsPages }}</span>
           <button class="btn btn-ghost btn-sm flip-rtl" :disabled="productsPage >= productsPages" @click="goProductsPage(productsPage + 1)">›</button>
         </div>
       </section>
@@ -1584,7 +1584,7 @@ onMounted(async () => {
         </table>
         <div v-if="formulaPages > 1" class="formula-pager">
           <button class="btn btn-ghost btn-sm flip-rtl" :disabled="formulaPage <= 1" @click="runFormulaSearch(formulaPage - 1)">‹</button>
-          <span>{{ formulaPage }} / {{ formulaPages }}</span>
+          <span class="bidi-ltr">{{ formulaPage }} / {{ formulaPages }}</span>
           <button class="btn btn-ghost btn-sm flip-rtl" :disabled="formulaPage >= formulaPages" @click="runFormulaSearch(formulaPage + 1)">›</button>
         </div>
       </template>
@@ -1819,9 +1819,9 @@ onMounted(async () => {
         <VideoCard v-for="v in pagedVideos" :key="v.rank" :video="v" />
       </div>
       <div v-if="videosPages > 1" class="formula-pager">
-        <button class="btn btn-ghost btn-sm" :disabled="videosPage <= 1" @click="goVideosPage(videosPage - 1)">‹</button>
-        <span>{{ videosPage }} / {{ videosPages }}</span>
-        <button class="btn btn-ghost btn-sm" :disabled="videosPage >= videosPages" @click="goVideosPage(videosPage + 1)">›</button>
+        <button class="btn btn-ghost btn-sm flip-rtl" :disabled="videosPage <= 1" @click="goVideosPage(videosPage - 1)">‹</button>
+        <span class="bidi-ltr">{{ videosPage }} / {{ videosPages }}</span>
+        <button class="btn btn-ghost btn-sm flip-rtl" :disabled="videosPage >= videosPages" @click="goVideosPage(videosPage + 1)">›</button>
       </div>
     </main>
 
@@ -1903,7 +1903,7 @@ onMounted(async () => {
     </main>
 
     <main v-else-if="view === 'article' && currentArticle" class="wrap docs-page article-page" @contextmenu.prevent @copy.prevent @cut.prevent @dragstart.prevent>
-      <button class="btn btn-ghost btn-sm" @click="openNews">← {{ newsStr.backList }}</button>
+      <button class="btn btn-ghost btn-sm" @click="openNews"><span class="flip-rtl">←</span> {{ newsStr.backList }}</button>
       <h1 class="page-title article-title">{{ articleTitle(currentArticle) }}</h1>
       <img class="article-cover" :src="currentArticle.cover" :alt="articleTitle(currentArticle)" />
       <div class="article-points">

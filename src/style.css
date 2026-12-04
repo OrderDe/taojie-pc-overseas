@@ -526,6 +526,14 @@ body { background: #f3f3f5; }
   .ha-searchform { width: 100%; }
 }
 
-/* RTL: directional arrows and chevrons mirror; hero copy keeps its punctuation on the correct side in mixed-direction text. */
+/* RTL: directional arrows and chevrons mirror; hero copy keeps its punctuation on the correct side in mixed-direction text.
+   The arrow glyphs used here (‹ › → ←) are Bidi_Mirrored characters: inside RTL text the
+   bidi algorithm already mirrors them once, which exactly cancels a plain scaleX(-1)
+   transform — the old rule's net effect was zero and the glyphs never flipped. Isolating
+   each arrow in its own LTR context stops the bidi mirror so the transform flips it once. */
+.flip-rtl { direction: ltr; unicode-bidi: isolate; }
 [dir='rtl'] .flip-rtl { display: inline-block; transform: scaleX(-1); }
 .ha-hero h1, .ha-sub { unicode-bidi: plaintext; }
+/* Page counters ("3 / 22") keep LTR order in every language: in RTL the bidi
+   algorithm would otherwise render them as "22 / 3". */
+.bidi-ltr { direction: ltr; unicode-bidi: isolate; display: inline-block; }
