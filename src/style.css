@@ -83,11 +83,16 @@ body { background: #f3f3f5; }
 .zones-in button:hover { color: var(--brand); }
 /* Persistent RFQ call-to-action at the end of the zone nav: solid brand
    pill with a soft breathing halo, so the quote entry is always visible
-   next to the nav items. margin-inline-start:auto pins it to the row's
-   end; flex-wrap on .zones-in lets nav items wrap on narrow screens
-   instead of squeezing the CTA out. Same showRfq kill-switch and the
-   same requestQuote() handler as the catalogue RFQ button. */
-.zones-in button.zones-rfq { margin-inline-start: auto; flex: none; align-self: center; background: var(--brand); color: #fff; border-radius: 999px; padding: 8px 20px; font-weight: 700; white-space: nowrap; animation: rfq-pulse 2s ease-out infinite; }
+   next to the nav items. It takes part in the same per-slot flex basis
+   as the zone buttons (--zone-basis counts it as a slot), so the nav
+   wraps to at most two near-even rows in every language; as a natural-
+   width flex:none item its long translations (ru: «Запрос
+   коммерческого предложения») overflowed the row plan and dropped to
+   a third row of their own. Its label may wrap inside the slot —
+   the longest single word still fits the slot width. Same showRfq
+   kill-switch and the same requestQuote() handler as the catalogue
+   RFQ button. */
+.zones-in button.zones-rfq { flex: 1 1 var(--zone-basis, auto); align-self: center; background: var(--brand); color: #fff; border-radius: 999px; padding: 8px 14px; font-weight: 700; white-space: normal; text-align: center; line-height: 1.3; animation: rfq-pulse 2s ease-out infinite; }
 .zones-in button.zones-rfq:hover { color: #fff; filter: brightness(1.08); }
 @keyframes rfq-pulse { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--brand) 45%, transparent); } 70% { box-shadow: 0 0 0 9px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
 @media (prefers-reduced-motion: reduce) { .zones-in button.zones-rfq { animation: none; } }
@@ -388,19 +393,21 @@ body { background: #f3f3f5; }
 .grid { transition: opacity .18s ease; }
 .grid-loading { opacity: .45; pointer-events: none; }
 /* Footer: the blurb is by far the longest text, so it gets the
-   widest track and slightly smaller type; the note no longer takes
-   a track of its own — it sits under the blurb as a footnote (see
-   .footer-note-inline), which frees its old track's width for the
-   blurb. Four blocks remain: blurb+note, the config link columns,
-   contact. Desktop only; the <=1020px single-column rule above
-   still applies below that width. */
+   widest track and slightly smaller type. The note and the copyright
+   no longer stack inside the blurb column (that made the column far
+   taller than the link/contact columns); they run as a full-width
+   bottom bar under the grid — see .footer-bottom. Four blocks remain
+   in the grid: blurb, the config link columns, contact. Desktop only;
+   the <=1020px single-column rule above still applies below that
+   width. */
 @media (min-width: 1021px) {
-  .footer-in { grid-template-columns: 3.4fr 1fr 1fr 1.2fr; }
-  .footer-blurb { font-size: 13.5px; line-height: 1.6; }
+  .footer-in { grid-template-columns: 3.8fr 1fr 1fr 1.2fr; }
+  .footer-blurb { font-size: 13px; line-height: 1.6; }
 }
-.footer-note-inline { margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255, 255, 255, .14); font-size: 13px; line-height: 1.6; color: #a9a9b2; }
-.footer-note-inline p { margin: 0 0 8px; }
-.footer-note-inline p:last-child { margin-bottom: 0; }
+.footer-bottom { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 32px; justify-content: space-between; border-top: 1px solid rgba(255, 255, 255, .14); margin-top: 24px; padding-top: 16px; padding-bottom: 24px; }
+.footer-note-bar { margin: 0; flex: 1 1 420px; font-size: 13px; line-height: 1.6; color: #a9a9b2; }
+.footer-note-bar .demo-flag { margin-inline-start: 12px; }
+.footer-bottom .copyright { margin: 0; padding-bottom: 0; }
 /* Banner / hero titles sit on a red logo-photo background: deepen
    the shade gradient and add text shadows so the white title stays
    readable whatever the background image is. */

@@ -48,13 +48,32 @@ const selectedNegotiable = computed(() => showAsNegotiable(selected.value))
 const expandedCategoryIds = ref(new Set())
 const navigationCategories = computed(() => {
   const result = []
-  const walk = (parentId) => {
+  const walk = (parentId, parentName) => {
     for (const c of categories.value.filter(row => String(row.parentId || '') === parentId)) {
-      result.push({ ...c, hasChildren: categories.value.some(row => String(row.parentId || '') === String(c.id)) })
-      if (expandedCategoryIds.value.has(String(c.id))) walk(String(c.id))
+      // The category tree contains same-name parent/child pairs (the
+      // child merely restates the parent — e.g. «2K СЕРИЯ ОЧИСТКИ»
+      // under «2K СЕРИЯ ОЧИСТКИ»); in the rail those render as two
+      // identical buttons in a row, which reads as one duplicated
+      // label. The stored names themselves are single (verified
+      // against the API in every language), so the fix is here, not
+      // in the data: the parent row stays as the filter entry (its
+      // product count aggregates the child's), the restating child
+      // row is skipped — its own children are still walked, with its
+      // name as their comparison parent.
+      const name = String(c.name || '').trim()
+      if (!parentName || name !== parentName) {
+        result.push({ ...c, hasChildren: hasVisibleChildren(c) })
+      }
+      if (expandedCategoryIds.value.has(String(c.id))) walk(String(c.id), name)
     }
   }
-  walk('')
+  // A category whose only children are same-name restatements (or
+  // subtrees of them) has nothing to expand to once those rows are
+  // skipped, so it must not carry an expand chevron either.
+  const hasVisibleChildren = (c) => categories.value
+    .filter(row => String(row.parentId || '') === String(c.id))
+    .some(kid => String(kid.name || '').trim() !== String(c.name || '').trim() || hasVisibleChildren(kid))
+  walk('', null)
   return result
 })
 const cart = ref([])
@@ -1245,13 +1264,6 @@ onMounted(async () => {
         <div>
           <p class="logo logo-foot">MixonColor<span class="logo-dot">.</span></p>
           <p class="footer-blurb">{{ footerBlurbText }}</p>
-          <!-- The note rides under the blurb instead of taking its own
-               grid track: the freed width goes to the blurb (the longest
-               footer text by far), and the note reads as its footnote. -->
-          <div class="footer-note-inline">
-            <p>{{ footerNoteText }}</p>
-            <p v-if="demoMode" class="demo-flag">{{ t('demoFlag') }}</p>
-          </div>
         </div>
         <!-- Link columns from the site config (「页脚」 page in the
              admin); links dispatch through onNav like nav items, and
@@ -1283,7 +1295,15 @@ onMounted(async () => {
           <p><span v-if="siteConfig.whatsapp">{{ t('whatsappLabel') }}<br />{{ siteConfig.whatsapp }}<br /></span><span v-if="siteConfig.email">{{ t('emailLabel') }}<br />{{ siteConfig.email }}</span></p>
         </div>
       </div>
-      <p class="wrap copyright">{{ footerCopyrightText }}</p>
+      <!-- Bottom bar: the note and the copyright run full-width under
+           the columns (note at the start, copyright at the end) instead
+           of stacking inside the blurb column — stacked there, they
+           made that one column far taller than the link/contact
+           columns and left a tall black void under the rest. -->
+      <div class="wrap footer-bottom">
+        <p class="footer-note-bar">{{ footerNoteText }}<span v-if="demoMode" class="demo-flag">{{ t('demoFlag') }}</span></p>
+        <p class="copyright">{{ footerCopyrightText }}</p>
+      </div>
     </footer>
 
     <!-- RFQ modal: the 免费获取报价 form as a global overlay (replaces the
