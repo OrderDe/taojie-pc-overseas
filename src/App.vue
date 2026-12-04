@@ -1202,7 +1202,7 @@ onMounted(async () => {
     <footer class="footer">
       <div class="wrap footer-in">
         <div>
-          <p class="logo logo-foot">TAOJIE<span class="logo-dot">.</span></p>
+          <p class="logo logo-foot">MixonColor<span class="logo-dot">.</span></p>
           <p>{{ footerBlurbText }}</p>
         </div>
         <!-- Link columns from the site config (「页脚」 page in the

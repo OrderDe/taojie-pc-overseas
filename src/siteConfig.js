@@ -206,5 +206,5 @@ export async function loadSiteConfig() {
   // 2) Overseas backend config endpoint — wins when reachable, so the
   //    admin can later switch to API-managed config without a rebuild.
   const base = (import.meta.env?.VITE_API_BASE || '/api').replace(/\/$/, '')
-  mergeConfig(await fetchJsonWithTimeout(`${base}/site-config`, 2500))
+  mergeConfig(await fetchJsonWithTimeout(`${base}/site-config`, 10000))
 }
