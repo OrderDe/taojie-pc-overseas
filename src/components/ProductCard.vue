@@ -1,6 +1,6 @@
 <script setup>
 import { computed } from 'vue'
-import { t, tx, specKeyLabel } from '../i18n.js'
+import { t, tx, specKeyLabel, collapseCategoryPath } from '../i18n.js'
 import { siteConfig } from '../siteConfig.js'
 import { formatPrice } from '../utils/currency.js'
 import { showAsNegotiable } from '../utils/pricing.js'
@@ -25,7 +25,7 @@ const unitLabel = computed(() => {
       <span class="card-spectrum"></span>
     </div>
     <div class="card-body">
-      <p class="card-cat">{{ tx(product.category) }}</p>
+      <p class="card-cat">{{ collapseCategoryPath(tx(product.category)) }}</p>
       <h3 class="card-name">{{ tx(product.name) }}</h3>
 
       <!-- Theme D: spec rows on the card -->

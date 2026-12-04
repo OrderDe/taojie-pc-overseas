@@ -12,13 +12,28 @@
 // 2026-12-03 (later): 10 colour films rebuilt entirely from the owner's
 // own materials (the branded originals were dropped for good) were
 // inserted right after the intro film at ranks 13-22.
-export const VIDEOS = [    {
+export const VIDEOS = [
+  {
     "rank": 1,
     "title": "Our Factory Gate — Wengyuan County, Shaoguan, Guangdong",
     "src": "/media/factory-gate.mp4",
     "poster": "/media/posters/factory-gate.jpg",
     "views": 0,
-    "duration": 15
+    "duration": 15,
+    "titles": {
+      "en": "Our Factory Gate — Wengyuan County, Shaoguan, Guangdong",
+      "zh": "我们的工厂大门 — 广东韶关翁源县",
+      "es": "La puerta de nuestra fábrica — Wengyuan, Shaoguan, Guangdong",
+      "fr": "La porte de notre usine — Wengyuan, Shaoguan, Guangdong",
+      "pt": "O portão da nossa fábrica — Wengyuan, Shaoguan, Guangdong",
+      "de": "Unser Fabriktor — Wengyuan, Shaoguan, Guangdong",
+      "ru": "Ворота нашего завода — уезд Вэнъюань, Шаогуань, Гуандун",
+      "ar": "بوابة مصنعنا — ونغيوان، شاوغوان، غوانغدونغ",
+      "th": "ประตูโรงงานของเรา — เหวินหยวน เสากวน กวางตุ้ง",
+      "vi": "Cổng nhà máy của chúng tôi — Wengyuan, Shaoguan, Quảng Đông",
+      "id": "Gerbang Pabrik Kami — Wengyuan, Shaoguan, Guangdong",
+      "ms": "Pintu Kilang Kami — Wengyuan, Shaoguan, Guangdong"
+    }
   },
   {
     "rank": 2,
@@ -26,7 +41,21 @@ export const VIDEOS = [    {
     "src": "/media/factory-exterior.mp4",
     "poster": "/media/posters/factory-exterior.jpg",
     "views": 0,
-    "duration": 15
+    "duration": 15,
+    "titles": {
+      "en": "Factory Exterior — Shaoguan Sunyes Chemical, Our Production Base",
+      "zh": "工厂外观 — 韶关三叶化学，我们的生产基地",
+      "es": "Exterior de la fábrica — Shaoguan Sunyes Chemical, nuestra base de producción",
+      "fr": "Extérieur de l'usine — Shaoguan Sunyes Chemical, notre base de production",
+      "pt": "Exterior da fábrica — Shaoguan Sunyes Chemical, nossa base de produção",
+      "de": "Fabrik von außen — Shaoguan Sunyes Chemical, unser Produktionsstandort",
+      "ru": "Завод снаружи — Shaoguan Sunyes Chemical, наша производственная база",
+      "ar": "المصنع من الخارج — Shaoguan Sunyes Chemical، قاعدة الإنتاج لدينا",
+      "th": "ภายนอกโรงงาน — Shaoguan Sunyes Chemical ฐานการผลิตของเรา",
+      "vi": "Bên ngoài nhà máy — Shaoguan Sunyes Chemical, cơ sở sản xuất của chúng tôi",
+      "id": "Eksterior Pabrik — Shaoguan Sunyes Chemical, Basis Produksi Kami",
+      "ms": "Bahagian Luar Kilang — Shaoguan Sunyes Chemical, Pangkalan Pengeluaran Kami"
+    }
   },
   {
     "rank": 3,
@@ -34,7 +63,21 @@ export const VIDEOS = [    {
     "src": "/media/mixing-tanks.mp4",
     "poster": "/media/posters/mixing-tanks.jpg",
     "views": 0,
-    "duration": 15
+    "duration": 15,
+    "titles": {
+      "en": "Inside the Mixing Hall — Stainless Toner Tanks in Rows",
+      "zh": "调漆车间内景 — 不锈钢色母罐整齐排列",
+      "es": "Dentro de la sala de mezcla — tanques de colorante de acero inoxidable en fila",
+      "fr": "Dans la salle de mélange — cuves de colorant en inox alignées",
+      "pt": "Dentro da sala de mistura — tanques de corante em inox enfileirados",
+      "de": "In der Mischhalle — Edelstahl-Farbtonbehälter in Reihen",
+      "ru": "Внутри цеха смешивания — ряды ёмкостей из нержавейки с колером",
+      "ar": "داخل قاعة الخلط — خزانات ألوان أساسية من الستانلس مصفوفة",
+      "th": "ภายในห้องผสมสี — ถังแม่สีสเตนเลสเรียงเป็นแถว",
+      "vi": "Bên trong phòng pha màu — hàng thùng sơn màu inox",
+      "id": "Di Dalam Ruang Pencampuran — Tangki Toner Stainless Berjajar",
+      "ms": "Di Dalam Dewan Bancuhan — Tangki Toner Keluli Tahan Karat Berbaris"
+    }
   },
   {
     "rank": 4,
@@ -42,7 +85,21 @@ export const VIDEOS = [    {
     "src": "/media/warehouse-drums.mp4",
     "poster": "/media/posters/warehouse-drums.jpg",
     "views": 0,
-    "duration": 5
+    "duration": 5,
+    "titles": {
+      "en": "Raw Material Warehouse — Drums Ready for Production",
+      "zh": "原料仓库 — 铁桶就位，随时投产",
+      "es": "Almacén de materias primas — bidones listos para producción",
+      "fr": "Entrepôt de matières premières — fûts prêts pour la production",
+      "pt": "Armazém de matérias-primas — tambores prontos para a produção",
+      "de": "Rohstofflager — Fässer bereit für die Produktion",
+      "ru": "Склад сырья — бочки готовы к производству",
+      "ar": "مستودع المواد الخام — براميل جاهزة للإنتاج",
+      "th": "คลังวัตถุดิบ — ถังพร้อมสำหรับการผลิต",
+      "vi": "Kho nguyên liệu — thùng phuy sẵn sàng cho sản xuất",
+      "id": "Gudang Bahan Baku — Drum Siap Produksi",
+      "ms": "Gudang Bahan Mentah — Tong Sedia untuk Pengeluaran"
+    }
   },
   {
     "rank": 5,
@@ -50,7 +107,21 @@ export const VIDEOS = [    {
     "src": "/media/filling-hardener.mp4",
     "poster": "/media/posters/filling-hardener.jpg",
     "views": 0,
-    "duration": 10
+    "duration": 10,
+    "titles": {
+      "en": "Filling Line: COOLVI C-300 Fast Dry Hardener",
+      "zh": "灌装线：COOLVI C-300 快干固化剂",
+      "es": "Línea de llenado: endurecedor rápido COOLVI C-300",
+      "fr": "Ligne de remplissage : durcisseur rapide COOLVI C-300",
+      "pt": "Linha de envase: endurecedor rápido COOLVI C-300",
+      "de": "Abfülllinie: COOLVI C-300 Schnellhärter",
+      "ru": "Линия розлива: быстрый отвердитель COOLVI C-300",
+      "ar": "خط التعبئة: مصلّب سريع الجفاف COOLVI C-300",
+      "th": "สายการบรรจุ: สารเร่งแห้งเร็ว COOLVI C-300",
+      "vi": "Dây chuyền chiết rót: chất đóng rắn khô nhanh COOLVI C-300",
+      "id": "Lini Pengisian: Pengeras Cepat Kering COOLVI C-300",
+      "ms": "Talian Pengisian: Pengeras Cepat Kering COOLVI C-300"
+    }
   },
   {
     "rank": 6,
@@ -58,7 +129,21 @@ export const VIDEOS = [    {
     "src": "/media/filling-clearcoat.mp4",
     "poster": "/media/posters/filling-clearcoat.jpg",
     "views": 0,
-    "duration": 8
+    "duration": 8,
+    "titles": {
+      "en": "Filling Line: COOLVI B-9800 High Gloss Clearcoat",
+      "zh": "灌装线：COOLVI B-9800 高光清漆",
+      "es": "Línea de llenado: barniz de alto brillo COOLVI B-9800",
+      "fr": "Ligne de remplissage : vernis haute brillance COOLVI B-9800",
+      "pt": "Linha de envase: verniz de alto brilho COOLVI B-9800",
+      "de": "Abfülllinie: COOLVI B-9800 Hochglanz-Klarlack",
+      "ru": "Линия розлива: высокоглянцевый лак COOLVI B-9800",
+      "ar": "خط التعبئة: ورنيش عالي اللمعان COOLVI B-9800",
+      "th": "สายการบรรจุ: เคลียร์โค้ทเงาสูง COOLVI B-9800",
+      "vi": "Dây chuyền chiết rót: sơn bóng độ bóng cao COOLVI B-9800",
+      "id": "Lini Pengisian: Clear Coat Kilap Tinggi COOLVI B-9800",
+      "ms": "Talian Pengisian: Lapisan Jernih Berkilat Tinggi COOLVI B-9800"
+    }
   },
   {
     "rank": 7,
@@ -66,7 +151,21 @@ export const VIDEOS = [    {
     "src": "/media/filling-b400.mp4",
     "poster": "/media/posters/filling-b400.jpg",
     "views": 0,
-    "duration": 12
+    "duration": 12,
+    "titles": {
+      "en": "Filling Line: COOLVI B-400",
+      "zh": "灌装线：COOLVI B-400",
+      "es": "Línea de llenado: COOLVI B-400",
+      "fr": "Ligne de remplissage : COOLVI B-400",
+      "pt": "Linha de envase: COOLVI B-400",
+      "de": "Abfülllinie: COOLVI B-400",
+      "ru": "Линия розлива: COOLVI B-400",
+      "ar": "خط التعبئة: COOLVI B-400",
+      "th": "สายการบรรจุ: COOLVI B-400",
+      "vi": "Dây chuyền chiết rót: COOLVI B-400",
+      "id": "Lini Pengisian: COOLVI B-400",
+      "ms": "Talian Pengisian: COOLVI B-400"
+    }
   },
   {
     "rank": 8,
@@ -74,7 +173,21 @@ export const VIDEOS = [    {
     "src": "/media/mooncolor-warehouse.mp4",
     "poster": "/media/posters/mooncolor-warehouse.jpg",
     "views": 0,
-    "duration": 7
+    "duration": 7,
+    "titles": {
+      "en": "MoonColor Warehouse — Our Company's Brand for Home & Building Coatings",
+      "zh": "MoonColor 仓库 — 本公司家装与建筑涂料品牌",
+      "es": "Almacén MoonColor — la marca de nuestra empresa para hogar y construcción",
+      "fr": "Entrepôt MoonColor — la marque de notre entreprise pour la maison et le bâtiment",
+      "pt": "Armazém MoonColor — a marca da nossa empresa para casa e construção",
+      "de": "MoonColor Lager — die Marke unseres Unternehmens für Haus- und Baubeschichtungen",
+      "ru": "Склад MoonColor — бренд нашей компании для дома и строительства",
+      "ar": "مستودع MoonColor — علامة شركتنا لطلاءات المنازل والمباني",
+      "th": "คลัง MoonColor — แบรนด์ของบริษัทเราสำหรับสีบ้านและอาคาร",
+      "vi": "Kho MoonColor — thương hiệu của công ty chúng tôi cho sơn nhà và xây dựng",
+      "id": "Gudang MoonColor — Merek Perusahaan Kami untuk Pelapis Rumah & Bangunan",
+      "ms": "Gudang MoonColor — Jenama Syarikat Kami untuk Salutan Rumah & Bangunan"
+    }
   },
   {
     "rank": 9,
@@ -82,7 +195,21 @@ export const VIDEOS = [    {
     "src": "/media/qimo-copper-pearl.mp4",
     "poster": "/media/posters/qimo-copper-pearl.jpg",
     "views": 0,
-    "duration": 12
+    "duration": 12,
+    "titles": {
+      "en": "Copper Pearl — Pouring a Fresh Batch",
+      "zh": "铜珍珠 — 倾倒新调的一批",
+      "es": "Perla cobre — vertiendo un lote recién mezclado",
+      "fr": "Perle cuivre — versement d’un lot fraîchement mélangé",
+      "pt": "Pérola cobre — despejando um lote recém-misturado",
+      "de": "Kupfer-Perleffekt — eine frische Charge wird gegossen",
+      "ru": "Медный жемчуг — разливаем свежую партию",
+      "ar": "لؤلؤ نحاسي — سكب دفعة جديدة",
+      "th": "ไข่มุกทองแดง — เทสีชุดที่เพิ่งผสมใหม่",
+      "vi": "Ngọc trai đồng — đang rót một mẻ mới pha",
+      "id": "Mutiara Tembaga — Menuang Batch Baru",
+      "ms": "Mutiara Tembaga — Menuang Kelompok Baru"
+    }
   },
   {
     "rank": 10,
@@ -90,7 +217,21 @@ export const VIDEOS = [    {
     "src": "/media/stone-paint-cards.mp4",
     "poster": "/media/posters/stone-paint-cards.jpg",
     "views": 0,
-    "duration": 15
+    "duration": 15,
+    "titles": {
+      "en": "Stone Paint Colour Cards — Building Coatings Range",
+      "zh": "真石漆色卡 — 建筑涂料系列",
+      "es": "Cartas de color de pintura piedra — gama de recubrimientos para construcción",
+      "fr": "Nuanciers de peinture pierre — gamme de revêtements bâtiment",
+      "pt": "Cartelas de cor de tinta pedra — linha de revestimentos para construção",
+      "de": "Steinputz-Farbkarten — Sortiment für Baubeschichtungen",
+      "ru": "Карты цветов каменной краски — линейка строительных покрытий",
+      "ar": "بطاقات ألوان دهان الحجر — مجموعة طلاءات المباني",
+      "th": "แผ่นตัวอย่างสีสโตนเพนท์ — ชุดสีเคลือบอาคาร",
+      "vi": "Bảng màu sơn đá — dòng sơn xây dựng",
+      "id": "Kartu Warna Cat Batu — Rangkaian Pelapis Bangunan",
+      "ms": "Kad Warna Cat Batu — Rangkaian Salutan Bangunan"
+    }
   },
   {
     "rank": 11,
@@ -98,7 +239,21 @@ export const VIDEOS = [    {
     "src": "/media/showroom-interior.mp4",
     "poster": "/media/posters/showroom-interior.jpg",
     "views": 0,
-    "duration": 15
+    "duration": 15,
+    "titles": {
+      "en": "Inside the Showroom — Wall Finishes on Display",
+      "zh": "展厅内景 — 墙面效果展示中",
+      "es": "Dentro del showroom — acabados de pared en exhibición",
+      "fr": "Dans le showroom — finitions murales exposées",
+      "pt": "Dentro do showroom — acabamentos de parede em exibição",
+      "de": "Im Showroom — Wandoberflächen zur Ansicht",
+      "ru": "Внутри шоурума — образцы отделки стен",
+      "ar": "داخل صالة العرض — تشطيبات الجدران معروضة",
+      "th": "ภายในโชว์รูม — ผิวผนังจัดแสดง",
+      "vi": "Bên trong phòng trưng bày — các bề mặt tường đang được giới thiệu",
+      "id": "Di Dalam Showroom — Finishing Dinding Dipamerkan",
+      "ms": "Di Dalam Bilik Pameran — Kemasan Dinding Dipamerkan"
+    }
   },
   {
     "rank": 12,
@@ -106,7 +261,21 @@ export const VIDEOS = [    {
     "src": "/media/intro-ryan.mp4",
     "poster": "/media/posters/intro-ryan.jpg",
     "views": 0,
-    "duration": 47
+    "duration": 47,
+    "titles": {
+      "en": "Meet Ryan — Owner of Car Paint Factory (Wengyuan, Guangdong, China)",
+      "zh": "认识 Ryan — 汽车漆工厂老板（中国广东翁源）",
+      "es": "Conoce a Ryan — propietario de Car Paint Factory (Wengyuan, Guangdong, China)",
+      "fr": "Rencontrez Ryan — propriétaire de Car Paint Factory (Wengyuan, Guangdong, Chine)",
+      "pt": "Conheça Ryan — proprietário da Car Paint Factory (Wengyuan, Guangdong, China)",
+      "de": "Lernen Sie Ryan kennen — Inhaber von Car Paint Factory (Wengyuan, Guangdong, China)",
+      "ru": "Знакомьтесь, Ryan — владелец Car Paint Factory (Вэнъюань, Гуандун, Китай)",
+      "ar": "تعرّف على Ryan — مالك Car Paint Factory (ونغيوان، غوانغدونغ، الصين)",
+      "th": "พบกับ Ryan — เจ้าของ Car Paint Factory (เหวินหยวน กวางตุ้ง จีน)",
+      "vi": "Gặp gỡ Ryan — chủ của Car Paint Factory (Wengyuan, Quảng Đông, Trung Quốc)",
+      "id": "Kenalan dengan Ryan — Pemilik Car Paint Factory (Wengyuan, Guangdong, Tiongkok)",
+      "ms": "Temui Ryan — Pemilik Car Paint Factory (Wengyuan, Guangdong, China)"
+    }
   },
   {
     "rank": 13,
@@ -114,7 +283,21 @@ export const VIDEOS = [    {
     "src": "/media/rank09-own.mp4",
     "poster": "/media/posters/rank09-own.jpg",
     "views": 0,
-    "duration": 31
+    "duration": 31,
+    "titles": {
+      "en": "Deep Blue Metallic — Rich Colour, Fresh Off Our Mixing Bench",
+      "zh": "深蓝金属漆 — 色泽浓郁，刚下调色台",
+      "es": "Azul intenso metalizado — color rico, recién salido de nuestro banco de mezcla",
+      "fr": "Bleu profond métallisé — couleur riche, fraîchement préparée à notre établi",
+      "pt": "Azul profundo metálico — cor rica, recém-saída da nossa bancada de mistura",
+      "de": "Tiefblau Metallic — satte Farbe, frisch von unserer Mischbank",
+      "ru": "Глубокий синий металлик — насыщенный цвет, только со стола колориста",
+      "ar": "أزرق معدني عميق — لون غني، مباشرة من طاولة الخلط",
+      "th": "น้ำเงินเข้มเมทัลลิก — สีเข้มสวย สดจากโต๊ะผสมสีของเรา",
+      "vi": "Xanh dương đậm ánh kim — màu sắc đậm, vừa rời bàn pha màu",
+      "id": "Biru Tua Metalik — Warna Kaya, Baru Turun dari Meja Pencampuran",
+      "ms": "Biru Gelap Metalik — Warna Kaya, Baru Turun dari Meja Bancuhan"
+    }
   },
   {
     "rank": 14,
@@ -122,7 +305,21 @@ export const VIDEOS = [    {
     "src": "/media/rank16-own.mp4",
     "poster": "/media/posters/rank16-own.jpg",
     "views": 0,
-    "duration": 31
+    "duration": 31,
+    "titles": {
+      "en": "Crystal Purple Pearl — Special Effect Colour That Shifts in the Light",
+      "zh": "水晶紫珍珠 — 随光变色的特效色",
+      "es": "Perla púrpura cristal — color de efecto especial que cambia con la luz",
+      "fr": "Perle violet cristal — couleur à effet spécial qui change avec la lumière",
+      "pt": "Pérola roxa cristal — cor de efeito especial que muda com a luz",
+      "de": "Kristallviolett-Perleffekt — Spezialfarbe, die sich im Licht verändert",
+      "ru": "Хрустальный фиолетовый жемчуг — спецэффект, меняющийся на свету",
+      "ar": "لؤلؤ بنفسجي كريستالي — لون بتأثير خاص يتغير مع الضوء",
+      "th": "ไข่มุกม่วงคริสตัล — สีเอฟเฟกต์พิเศษที่เปลี่ยนตามแสง",
+      "vi": "Ngọc trai tím pha lê — màu hiệu ứng đặc biệt thay đổi theo ánh sáng",
+      "id": "Mutiara Ungu Kristal — Warna Efek Khusus yang Berubah Mengikuti Cahaya",
+      "ms": "Mutiara Ungu Kristal — Warna Kesan Khas yang Berubah Mengikut Cahaya"
+    }
   },
   {
     "rank": 15,
@@ -130,7 +327,21 @@ export const VIDEOS = [    {
     "src": "/media/rank20-own.mp4",
     "poster": "/media/posters/rank20-own.jpg",
     "views": 0,
-    "duration": 29
+    "duration": 29,
+    "titles": {
+      "en": "Crystal White Pearl — Fine Pearl, Clean and Bright",
+      "zh": "水晶白珍珠 — 珠光细腻，干净明亮",
+      "es": "Perla blanca cristal — perla fina, limpia y luminosa",
+      "fr": "Perle blanche cristal — perle fine, nette et lumineuse",
+      "pt": "Pérola branca cristal — pérola fina, limpa e brilhante",
+      "de": "Kristallweiß-Perleffekt — feine Perle, sauber und hell",
+      "ru": "Хрустальный белый жемчуг — мелкий жемчуг, чистый и яркий",
+      "ar": "لؤلؤ أبيض كريستالي — لؤلؤ ناعم، نظيف ومشرق",
+      "th": "ไข่มุกขาวคริสตัล — ไข่มุกละเอียด สะอาดและสดใส",
+      "vi": "Ngọc trai trắng pha lê — ngọc trai mịn, sạch và sáng",
+      "id": "Mutiara Putih Kristal — Mutiara Halus, Bersih dan Cerah",
+      "ms": "Mutiara Putih Kristal — Mutiara Halus, Bersih dan Cerah"
+    }
   },
   {
     "rank": 16,
@@ -138,7 +349,21 @@ export const VIDEOS = [    {
     "src": "/media/rank23-own.mp4",
     "poster": "/media/posters/rank23-own.jpg",
     "views": 0,
-    "duration": 30
+    "duration": 30,
+    "titles": {
+      "en": "Crystal Red Pearl — Medium Red With Real Depth",
+      "zh": "水晶红珍珠 — 中红，有真实深度",
+      "es": "Perla roja cristal — rojo medio con profundidad real",
+      "fr": "Perle rouge cristal — rouge moyen avec une vraie profondeur",
+      "pt": "Pérola vermelha cristal — vermelho médio com profundidade real",
+      "de": "Kristallrot-Perleffekt — mittleres Rot mit echter Tiefe",
+      "ru": "Хрустальный красный жемчуг — средний красный с настоящей глубиной",
+      "ar": "لؤلؤ أحمر كريستالي — أحمر متوسط بعمق حقيقي",
+      "th": "ไข่มุกแดงคริสตัล — แดงกลางที่มีความลึกจริง",
+      "vi": "Ngọc trai đỏ pha lê — đỏ vừa với chiều sâu thực sự",
+      "id": "Mutiara Merah Kristal — Merah Sedang dengan Kedalaman Nyata",
+      "ms": "Mutiara Merah Kristal — Merah Sederhana dengan Kedalaman Sebenar"
+    }
   },
   {
     "rank": 17,
@@ -146,7 +371,21 @@ export const VIDEOS = [    {
     "src": "/media/rank27-own.mp4",
     "poster": "/media/posters/rank27-own.jpg",
     "views": 0,
-    "duration": 28
+    "duration": 28,
+    "titles": {
+      "en": "2K Matte Black — Flat, Tough and Understated",
+      "zh": "2K 哑光黑 — 平整、坚韧、低调",
+      "es": "Negro mate 2K — plano, resistente y discreto",
+      "fr": "Noir mat 2K — plat, robuste et sobre",
+      "pt": "Preto fosco 2K — plano, resistente e discreto",
+      "de": "2K Mattschwarz — flach, robust und dezent",
+      "ru": "2K матовый чёрный — ровный, прочный и сдержанный",
+      "ar": "أسود مطفي 2K — مستوٍ، قوي ومتحفظ",
+      "th": "ดำด้าน 2K — เรียบ ทนทาน และเรียบง่าย",
+      "vi": "Đen mờ 2K — lì, bền và tinh tế",
+      "id": "Hitam Matte 2K — Rata, Tangguh dan Bersahaja",
+      "ms": "Hitam Matte 2K — Rata, Lasak dan Bersahaja"
+    }
   },
   {
     "rank": 18,
@@ -154,7 +393,21 @@ export const VIDEOS = [    {
     "src": "/media/rank30-own.mp4",
     "poster": "/media/posters/rank30-own.jpg",
     "views": 0,
-    "duration": 28
+    "duration": 28,
+    "titles": {
+      "en": "Special Effect Pearl — Super White With a Green Flop",
+      "zh": "特效珍珠 — 超白带绿色侧光变色",
+      "es": "Perla de efecto especial — súper blanco con flop verde",
+      "fr": "Perle à effet spécial — super blanc avec un flop vert",
+      "pt": "Pérola de efeito especial — super branco com flop verde",
+      "de": "Spezialeffekt-Perle — Superweiß mit grünem Flop",
+      "ru": "Жемчуг со спецэффектом — супербелый с зелёным флопом",
+      "ar": "لؤلؤ بتأثير خاص — أبيض فائق مع انعكاس أخضر",
+      "th": "ไข่มุกเอฟเฟกต์พิเศษ — ขาวพิเศษเหลือบเขียว",
+      "vi": "Ngọc trai hiệu ứng đặc biệt — siêu trắng với ánh xanh lá",
+      "id": "Mutiara Efek Khusus — Super Putih dengan Pantulan Hijau",
+      "ms": "Mutiara Kesan Khas — Super Putih dengan Kilauan Hijau"
+    }
   },
   {
     "rank": 19,
@@ -162,7 +415,21 @@ export const VIDEOS = [    {
     "src": "/media/rank35-own.mp4",
     "poster": "/media/posters/rank35-own.jpg",
     "views": 0,
-    "duration": 31
+    "duration": 31,
+    "titles": {
+      "en": "Bright Red Metallic — A Red That Turns Heads",
+      "zh": "亮红金属漆 — 回头率拉满的红",
+      "es": "Rojo brillante metalizado — un rojo que hace girar cabezas",
+      "fr": "Rouge vif métallisé — un rouge qui fait tourner les têtes",
+      "pt": "Vermelho brilhante metálico — um vermelho que vira cabeças",
+      "de": "Leuchtrot Metallic — ein Rot, das Blicke auf sich zieht",
+      "ru": "Яркий красный металлик — красный, на который оборачиваются",
+      "ar": "أحمر معدني ساطع — أحمر يلفت الأنظار",
+      "th": "แดงสดเมทัลลิก — สีแดงที่ใครก็ต้องเหลียวมอง",
+      "vi": "Đỏ tươi ánh kim — màu đỏ khiến ai cũng ngoái nhìn",
+      "id": "Merah Terang Metalik — Merah yang Membuat Orang Menoleh",
+      "ms": "Merah Terang Metalik — Merah yang Membuat Orang Menoleh"
+    }
   },
   {
     "rank": 20,
@@ -170,7 +437,21 @@ export const VIDEOS = [    {
     "src": "/media/rank39-own.mp4",
     "poster": "/media/posters/rank39-own.jpg",
     "views": 0,
-    "duration": 31
+    "duration": 31,
+    "titles": {
+      "en": "Crystal Green Pearl — Special Effect Colour, Fresh Off the Bench",
+      "zh": "水晶绿珍珠 — 特效色，刚下调色台",
+      "es": "Perla verde cristal — color de efecto especial, recién salido del banco",
+      "fr": "Perle verte cristal — couleur à effet spécial, fraîchement préparée",
+      "pt": "Pérola verde cristal — cor de efeito especial, recém-saída da bancada",
+      "de": "Kristallgrün-Perleffekt — Spezialfarbe, frisch von der Mischbank",
+      "ru": "Хрустальный зелёный жемчуг — спецэффект, только со стола колориста",
+      "ar": "لؤلؤ أخضر كريستالي — لون بتأثير خاص، مباشرة من طاولة الخلط",
+      "th": "ไข่มุกเขียวคริสตัล — สีเอฟเฟกต์พิเศษ สดจากโต๊ะผสม",
+      "vi": "Ngọc trai xanh lá pha lê — màu hiệu ứng đặc biệt, vừa rời bàn pha",
+      "id": "Mutiara Hijau Kristal — Warna Efek Khusus, Baru Turun dari Meja",
+      "ms": "Mutiara Hijau Kristal — Warna Kesan Khas, Baru Turun dari Meja Bancuhan"
+    }
   },
   {
     "rank": 21,
@@ -178,7 +459,21 @@ export const VIDEOS = [    {
     "src": "/media/rank43-own.mp4",
     "poster": "/media/posters/rank43-own.jpg",
     "views": 0,
-    "duration": 31
+    "duration": 31,
+    "titles": {
+      "en": "Dark Green — Deep Gloss With Real Depth",
+      "zh": "深绿 — 深邃光泽，有真实深度",
+      "es": "Verde oscuro — brillo profundo con profundidad real",
+      "fr": "Vert foncé — brillance profonde avec une vraie profondeur",
+      "pt": "Verde escuro — brilho profundo com profundidade real",
+      "de": "Dunkelgrün — tiefer Glanz mit echter Tiefe",
+      "ru": "Тёмно-зелёный — глубокий глянец с настоящей глубиной",
+      "ar": "أخضر داكن — لمعان عميق بعمق حقيقي",
+      "th": "เขียวเข้ม — ความเงาลึกที่มีความลึกจริง",
+      "vi": "Xanh lá đậm — độ bóng sâu với chiều sâu thực sự",
+      "id": "Hijau Tua — Kilap Dalam dengan Kedalaman Nyata",
+      "ms": "Hijau Gelap — Kilauan Dalam dengan Kedalaman Sebenar"
+    }
   },
   {
     "rank": 22,
@@ -186,7 +481,21 @@ export const VIDEOS = [    {
     "src": "/media/rank57-own.mp4",
     "poster": "/media/posters/rank57-own.jpg",
     "views": 0,
-    "duration": 27
+    "duration": 27,
+    "titles": {
+      "en": "Glass Crystal White Pearl — Extra-Sparkle Special Effect",
+      "zh": "玻璃水晶白珍珠 — 超强闪粉特效",
+      "es": "Perla blanca cristal de vidrio — efecto especial con brillo extra",
+      "fr": "Perle blanche cristal de verre — effet spécial ultra-scintillant",
+      "pt": "Pérola branca cristal de vidro — efeito especial com brilho extra",
+      "de": "Glaskristall-Weißperle — Spezialeffekt mit extra Glitzer",
+      "ru": "Стеклянный хрустальный белый жемчуг — спецэффект с экстра-блеском",
+      "ar": "لؤلؤ أبيض كريستالي زجاجي — تأثير خاص بلمعان إضافي",
+      "th": "ไข่มุกขาวคริสตัลแก้ว — เอฟเฟกต์พิเศษประกายเด่นชัด",
+      "vi": "Ngọc trai trắng pha lê thủy tinh — hiệu ứng đặc biệt siêu lấp lánh",
+      "id": "Mutiara Putih Kristal Kaca — Efek Khusus Ekstra Berkilau",
+      "ms": "Mutiara Putih Kristal Kaca — Kesan Khas Ekstra Berkilauan"
+    }
   },
   {
     "rank": 23,
@@ -194,7 +503,21 @@ export const VIDEOS = [    {
     "src": "/media/white-pearl.mp4",
     "poster": "/media/posters/white-pearl.jpg",
     "views": 0,
-    "duration": 107
+    "duration": 107,
+    "titles": {
+      "en": "TECH TALK: How to Mix White Pearl — Crystal vs Regular Pearl, Check the Flop at 45°",
+      "zh": "TECH TALK：白珍珠怎么调 — 水晶珍珠 vs 普通珍珠，45° 看侧光变色",
+      "es": "TECH TALK: cómo mezclar perla blanca — perla cristal vs perla normal, revisa el flop a 45°",
+      "fr": "TECH TALK : comment mélanger la perle blanche — perle cristal vs perle classique, vérifiez le flop à 45°",
+      "pt": "TECH TALK: como misturar pérola branca — pérola cristal vs pérola comum, confira o flop a 45°",
+      "de": "TECH TALK: Weißperle mischen — Kristall- vs. Normalperle, Flop bei 45° prüfen",
+      "ru": "TECH TALK: как смешивать белый жемчуг — хрустальный vs обычный, проверяем флоп под 45°",
+      "ar": "TECH TALK: كيفية خلط اللؤلؤ الأبيض — اللؤلؤ الكريستالي مقابل العادي، تحقق من الانعكاس عند 45°",
+      "th": "TECH TALK: วิธีผสมไข่มุกขาว — ไข่มุกคริสตัล vs ไข่มุกธรรมดา ดูการเหลือบที่ 45°",
+      "vi": "TECH TALK: cách pha ngọc trai trắng — ngọc trai pha lê vs ngọc trai thường, kiểm tra ánh màu ở 45°",
+      "id": "TECH TALK: Cara Mencampur Mutiara Putih — Mutiara Kristal vs Mutiara Biasa, Cek Pantulan di 45°",
+      "ms": "TECH TALK: Cara Membancuh Mutiara Putih — Mutiara Kristal vs Mutiara Biasa, Semak Kilauan pada 45°"
+    }
   },
   {
     "rank": 24,
@@ -202,7 +525,21 @@ export const VIDEOS = [    {
     "src": "/media/ai-01-pour-red.mp4",
     "poster": "/media/posters/ai-01-pour-red.jpg",
     "views": 0,
-    "duration": 13
+    "duration": 13,
+    "titles": {
+      "en": "Bright Red Pour: Fresh Colour Flowing Into the Tin",
+      "zh": "亮红倾倒：新鲜色漆流入罐中",
+      "es": "Vertido rojo brillante: color fresco fluyendo a la lata",
+      "fr": "Versement rouge vif : couleur fraîche qui coule dans le pot",
+      "pt": "Despejo vermelho brilhante: cor fresca fluindo para a lata",
+      "de": "Leuchtrot gießen: frische Farbe fließt in die Dose",
+      "ru": "Ярко-красный розлив: свежая краска течёт в банку",
+      "ar": "سكب أحمر ساطع: لون جديد يتدفق إلى العلبة",
+      "th": "เทสีแดงสด: สีใหม่ไหลลงกระป๋อง",
+      "vi": "Rót đỏ tươi: màu mới chảy vào lon",
+      "id": "Tuangan Merah Terang: Warna Segar Mengalir ke Kaleng",
+      "ms": "Tuangan Merah Terang: Warna Segar Mengalir ke Dalam Tin"
+    }
   },
   {
     "rank": 25,
@@ -210,7 +547,21 @@ export const VIDEOS = [    {
     "src": "/media/ai-02-topdown-black.mp4",
     "poster": "/media/posters/ai-02-topdown-black.jpg",
     "views": 0,
-    "duration": 13
+    "duration": 13,
+    "titles": {
+      "en": "Top-Down Black: Deep Gloss Filling a Willis Tin",
+      "zh": "俯视黑漆：深邃光泽灌满威利斯罐",
+      "es": "Negro desde arriba: brillo profundo llenando una lata Willis",
+      "fr": "Noir vu du dessus : brillance profonde remplissant un pot Willis",
+      "pt": "Preto de cima: brilho profundo enchendo uma lata Willis",
+      "de": "Schwarz von oben: tiefer Glanz füllt eine Willis-Dose",
+      "ru": "Чёрный сверху: глубокий глянец наполняет банку Willis",
+      "ar": "أسود من الأعلى: لمعان عميق يملأ علبة Willis",
+      "th": "ดำมุมบน: ความเงาลึกเต็มกระป๋อง Willis",
+      "vi": "Đen từ trên xuống: độ bóng sâu đầy một lon Willis",
+      "id": "Hitam dari Atas: Kilap Dalam Mengisi Kaleng Willis",
+      "ms": "Hitam dari Atas: Kilauan Dalam Mengisi Tin Willis"
+    }
   },
   {
     "rank": 26,
@@ -218,7 +569,21 @@ export const VIDEOS = [    {
     "src": "/media/ai-03-warehouse.mp4",
     "poster": "/media/posters/ai-03-warehouse.jpg",
     "views": 0,
-    "duration": 13
+    "duration": 13,
+    "titles": {
+      "en": "Warehouse Walkthrough: Pallets of Willis Paint, Ready to Ship",
+      "zh": "仓库巡览：一托盘托盘的威利斯漆，随时发货",
+      "es": "Recorrido por el almacén: palets de pintura Willis, listos para enviar",
+      "fr": "Visite de l’entrepôt : palettes de peinture Willis, prêtes à partir",
+      "pt": "Tour pelo armazém: paletes de tinta Willis, prontos para envio",
+      "de": "Lagerrundgang: Paletten mit Willis-Lack, versandbereit",
+      "ru": "Прогулка по складу: палеты краски Willis, готовы к отправке",
+      "ar": "جولة في المستودع: منصات دهان Willis جاهزة للشحن",
+      "th": "เดินชมคลังสินค้า: พาเลทสี Willis พร้อมจัดส่ง",
+      "vi": "Tham quan kho: các pallet sơn Willis, sẵn sàng xuất hàng",
+      "id": "Tur Gudang: Palet Cat Willis, Siap Kirim",
+      "ms": "Lawatan Gudang: Palet Cat Willis, Sedia untuk Dihantar"
+    }
   },
   {
     "rank": 27,
@@ -226,7 +591,21 @@ export const VIDEOS = [    {
     "src": "/media/ai-04-loading.mp4",
     "poster": "/media/posters/ai-04-loading.jpg",
     "views": 0,
-    "duration": 13
+    "duration": 13,
+    "titles": {
+      "en": "Loading Day: Forklifts Filling a Container for Export",
+      "zh": "装柜日：叉车把集装箱装满出口",
+      "es": "Día de carga: carretillas llenando un contenedor para exportar",
+      "fr": "Jour de chargement : chariots élévateurs remplissant un conteneur pour l’export",
+      "pt": "Dia de carregamento: empilhadeiras enchendo um contêiner para exportação",
+      "de": "Verladetag: Gabelstapler füllen einen Container für den Export",
+      "ru": "День погрузки: погрузчики заполняют контейнер на экспорт",
+      "ar": "يوم التحميل: رافعات شوكية تملأ حاوية للتصدير",
+      "th": "วันโหลดสินค้า: รถโฟล์คลิฟท์บรรจุตู้คอนเทนเนอร์เพื่อส่งออก",
+      "vi": "Ngày đóng hàng: xe nâng chất đầy container xuất khẩu",
+      "id": "Hari Muat: Forklift Mengisi Kontainer untuk Ekspor",
+      "ms": "Hari Memuat: Forklift Mengisi Kontena untuk Eksport"
+    }
   },
   {
     "rank": 28,
@@ -234,7 +613,21 @@ export const VIDEOS = [    {
     "src": "/media/ai-05-spray-booth.mp4",
     "poster": "/media/posters/ai-05-spray-booth.jpg",
     "views": 0,
-    "duration": 13
+    "duration": 13,
+    "titles": {
+      "en": "In the Booth: Spraying a Pearl White Door Panel",
+      "zh": "在喷房里：喷涂珍珠白门板",
+      "es": "En la cabina: pintando un panel de puerta blanco perla",
+      "fr": "Dans la cabine : pulvérisation d’un panneau de porte blanc perle",
+      "pt": "Na cabine: pintando um painel de porta branco pérola",
+      "de": "In der Kabine: eine perlmuttweiße Tür wird lackiert",
+      "ru": "В камере: красим дверную панель в жемчужно-белый",
+      "ar": "في غرفة الرش: رش لوح باب أبيض لؤلؤي",
+      "th": "ในห้องพ่นสี: พ่นแผงประตูสีขาวไข่มุก",
+      "vi": "Trong buồng sơn: phun tấm cửa trắng ngọc trai",
+      "id": "Di Bilik Semprot: Menyemprot Panel Pintu Putih Mutiara",
+      "ms": "Di Bilik Semburan: Menyembur Panel Pintu Putih Mutiara"
+    }
   },
   {
     "rank": 29,
@@ -242,7 +635,21 @@ export const VIDEOS = [    {
     "src": "/media/ai-06-pearl-purple.mp4",
     "poster": "/media/posters/ai-06-pearl-purple.jpg",
     "views": 0,
-    "duration": 13
+    "duration": 13,
+    "titles": {
+      "en": "Pearl Purple Up Close: Fine Pearl, Liquid-Satin Flow",
+      "zh": "珍珠紫近景：珠光细腻，流动如液态缎面",
+      "es": "Púrpura perla de cerca: perla fina, flujo de satén líquido",
+      "fr": "Violet perle en gros plan : perle fine, flux de satin liquide",
+      "pt": "Roxo pérola de perto: pérola fina, fluxo de cetim líquido",
+      "de": "Perlmuttviolett aus der Nähe: feine Perle, flüssiger Satinfluss",
+      "ru": "Жемчужный фиолетовый вблизи: мелкий жемчуг, жидкий атласный поток",
+      "ar": "بنفسجي لؤلؤي عن قرب: لؤلؤ ناعم، تدفق حريري سائل",
+      "th": "ม่วงไข่มุกแบบใกล้: ไข่มุกละเอียด ไหลดั่งซาตินเหลว",
+      "vi": "Tím ngọc trai cận cảnh: ngọc trai mịn, dòng chảy satin lỏng",
+      "id": "Ungu Mutiara dari Dekat: Mutiara Halus, Aliran Satin Cair",
+      "ms": "Ungu Mutiara dari Dekat: Mutiara Halus, Aliran Satin Cecair"
+    }
   },
   {
     "rank": 30,
@@ -250,7 +657,21 @@ export const VIDEOS = [    {
     "src": "/media/20240428_7362722900740181253.mp4",
     "poster": "/media/posters/20240428_7362722900740181253.jpg",
     "views": 10900,
-    "duration": 4
+    "duration": 4,
+    "titles": {
+      "en": "Pearl Purple Car Paint That Shifts With the Light",
+      "zh": "随光变色的珍珠紫汽车漆",
+      "es": "Pintura de coche púrpura perla que cambia con la luz",
+      "fr": "Peinture auto violet perle qui change avec la lumière",
+      "pt": "Tinta automotiva roxa pérola que muda com a luz",
+      "de": "Perlmuttvioletter Autolack, der sich im Licht verändert",
+      "ru": "Жемчужно-фиолетовая автокраска, меняющаяся на свету",
+      "ar": "دهان سيارات بنفسجي لؤلؤي يتغير مع الضوء",
+      "th": "สีรถม่วงไข่มุกที่เปลี่ยนไปตามแสง",
+      "vi": "Sơn ô tô tím ngọc trai thay đổi theo ánh sáng",
+      "id": "Cat Mobil Ungu Mutiara yang Berubah Mengikuti Cahaya",
+      "ms": "Cat Kereta Ungu Mutiara yang Berubah Mengikut Cahaya"
+    }
   },
   {
     "rank": 31,
@@ -258,7 +679,21 @@ export const VIDEOS = [    {
     "src": "/media/20240428_7362719964328938757.mp4",
     "poster": "/media/posters/20240428_7362719964328938757.jpg",
     "views": 10800,
-    "duration": 6
+    "duration": 6,
+    "titles": {
+      "en": "Bright Red, Zero Apologies: A Red That Turns Heads in the Booth",
+      "zh": "亮红，毫不妥协：喷房里回头率拉满的红",
+      "es": "Rojo brillante, sin disculpas: un rojo que hace girar cabezas en la cabina",
+      "fr": "Rouge vif, sans excuses : un rouge qui fait tourner les têtes dans la cabine",
+      "pt": "Vermelho brilhante, sem desculpas: um vermelho que vira cabeças na cabine",
+      "de": "Leuchtrot, ohne Kompromisse: ein Rot, das in der Kabine Blicke anzieht",
+      "ru": "Яркий красный, без извинений: красный, на который оборачиваются в камере",
+      "ar": "أحمر ساطع بلا اعتذار: أحمر يلفت الأنظار في غرفة الرش",
+      "th": "แดงสด ไม่ต้องขอโทษใคร: สีแดงที่ใครก็ต้องเหลียวมองในห้องพ่น",
+      "vi": "Đỏ tươi, không cần xin lỗi: màu đỏ khiến ai cũng ngoái nhìn trong buồng sơn",
+      "id": "Merah Terang, Tanpa Maaf: Merah yang Membuat Orang Menoleh di Bilik Semprot",
+      "ms": "Merah Terang, Tanpa Maaf: Merah yang Membuat Orang Menoleh di Bilik Semburan"
+    }
   },
   {
     "rank": 32,
@@ -266,7 +701,21 @@ export const VIDEOS = [    {
     "src": "/media/20240401_7352835841724632325.mp4",
     "poster": "/media/posters/20240401_7352835841724632325.jpg",
     "views": 9754,
-    "duration": 4
+    "duration": 4,
+    "titles": {
+      "en": "The Finish Everyone Stops Scrolling For - Special Effect Car Paint in Motion",
+      "zh": "让人停下滑动的漆面 — 特效汽车漆动态展示",
+      "es": "El acabado por el que todos dejan de deslizar — pintura de efecto especial en movimiento",
+      "fr": "La finition qui arrête tous les défilements — peinture à effet spécial en mouvement",
+      "pt": "O acabamento que faz todos pararem de rolar — tinta de efeito especial em movimento",
+      "de": "Das Finish, bei dem alle stoppen — Spezialeffekt-Autolack in Bewegung",
+      "ru": "Покрытие, ради которого все останавливают ленту — спецэффект в движении",
+      "ar": "اللمسة التي تجعل الجميع يتوقف عن التمرير — دهان سيارات بتأثير خاص في حركة",
+      "th": "ผิวสัมผัสที่ทำให้ทุกคนหยุดเลื่อน — สีรถเอฟเฟกต์พิเศษเคลื่อนไหว",
+      "vi": "Lớp hoàn thiện khiến mọi người dừng lướt — sơn ô tô hiệu ứng đặc biệt đang chuyển động",
+      "id": "Hasil Akhir yang Membuat Semua Berhenti Menggulir — Cat Mobil Efek Khusus Bergerak",
+      "ms": "Kemasan yang Membuat Semua Berhenti Menatal — Cat Kereta Kesan Khas Bergerak"
+    }
   },
   {
     "rank": 33,
@@ -274,7 +723,21 @@ export const VIDEOS = [    {
     "src": "/media/20240507_7366168295420071186.mp4",
     "poster": "/media/posters/20240507_7366168295420071186.jpg",
     "views": 5179,
-    "duration": 5
+    "duration": 5,
+    "titles": {
+      "en": "Pearl Black: The Deep, Quiet Shine Every Painter Wants to Spray",
+      "zh": "珍珠黑：每位喷漆师都想喷的深邃静谧光泽",
+      "es": "Negro perla: el brillo profundo y sereno que todo pintor quiere aplicar",
+      "fr": "Noir perle : l’éclat profond et calme que tout peintre veut pulvériser",
+      "pt": "Preto pérola: o brilho profundo e sereno que todo pintor quer aplicar",
+      "de": "Perlschwarz: der tiefe, ruhige Glanz, den jeder Lackierer sprühen will",
+      "ru": "Жемчужный чёрный: глубокий, тихий блеск, который хочет нанести каждый маляр",
+      "ar": "أسود لؤلؤي: اللمعان العميق الهادئ الذي يريد كل دهّان رشه",
+      "th": "ดำไข่มุก: ความเงาลึกและเงียบที่ช่างพ่นทุกคนอยากพ่น",
+      "vi": "Đen ngọc trai: độ bóng sâu, tĩnh lặng mà mọi thợ sơn đều muốn phun",
+      "id": "Hitam Mutiara: Kilau Dalam dan Tenang yang Ingin Disemprot Setiap Pelukis",
+      "ms": "Hitam Mutiara: Kilauan Dalam dan Tenang yang Ingin Disembur Setiap Penyembur"
+    }
   },
   {
     "rank": 34,
@@ -282,7 +745,21 @@ export const VIDEOS = [    {
     "src": "/media/20240315_7346494540242636037.mp4",
     "poster": "/media/posters/20240315_7346494540242636037.jpg",
     "views": 4863,
-    "duration": 6
+    "duration": 6,
+    "titles": {
+      "en": "Mixing a Pearl Silver Palette by Hand - Inside Our Colour Lab",
+      "zh": "手工调一盘珍珠银 — 走进我们的调色实验室",
+      "es": "Mezclando a mano una paleta plata perla — dentro de nuestro laboratorio de color",
+      "fr": "Mélange à la main d’une palette argent perle — dans notre laboratoire couleur",
+      "pt": "Misturando à mão uma paleta prata pérola — dentro do nosso laboratório de cores",
+      "de": "Eine Perlsilber-Palette von Hand mischen — in unserem Farblabor",
+      "ru": "Смешиваем палитру жемчужного серебра вручную — в нашей лаборатории цвета",
+      "ar": "خلط لوحة فضية لؤلؤية يدويًا — داخل مختبر الألوان لدينا",
+      "th": "ผสมจานสีเงินไข่มุกด้วยมือ — ภายในห้องแล็บสีของเรา",
+      "vi": "Pha bảng màu bạc ngọc trai bằng tay — bên trong phòng lab màu của chúng tôi",
+      "id": "Mencampur Palet Perak Mutiara dengan Tangan — Di Dalam Lab Warna Kami",
+      "ms": "Membancuh Palet Perak Mutiara dengan Tangan — Di Dalam Makmal Warna Kami"
+    }
   },
   {
     "rank": 35,
@@ -290,7 +767,21 @@ export const VIDEOS = [    {
     "src": "/media/20240509_7366917314563804422.mp4",
     "poster": "/media/posters/20240509_7366917314563804422.jpg",
     "views": 4702,
-    "duration": 4
+    "duration": 4,
+    "titles": {
+      "en": "Pearl White Done Right: Clean, Bright and Full of Sparkle",
+      "zh": "珍珠白这样才对：干净、明亮、满是光泽",
+      "es": "Blanco perla bien hecho: limpio, luminoso y lleno de brillo",
+      "fr": "Blanc perle réussi : net, lumineux et plein d’éclat",
+      "pt": "Branco pérola bem feito: limpo, brilhante e cheio de brilho",
+      "de": "Perlmuttweiß richtig gemacht: sauber, hell und voller Glanz",
+      "ru": "Жемчужно-белый как надо: чистый, яркий и полный блеска",
+      "ar": "أبيض لؤلؤي كما يجب: نظيف ومشرق ومليء بالبريق",
+      "th": "ขาวไข่มุกที่ถูกต้อง: สะอาด สดใส และเต็มไปด้วยประกาย",
+      "vi": "Trắng ngọc trai đúng chuẩn: sạch, sáng và đầy lấp lánh",
+      "id": "Putih Mutiara yang Benar: Bersih, Cerah dan Penuh Kilau",
+      "ms": "Putih Mutiara yang Betul: Bersih, Cerah dan Penuh Kilauan"
+    }
   },
   {
     "rank": 36,
@@ -298,7 +789,21 @@ export const VIDEOS = [    {
     "src": "/media/20240327_7350985426171137285.mp4",
     "poster": "/media/posters/20240327_7350985426171137285.jpg",
     "views": 4545,
-    "duration": 6
+    "duration": 6,
+    "titles": {
+      "en": "Pure Silver, Liquid Metal Look - Customisable Refinish Colour",
+      "zh": "纯银，液态金属感 — 可定制修补色",
+      "es": "Plata pura, aspecto de metal líquido — color de retoque personalizable",
+      "fr": "Argent pur, aspect métal liquide — couleur de retouche personnalisable",
+      "pt": "Prata pura, visual de metal líquido — cor de retoque personalizável",
+      "de": "Reines Silber, Flüssigmetall-Look — anpassbare Reparaturfarbe",
+      "ru": "Чистое серебро, вид жидкого металла — настраиваемый цвет для ремонта",
+      "ar": "فضي نقي، مظهر معدن سائل — لون إصلاح قابل للتخصيص",
+      "th": "เงินบริสุทธิ์ ลุคโลหะเหลว — สีซ่อมที่ปรับแต่งได้",
+      "vi": "Bạc nguyên chất, vẻ kim loại lỏng — màu sửa chữa tùy chỉnh được",
+      "id": "Perak Murni, Tampilan Logam Cair — Warna Perbaikan yang Dapat Disesuaikan",
+      "ms": "Perak Tulen, Rupa Logam Cecair — Warna Pembaikan Boleh Disesuaikan"
+    }
   },
   {
     "rank": 37,
@@ -306,7 +811,21 @@ export const VIDEOS = [    {
     "src": "/media/20240417_7358772729350229254.mp4",
     "poster": "/media/posters/20240417_7358772729350229254.jpg",
     "views": 1307,
-    "duration": 11
+    "duration": 11,
+    "titles": {
+      "en": "Dark Green With Real Depth - Not Your Average Fleet Green",
+      "zh": "有真实深度的深绿 — 不是普通的车队绿",
+      "es": "Verde oscuro con profundidad real — no es el verde de flota de siempre",
+      "fr": "Vert foncé avec une vraie profondeur — pas le vert de flotte ordinaire",
+      "pt": "Verde escuro com profundidade real — não é o verde de frota comum",
+      "de": "Dunkelgrün mit echter Tiefe — kein gewöhnliches Flottengrün",
+      "ru": "Тёмно-зелёный с настоящей глубиной — не обычный «парковый» зелёный",
+      "ar": "أخضر داكن بعمق حقيقي — ليس أخضر الأساطيل المعتاد",
+      "th": "เขียวเข้มที่มีความลึกจริง — ไม่ใช่เขียวรถฟลีทธรรมดา",
+      "vi": "Xanh lá đậm với chiều sâu thực — không phải xanh đội xe thông thường",
+      "id": "Hijau Tua dengan Kedalaman Nyata — Bukan Hijau Armada Biasa",
+      "ms": "Hijau Gelap dengan Kedalaman Sebenar — Bukan Hijau Armada Biasa"
+    }
   },
   {
     "rank": 38,
@@ -314,7 +833,21 @@ export const VIDEOS = [    {
     "src": "/media/20240509_7366912343621537029.mp4",
     "poster": "/media/posters/20240509_7366912343621537029.jpg",
     "views": 1132,
-    "duration": 4
+    "duration": 4,
+    "titles": {
+      "en": "Orange That Pops Under Any Light - Custom Car Paint Colour",
+      "zh": "在任何光线下都抢眼的橙 — 定制汽车漆色",
+      "es": "Naranja que destaca bajo cualquier luz — color de coche personalizado",
+      "fr": "Orange qui ressort sous toutes les lumières — couleur auto personnalisée",
+      "pt": "Laranja que se destaca sob qualquer luz — cor automotiva personalizada",
+      "de": "Orange, das bei jedem Licht heraussticht — individuelle Autolackfarbe",
+      "ru": "Оранжевый, который выделяется при любом свете — индивидуальный цвет авто",
+      "ar": "برتقالي يبرز تحت أي إضاءة — لون سيارات مخصص",
+      "th": "ส้มที่โดดเด่นภายใต้แสงใดๆ — สีรถสั่งทำพิเศษ",
+      "vi": "Cam nổi bật dưới mọi ánh sáng — màu sơn ô tô tùy chỉnh",
+      "id": "Oranye yang Menonjol di Bawah Cahaya Apa Pun — Warna Cat Mobil Kustom",
+      "ms": "Oren yang Menonjol di Bawah Sebarang Cahaya — Warna Cat Kereta Tersuai"
+    }
   },
   {
     "rank": 39,
@@ -322,7 +855,21 @@ export const VIDEOS = [    {
     "src": "/media/20240419_7359505590034435334.mp4",
     "poster": "/media/posters/20240419_7359505590034435334.jpg",
     "views": 956,
-    "duration": 4
+    "duration": 4,
+    "titles": {
+      "en": "Silver Gray: The Understated Colour That Sells Itself",
+      "zh": "银灰：低调却自带销量的颜色",
+      "es": "Gris plata: el color discreto que se vende solo",
+      "fr": "Gris argent : la couleur sobre qui se vend toute seule",
+      "pt": "Cinza prata: a cor discreta que se vende sozinha",
+      "de": "Silbergrau: die dezente Farbe, die sich von selbst verkauft",
+      "ru": "Серебристо-серый: сдержанный цвет, который продаёт сам себя",
+      "ar": "رمادي فضي: اللون المتحفظ الذي يبيع نفسه",
+      "th": "เทาเงิน: สีเรียบง่ายที่ขายตัวเองได้",
+      "vi": "Xám bạc: màu tinh tế tự bán chính nó",
+      "id": "Abu-abu Perak: Warna Bersahaja yang Terjual Sendiri",
+      "ms": "Kelabu Perak: Warna Bersahaja yang Terjual Sendiri"
+    }
   },
   {
     "rank": 40,
@@ -330,7 +877,21 @@ export const VIDEOS = [    {
     "src": "/media/20240419_7359500904690617606.mp4",
     "poster": "/media/posters/20240419_7359500904690617606.jpg",
     "views": 927,
-    "duration": 5
+    "duration": 5,
+    "titles": {
+      "en": "Grass Green, Fresh Off the Mixing Bench",
+      "zh": "草绿，刚下调色台",
+      "es": "Verde hierba, recién salido del banco de mezcla",
+      "fr": "Vert herbe, fraîchement préparé à l’établi",
+      "pt": "Verde grama, recém-saído da bancada de mistura",
+      "de": "Grasgrün, frisch von der Mischbank",
+      "ru": "Травяной зелёный, только со стола колориста",
+      "ar": "أخضر عشبي، مباشرة من طاولة الخلط",
+      "th": "เขียวหญ้า สดจากโต๊ะผสมสี",
+      "vi": "Xanh cỏ, vừa rời bàn pha màu",
+      "id": "Hijau Rumput, Baru Turun dari Meja Pencampuran",
+      "ms": "Hijau Rumput, Baru Turun dari Meja Bancuhan"
+    }
   },
   {
     "rank": 41,
@@ -338,7 +899,21 @@ export const VIDEOS = [    {
     "src": "/media/20240412_7356919689353727238.mp4",
     "poster": "/media/posters/20240412_7356919689353727238.jpg",
     "views": 898,
-    "duration": 6
+    "duration": 6,
+    "titles": {
+      "en": "Glass Green - A Clear, Gem-Like Green for Standout Finishes",
+      "zh": "玻璃绿 — 清澈如宝石的绿，效果出众",
+      "es": "Verde vidrio — un verde claro, como una gema, para acabados que destacan",
+      "fr": "Vert verre — un vert clair, comme une gemme, pour des finitions qui se démarquent",
+      "pt": "Verde vidro — um verde claro, como uma gema, para acabamentos de destaque",
+      "de": "Glasgrün — ein klares, edelsteinartiges Grün für auffällige Finishes",
+      "ru": "Стеклянный зелёный — чистый, как драгоценный камень, для эффектных покрытий",
+      "ar": "أخضر زجاجي — أخضر صافٍ كالجوهرة لتشطيبات بارزة",
+      "th": "เขียวแก้ว — เขียวใสเหมือนอัญมณี สำหรับงานที่โดดเด่น",
+      "vi": "Xanh thủy tinh — xanh trong như đá quý cho lớp hoàn thiện nổi bật",
+      "id": "Hijau Kaca — Hijau Jernih Seperti Permata untuk Hasil Akhir Menonjol",
+      "ms": "Hijau Kaca — Hijau Jernih Seperti Permata untuk Kemasan Menonjol"
+    }
   },
   {
     "rank": 42,
@@ -346,7 +921,21 @@ export const VIDEOS = [    {
     "src": "/media/20240413_7357153732016016646.mp4",
     "poster": "/media/posters/20240413_7357153732016016646.jpg",
     "views": 885,
-    "duration": 6
+    "duration": 6,
+    "titles": {
+      "en": "Silver White With a Soft Pearl Glow",
+      "zh": "银白，带柔和珠光",
+      "es": "Blanco plata con un suave brillo perla",
+      "fr": "Blanc argenté avec un doux éclat perlé",
+      "pt": "Branco prata com um suave brilho pérola",
+      "de": "Silberweiß mit weichem Perlmuttglanz",
+      "ru": "Серебристо-белый с мягким жемчужным сиянием",
+      "ar": "أبيض فضي مع توهج لؤلؤي ناعم",
+      "th": "ขาวเงินกับประกายไข่มุกนุ่มนวล",
+      "vi": "Trắng bạc với ánh ngọc trai dịu nhẹ",
+      "id": "Putih Perak dengan Kilau Mutiara Lembut",
+      "ms": "Putih Perak dengan Kilauan Mutiara Lembut"
+    }
   },
   {
     "rank": 43,
@@ -354,7 +943,21 @@ export const VIDEOS = [    {
     "src": "/media/20240315_7346489854353558790.mp4",
     "poster": "/media/posters/20240315_7346489854353558790.jpg",
     "views": 822,
-    "duration": 8
+    "duration": 8,
+    "titles": {
+      "en": "Today's Bench Work: Dialling In a Pearl Blue",
+      "zh": "今日台面工作：调准一只珍珠蓝",
+      "es": "Trabajo de hoy en el banco: ajustando un azul perla",
+      "fr": "Travail du jour à l’établi : réglage d’un bleu perle",
+      "pt": "Trabalho de hoje na bancada: ajustando um azul pérola",
+      "de": "Heutige Bankarbeit: ein Perlblau wird eingestellt",
+      "ru": "Сегодня на столе: настраиваем жемчужный синий",
+      "ar": "عمل الطاولة اليوم: ضبط أزرق لؤلؤي",
+      "th": "งานโต๊ะวันนี้: ปรับสีน้ำเงินไข่มุก",
+      "vi": "Công việc hôm nay: chỉnh một màu xanh ngọc trai",
+      "id": "Pekerjaan Meja Hari Ini: Menyetel Biru Mutiara",
+      "ms": "Kerja Meja Hari Ini: Melaras Biru Mutiara"
+    }
   },
   {
     "rank": 44,
@@ -362,7 +965,21 @@ export const VIDEOS = [    {
     "src": "/media/20240408_7355439845503700230.mp4",
     "poster": "/media/posters/20240408_7355439845503700230.jpg",
     "views": 793,
-    "duration": 7
+    "duration": 7,
+    "titles": {
+      "en": "Pick a Colour, Any Colour - Tell Us Your Favourite in the Comments",
+      "zh": "选个颜色，随便选 — 在评论区告诉我们你的最爱",
+      "es": "Elige un color, cualquiera — cuéntanos tu favorito en los comentarios",
+      "fr": "Choisissez une couleur, n’importe laquelle — dites-nous votre préférée en commentaires",
+      "pt": "Escolha uma cor, qualquer cor — conte-nos a sua favorita nos comentários",
+      "de": "Wählen Sie eine Farbe, irgendeine — verraten Sie uns Ihren Favoriten in den Kommentaren",
+      "ru": "Выберите цвет, любой цвет — расскажите о своём любимом в комментариях",
+      "ar": "اختر لونًا، أي لون — أخبرنا بمفضل لديك في التعليقات",
+      "th": "เลือกสีใดก็ได้ — บอกเราว่าคุณชอบสีไหนในคอมเมนต์",
+      "vi": "Chọn một màu, bất kỳ màu nào — cho chúng tôi biết màu yêu thích của bạn ở phần bình luận",
+      "id": "Pilih Warna, Warna Apa Saja — Beri Tahu Favorit Anda di Komentar",
+      "ms": "Pilih Warna, Sebarang Warna — Beritahu Kegemaran Anda dalam Komen"
+    }
   },
   {
     "rank": 45,
@@ -370,7 +987,21 @@ export const VIDEOS = [    {
     "src": "/media/20240418_7359007811323448582.mp4",
     "poster": "/media/posters/20240418_7359007811323448582.jpg",
     "views": 758,
-    "duration": 5
+    "duration": 5,
+    "titles": {
+      "en": "Laser Silver: Sharp, Bright and Mirror-Clean",
+      "zh": "激光银：锐利、明亮、镜面般干净",
+      "es": "Plata láser: nítida, brillante y limpia como un espejo",
+      "fr": "Argent laser : net, lumineux et propre comme un miroir",
+      "pt": "Prata laser: nítida, brilhante e limpa como espelho",
+      "de": "Lasersilber: scharf, hell und spiegelblank",
+      "ru": "Лазерное серебро: чёткое, яркое и зеркально чистое",
+      "ar": "فضي ليزري: حاد ومشرق ونظيف كالمرآة",
+      "th": "เงินเลเซอร์: คม สดใส และสะอาดเหมือนกระจก",
+      "vi": "Bạc laser: sắc nét, sáng và sạch như gương",
+      "id": "Perak Laser: Tajam, Terang dan Bersih Seperti Cermin",
+      "ms": "Perak Laser: Tajam, Terang dan Bersih Seperti Cermin"
+    }
   },
   {
     "rank": 46,
@@ -378,7 +1009,21 @@ export const VIDEOS = [    {
     "src": "/media/20240507_7366175179283680530.mp4",
     "poster": "/media/posters/20240507_7366175179283680530.jpg",
     "views": 751,
-    "duration": 15
+    "duration": 15,
+    "titles": {
+      "en": "Dark Blue, Full-Length Look - 17 Seconds of Deep Gloss",
+      "zh": "深蓝全景 — 17 秒的深邃光泽",
+      "es": "Azul oscuro, vista completa — 17 segundos de brillo profundo",
+      "fr": "Bleu foncé, vue complète — 17 secondes de brillance profonde",
+      "pt": "Azul escuro, vista completa — 17 segundos de brilho profundo",
+      "de": "Dunkelblau in voller Länge — 17 Sekunden tiefer Glanz",
+      "ru": "Тёмно-синий, полный обзор — 17 секунд глубокого глянца",
+      "ar": "أزرق داكن، نظرة كاملة — 17 ثانية من اللمعان العميق",
+      "th": "น้ำเงินเข้ม แบบเต็มตา — 17 วินาทีแห่งความเงาลึก",
+      "vi": "Xanh dương đậm, góc nhìn toàn cảnh — 17 giây độ bóng sâu",
+      "id": "Biru Tua, Tampilan Penuh — 17 Detik Kilap Dalam",
+      "ms": "Biru Gelap, Pandangan Penuh — 17 Saat Kilauan Dalam"
+    }
   },
   {
     "rank": 47,
@@ -386,7 +1031,21 @@ export const VIDEOS = [    {
     "src": "/media/20240614_7380310554121948422.mp4",
     "poster": "/media/posters/20240614_7380310554121948422.jpg",
     "views": 681,
-    "duration": 8
+    "duration": 8,
+    "titles": {
+      "en": "Inside the Factory: Where Your Next Paint Order Starts",
+      "zh": "走进工厂：你的下一单油漆从这里开始",
+      "es": "Dentro de la fábrica: donde empieza tu próximo pedido de pintura",
+      "fr": "Dans l’usine : là où commence votre prochaine commande de peinture",
+      "pt": "Dentro da fábrica: onde começa o seu próximo pedido de tinta",
+      "de": "In der Fabrik: wo Ihre nächste Lackbestellung beginnt",
+      "ru": "Внутри завода: где начинается ваш следующий заказ краски",
+      "ar": "داخل المصنع: حيث يبدأ طلب الدهان التالي لديك",
+      "th": "ภายในโรงงาน: จุดเริ่มต้นของออเดอร์สีครั้งต่อไปของคุณ",
+      "vi": "Bên trong nhà máy: nơi đơn hàng sơn tiếp theo của bạn bắt đầu",
+      "id": "Di Dalam Pabrik: Tempat Pesanan Cat Anda Berikutnya Dimulai",
+      "ms": "Di Dalam Kilang: Tempat Pesanan Cat Anda Seterusnya Bermula"
+    }
   },
   {
     "rank": 48,
@@ -394,7 +1053,21 @@ export const VIDEOS = [    {
     "src": "/media/20240105_7320502442976677125.mp4",
     "poster": "/media/posters/20240105_7320502442976677125.jpg",
     "views": 659,
-    "duration": 17
+    "duration": 17,
+    "titles": {
+      "en": "Is This Bright Enough for You? Twenty Seconds, You Decide",
+      "zh": "这个亮度够吗？二十秒，你说了算",
+      "es": "¿Es lo bastante brillante para ti? Veinte segundos, tú decides",
+      "fr": "Assez lumineux pour vous ? Vingt secondes, à vous de juger",
+      "pt": "Brilhante o suficiente para você? Vinte segundos, você decide",
+      "de": "Hell genug für Sie? Zwanzig Sekunden, Sie entscheiden",
+      "ru": "Достаточно ярко для вас? Двадцать секунд — решайте сами",
+      "ar": "هل هذا ساطع بما يكفي لك؟ عشرون ثانية، القرار لك",
+      "th": "สว่างพอสำหรับคุณไหม? ยี่สิบวินาที คุณตัดสินใจ",
+      "vi": "Đủ sáng cho bạn chưa? Hai mươi giây, bạn quyết định",
+      "id": "Cukup Terang untuk Anda? Dua Puluh Detik, Anda yang Menentukan",
+      "ms": "Cukup Terang untuk Anda? Dua Puluh Saat, Anda yang Tentukan"
+    }
   },
   {
     "rank": 49,
@@ -402,7 +1075,21 @@ export const VIDEOS = [    {
     "src": "/media/20240613_7379791475648875781.mp4",
     "poster": "/media/posters/20240613_7379791475648875781.jpg",
     "views": 655,
-    "duration": 12
+    "duration": 12,
+    "titles": {
+      "en": "Hand-Mixed at the Bench: No Machines, Just a Colourist's Eye",
+      "zh": "在调色台手工调配：没有机器，只有调色师的眼睛",
+      "es": "Mezclado a mano en el banco: sin máquinas, solo el ojo del colorista",
+      "fr": "Mélangé à la main à l’établi : pas de machines, juste l’œil du coloriste",
+      "pt": "Misturado à mão na bancada: sem máquinas, só o olho do colorista",
+      "de": "Von Hand an der Bank gemischt: keine Maschinen, nur das Auge des Koloristen",
+      "ru": "Смешано вручную на столе: никаких машин, только глаз колориста",
+      "ar": "مخلوط يدويًا على الطاولة: بلا آلات، فقط عين خبير الألوان",
+      "th": "ผสมด้วยมือที่โต๊ะ: ไม่มีเครื่องจักร มีเพียงสายตาของนักผสมสี",
+      "vi": "Pha bằng tay tại bàn: không máy móc, chỉ con mắt của thợ pha màu",
+      "id": "Dicampur Tangan di Meja: Tanpa Mesin, Hanya Mata Sang Pencampur Warna",
+      "ms": "Dibancuh Tangan di Meja: Tanpa Mesin, Hanya Mata Pakar Warna"
+    }
   },
   {
     "rank": 50,
@@ -410,7 +1097,21 @@ export const VIDEOS = [    {
     "src": "/media/20240615_7380681573768727813.mp4",
     "poster": "/media/posters/20240615_7380681573768727813.jpg",
     "views": 643,
-    "duration": 8
+    "duration": 8,
+    "titles": {
+      "en": "From Our Mixing Room to Your Spray Booth",
+      "zh": "从我们的调漆房到你的喷房",
+      "es": "De nuestra sala de mezcla a tu cabina de pintura",
+      "fr": "De notre salle de mélange à votre cabine de peinture",
+      "pt": "Da nossa sala de mistura para a sua cabine de pintura",
+      "de": "Von unserem Mischraum in Ihre Lackierkabine",
+      "ru": "Из нашей комнаты смешивания — в вашу покрасочную камеру",
+      "ar": "من غرفة الخلط لدينا إلى غرفة الرش لديك",
+      "th": "จากห้องผสมสีของเราถึงห้องพ่นสีของคุณ",
+      "vi": "Từ phòng pha màu của chúng tôi đến buồng sơn của bạn",
+      "id": "Dari Ruang Pencampuran Kami ke Bilik Semprot Anda",
+      "ms": "Dari Bilik Bancuhan Kami ke Bilik Semburan Anda"
+    }
   },
   {
     "rank": 51,
@@ -418,7 +1119,21 @@ export const VIDEOS = [    {
     "src": "/media/20240408_7355441263698578693.mp4",
     "poster": "/media/posters/20240408_7355441263698578693.jpg",
     "views": 634,
-    "duration": 6
+    "duration": 6,
+    "titles": {
+      "en": "Custom Colour, Mixed to Order - See How It Flows",
+      "zh": "定制色，按单调配 — 看它如何流动",
+      "es": "Color personalizado, mezclado bajo pedido — mira cómo fluye",
+      "fr": "Couleur personnalisée, mélangée à la commande — regardez-la couler",
+      "pt": "Cor personalizada, misturada sob encomenda — veja como ela flui",
+      "de": "Individuelle Farbe, auf Bestellung gemischt — sehen Sie, wie sie fließt",
+      "ru": "Индивидуальный цвет, смешано под заказ — смотрите, как он течёт",
+      "ar": "لون مخصص، يُخلط حسب الطلب — شاهد كيف يتدفق",
+      "th": "สีสั่งทำ ผสมตามออเดอร์ — ดูว่ามันไหลอย่างไร",
+      "vi": "Màu tùy chỉnh, pha theo đơn — xem nó chảy như thế nào",
+      "id": "Warna Kustom, Dicampur Sesuai Pesanan — Lihat Bagaimana Mengalirnya",
+      "ms": "Warna Tersuai, Dibancuh Mengikut Pesanan — Lihat Bagaimana Ia Mengalir"
+    }
   },
   {
     "rank": 52,
@@ -426,7 +1141,21 @@ export const VIDEOS = [    {
     "src": "/media/20240423_7360877416111279366.mp4",
     "poster": "/media/posters/20240423_7360877416111279366.jpg",
     "views": 618,
-    "duration": 5
+    "duration": 5,
+    "titles": {
+      "en": "Cobalt Blue - Bold, Saturated and Ready for Clear Coat",
+      "zh": "钴蓝 — 大胆、饱和，随时可上清漆",
+      "es": "Azul cobalto — atrevido, saturado y listo para el barniz",
+      "fr": "Bleu cobalt — audacieux, saturé et prêt pour le vernis",
+      "pt": "Azul cobalto — ousado, saturado e pronto para o verniz",
+      "de": "Kobaltblau — kräftig, gesättigt und bereit für Klarlack",
+      "ru": "Кобальтовый синий — смелый, насыщенный и готовый к лаку",
+      "ar": "أزرق كوبالت — جريء ومشبع وجاهز للورنيش الشفاف",
+      "th": "น้ำเงินโคบอลต์ — โดดเด่น อิ่มตัว และพร้อมเคลียร์โค้ท",
+      "vi": "Xanh coban — táo bạo, bão hòa và sẵn sàng cho sơn bóng",
+      "id": "Biru Kobalt — Berani, Jenuh dan Siap untuk Lapisan Bening",
+      "ms": "Biru Kobalt — Berani, Tepu dan Sedia untuk Lapisan Jernih"
+    }
   },
   {
     "rank": 53,
@@ -434,7 +1163,21 @@ export const VIDEOS = [    {
     "src": "/media/20240616_7381052703520099590.mp4",
     "poster": "/media/posters/20240616_7381052703520099590.jpg",
     "views": 591,
-    "duration": 7
+    "duration": 7,
+    "titles": {
+      "en": "Dark Red on the Mixer - Fresh From Our Factory Line",
+      "zh": "深红上搅拌机 — 刚下我们的工厂线",
+      "es": "Rojo oscuro en la mezcladora — recién salido de nuestra línea de fábrica",
+      "fr": "Rouge foncé sur le mélangeur — fraîchement sorti de notre ligne d’usine",
+      "pt": "Vermelho escuro no misturador — recém-saído da nossa linha de fábrica",
+      "de": "Dunkelrot auf dem Mischer — frisch von unserer Fabriklinie",
+      "ru": "Тёмно-красный на миксере — прямо с нашей заводской линии",
+      "ar": "أحمر داكن على الخلاط — مباشرة من خط مصنعنا",
+      "th": "แดงเข้มบนเครื่องผสม — สดจากสายการผลิตของเรา",
+      "vi": "Đỏ đậm trên máy trộn — vừa rời dây chuyền nhà máy",
+      "id": "Merah Tua di Mixer — Baru Turun dari Lini Pabrik Kami",
+      "ms": "Merah Gelap di Pembancuh — Baru Turun dari Talian Kilang Kami"
+    }
   },
   {
     "rank": 54,
@@ -442,7 +1185,21 @@ export const VIDEOS = [    {
     "src": "/media/20240615_7380867107094875397.mp4",
     "poster": "/media/posters/20240615_7380867107094875397.jpg",
     "views": 581,
-    "duration": 11
+    "duration": 11,
+    "titles": {
+      "en": "Another Batch, Another Booth-Ready Colour Leaving the Factory",
+      "zh": "又一批，又一只可直接进喷房的颜色离开工厂",
+      "es": "Otro lote, otro color listo para la cabina saliendo de la fábrica",
+      "fr": "Un autre lot, une autre couleur prête pour la cabine quitte l’usine",
+      "pt": "Outro lote, outra cor pronta para a cabine saindo da fábrica",
+      "de": "Eine weitere Charge, eine weitere kabinenfertige Farbe verlässt die Fabrik",
+      "ru": "Ещё одна партия, ещё один готовый к камере цвет покидает завод",
+      "ar": "دفعة أخرى، ولون آخر جاهز لغرفة الرش يغادر المصنع",
+      "th": "อีกหนึ่งชุด อีกหนึ่งสีพร้อมเข้าห้องพ่นออกจากโรงงาน",
+      "vi": "Thêm một mẻ nữa, thêm một màu sẵn sàng cho buồng sơn rời nhà máy",
+      "id": "Batch Lain, Warna Siap Bilik Lain Meninggalkan Pabrik",
+      "ms": "Kelompok Lain, Warna Sedia Bilik Lain Meninggalkan Kilang"
+    }
   },
   {
     "rank": 55,
@@ -450,7 +1207,21 @@ export const VIDEOS = [    {
     "src": "/media/20240313_7345787427635629318.mp4",
     "poster": "/media/posters/20240313_7345787427635629318.jpg",
     "views": 571,
-    "duration": 10
+    "duration": 10,
+    "titles": {
+      "en": "Simple Pleasure: Watching a Perfect Colour Come Together",
+      "zh": "简单的快乐：看着一个完美的颜色成形",
+      "es": "Placer simple: ver cómo un color perfecto cobra forma",
+      "fr": "Plaisir simple : regarder une couleur parfaite prendre forme",
+      "pt": "Prazer simples: ver uma cor perfeita se formar",
+      "de": "Einfaches Vergnügen: einer perfekten Farbe beim Entstehen zusehen",
+      "ru": "Простое удовольствие: смотреть, как рождается идеальный цвет",
+      "ar": "متعة بسيطة: مشاهدة لون مثالي يتشكل",
+      "th": "ความสุขเรียบง่าย: ดูสีที่สมบูรณ์แบบก่อตัวขึ้น",
+      "vi": "Niềm vui giản đơn: ngắm một màu hoàn hảo hình thành",
+      "id": "Kesenangan Sederhana: Menyaksikan Warna Sempurna Terbentuk",
+      "ms": "Kesenangan Ringkas: Menyaksikan Warna Sempurna Terbentuk"
+    }
   },
   {
     "rank": 56,
@@ -458,7 +1229,21 @@ export const VIDEOS = [    {
     "src": "/media/20240423_7360884157087501574.mp4",
     "poster": "/media/posters/20240423_7360884157087501574.jpg",
     "views": 561,
-    "duration": 5
+    "duration": 5,
+    "titles": {
+      "en": "Black Gold - When Black Decides to Show Off",
+      "zh": "黑金 — 当黑色决定炫耀一把",
+      "es": "Oro negro — cuando el negro decide presumir",
+      "fr": "Or noir — quand le noir décide de se montrer",
+      "pt": "Ouro negro — quando o preto decide se exibir",
+      "de": "Schwarzes Gold — wenn Schwarz sich zeigen will",
+      "ru": "Чёрное золото — когда чёрный решает показать себя",
+      "ar": "ذهب أسود — عندما يقرر الأسود أن يستعرض",
+      "th": "ทองดำ — เมื่อสีดำตัดสินใจอวดโฉม",
+      "vi": "Vàng đen — khi màu đen quyết định khoe sắc",
+      "id": "Emas Hitam — Saat Hitam Memutuskan untuk Pamer",
+      "ms": "Emas Hitam — Apabila Hitam Memutuskan untuk Menonjol"
+    }
   },
   {
     "rank": 57,
@@ -466,7 +1251,21 @@ export const VIDEOS = [    {
     "src": "/media/20240319_7348007346674732294.mp4",
     "poster": "/media/posters/20240319_7348007346674732294.jpg",
     "views": 445,
-    "duration": 7
+    "duration": 7,
+    "titles": {
+      "en": "Pearl Green: Spring's Colour, Bottled for the Booth",
+      "zh": "珍珠绿：春天的颜色，为喷房装瓶",
+      "es": "Verde perla: el color de la primavera, embotellado para la cabina",
+      "fr": "Vert perle : la couleur du printemps, mise en pot pour la cabine",
+      "pt": "Verde pérola: a cor da primavera, envasada para a cabine",
+      "de": "Perlmuttgrün: die Farbe des Frühlings, abgefüllt für die Kabine",
+      "ru": "Жемчужно-зелёный: цвет весны, разлитый для покрасочной камеры",
+      "ar": "أخضر لؤلؤي: لون الربيع، معبأ لغرفة الرش",
+      "th": "เขียวไข่มุก: สีแห่งฤดูใบไม้ผลิ บรรจุเพื่อห้องพ่นสี",
+      "vi": "Xanh ngọc trai: màu của mùa xuân, đóng lon cho buồng sơn",
+      "id": "Hijau Mutiara: Warna Musim Semi, Dikalengkan untuk Bilik Semprot",
+      "ms": "Hijau Mutiara: Warna Musim Bunga, Ditinkan untuk Bilik Semburan"
+    }
   },
   {
     "rank": 58,
@@ -474,7 +1273,21 @@ export const VIDEOS = [    {
     "src": "/media/20240322_7349070487214918917.mp4",
     "poster": "/media/posters/20240322_7349070487214918917.jpg",
     "views": 436,
-    "duration": 4
+    "duration": 4,
+    "titles": {
+      "en": "Dark Blue, Honest Opinion Needed - Yay or Nay?",
+      "zh": "深蓝，需要诚实意见 — 好还是不好？",
+      "es": "Azul oscuro, se necesita una opinión honesta — ¿sí o no?",
+      "fr": "Bleu foncé, avis honnête demandé — oui ou non ?",
+      "pt": "Azul escuro, opinião honesta necessária — sim ou não?",
+      "de": "Dunkelblau, ehrliche Meinung gesucht — ja oder nein?",
+      "ru": "Тёмно-синий, нужно честное мнение — да или нет?",
+      "ar": "أزرق داكن، نحتاج رأيًا صادقًا — نعم أم لا؟",
+      "th": "น้ำเงินเข้ม ต้องการความคิดเห็นจริงใจ — ใช่หรือไม่?",
+      "vi": "Xanh dương đậm, cần ý kiến thật lòng — được hay không?",
+      "id": "Biru Tua, Butuh Pendapat Jujur — Ya atau Tidak?",
+      "ms": "Biru Gelap, Pendapat Jujur Diperlukan — Ya atau Tidak?"
+    }
   },
   {
     "rank": 59,
@@ -482,7 +1295,21 @@ export const VIDEOS = [    {
     "src": "/media/20240313_7345794777348132101.mp4",
     "poster": "/media/posters/20240313_7345794777348132101.jpg",
     "views": 344,
-    "duration": 7
+    "duration": 7,
+    "titles": {
+      "en": "Yellow Pearl: Sunshine With a Shimmer",
+      "zh": "黄色珍珠：带微光的阳光",
+      "es": "Perla amarilla: sol con un toque de brillo",
+      "fr": "Perle jaune : du soleil avec un éclat",
+      "pt": "Pérola amarela: sol com um toque de brilho",
+      "de": "Gelbe Perle: Sonnenschein mit Schimmer",
+      "ru": "Жёлтый жемчуг: солнце с мерцанием",
+      "ar": "لؤلؤ أصفر: أشعة شمس مع بريق",
+      "th": "ไข่มุกเหลือง: แสงแดดที่มีความแวววาว",
+      "vi": "Ngọc trai vàng: nắng với ánh lấp lánh",
+      "id": "Mutiara Kuning: Sinar Matahari dengan Kilau",
+      "ms": "Mutiara Kuning: Cahaya Matahari dengan Kilauan"
+    }
   },
   {
     "rank": 60,
@@ -490,7 +1317,21 @@ export const VIDEOS = [    {
     "src": "/media/20240401_7352839756121754885.mp4",
     "poster": "/media/posters/20240401_7352839756121754885.jpg",
     "views": 314,
-    "duration": 6
+    "duration": 6,
+    "titles": {
+      "en": "The Shade That Wins Hearts - A Colour Made to Be Loved",
+      "zh": "赢得人心的色调 — 一个为被喜爱而生的颜色",
+      "es": "El tono que gana corazones — un color hecho para ser amado",
+      "fr": "La teinte qui gagne les cœurs — une couleur faite pour être aimée",
+      "pt": "O tom que conquista corações — uma cor feita para ser amada",
+      "de": "Der Farbton, der Herzen gewinnt — eine Farbe, gemacht zum Lieben",
+      "ru": "Оттенок, который покоряет сердца — цвет, созданный, чтобы его любили",
+      "ar": "الدرجة التي تكسب القلوب — لون صُنع ليُحَب",
+      "th": "เฉดสีที่ชนะใจ — สีที่สร้างมาเพื่อให้ถูกรัก",
+      "vi": "Sắc màu chinh phục trái tim — một màu được tạo ra để được yêu thích",
+      "id": "Nuansa yang Memenangkan Hati — Warna yang Dibuat untuk Dicintai",
+      "ms": "Rona yang Memenangi Hati — Warna yang Dibuat untuk Disayangi"
+    }
   },
   {
     "rank": 61,
@@ -498,7 +1339,21 @@ export const VIDEOS = [    {
     "src": "/media/20240118_7325361845714357510.mp4",
     "poster": "/media/posters/20240118_7325361845714357510.jpg",
     "views": 304,
-    "duration": 7
+    "duration": 7,
+    "titles": {
+      "en": "Effect Pigments Doing Their Thing, Up Close",
+      "zh": "特效颜料近景：正在发挥作用",
+      "es": "Pigmentos de efecto en acción, de cerca",
+      "fr": "Pigments à effet en action, en gros plan",
+      "pt": "Pigmentos de efeito em ação, de perto",
+      "de": "Effektpigmente bei der Arbeit, aus der Nähe",
+      "ru": "Эффектные пигменты за работой, вблизи",
+      "ar": "أصباغ التأثير تعمل، عن قرب",
+      "th": "เม็ดสีเอฟเฟกต์กำลังทำงาน แบบใกล้ชิด",
+      "vi": "Bột màu hiệu ứng đang phát huy, cận cảnh",
+      "id": "Pigmen Efek Sedang Bekerja, dari Dekat",
+      "ms": "Pigmen Kesan Sedang Berfungsi, dari Dekat"
+    }
   },
   {
     "rank": 62,
@@ -506,7 +1361,21 @@ export const VIDEOS = [    {
     "src": "/media/20240327_7350959328213486854.mp4",
     "poster": "/media/posters/20240327_7350959328213486854.jpg",
     "views": 282,
-    "duration": 8
+    "duration": 8,
+    "titles": {
+      "en": "Deep Purple With a Royal Streak",
+      "zh": "深紫，带一抹皇家气质",
+      "es": "Púrpura profundo con un toque real",
+      "fr": "Violet profond avec une touche royale",
+      "pt": "Roxo profundo com um toque real",
+      "de": "Tiefes Violett mit königlichem Einschlag",
+      "ru": "Глубокий фиолетовый с королевской ноткой",
+      "ar": "بنفسجي عميق مع لمسة ملكية",
+      "th": "ม่วงเข้มกับเสน่ห์แห่งราชวงศ์",
+      "vi": "Tím đậm với nét hoàng gia",
+      "id": "Ungu Dalam dengan Sentuhan Kerajaan",
+      "ms": "Ungu Dalam dengan Sentuhan Diraja"
+    }
   },
   {
     "rank": 63,
@@ -514,7 +1383,21 @@ export const VIDEOS = [    {
     "src": "/media/20240612_7379698726190763270.mp4",
     "poster": "/media/posters/20240612_7379698726190763270.jpg",
     "views": 275,
-    "duration": 10
+    "duration": 10,
+    "titles": {
+      "en": "Second Round at the Mixing Bench - Hand-Blended Colour, Take Two",
+      "zh": "第二次来到调色台 — 手工调色，第二遍",
+      "es": "Segunda ronda en el banco de mezcla — color mezclado a mano, segunda toma",
+      "fr": "Deuxième round à l’établi — couleur mélangée à la main, deuxième prise",
+      "pt": "Segunda rodada na bancada de mistura — cor misturada à mão, segunda tomada",
+      "de": "Zweite Runde an der Mischbank — handgemischte Farbe, zweiter Durchgang",
+      "ru": "Второй заход к столу колориста — цвет, смешанный вручную, дубль два",
+      "ar": "الجولة الثانية على طاولة الخلط — لون مخلوط يدويًا، المحاولة الثانية",
+      "th": "รอบที่สองที่โต๊ะผสมสี — สีผสมมือ ครั้งที่สอง",
+      "vi": "Lần thứ hai tại bàn pha — màu pha tay, lần hai",
+      "id": "Putaran Kedua di Meja Pencampuran — Warna Campuran Tangan, Pengambilan Kedua",
+      "ms": "Pusingan Kedua di Meja Bancuhan — Warna Bancuhan Tangan, Kali Kedua"
+    }
   },
   {
     "rank": 64,
@@ -522,7 +1405,21 @@ export const VIDEOS = [    {
     "src": "/media/20240109_7322042903767813381.mp4",
     "poster": "/media/posters/20240109_7322042903767813381.jpg",
     "views": 274,
-    "duration": 9
+    "duration": 9,
+    "titles": {
+      "en": "Built in Our Factory, Ready for Your Market",
+      "zh": "在我们工厂制造，为你的市场准备",
+      "es": "Fabricado en nuestra fábrica, listo para tu mercado",
+      "fr": "Fabriqué dans notre usine, prêt pour votre marché",
+      "pt": "Feito na nossa fábrica, pronto para o seu mercado",
+      "de": "In unserer Fabrik gebaut, bereit für Ihren Markt",
+      "ru": "Сделано на нашем заводе, готово для вашего рынка",
+      "ar": "صُنع في مصنعنا، جاهز لسوقك",
+      "th": "ผลิตในโรงงานของเรา พร้อมสำหรับตลาดของคุณ",
+      "vi": "Sản xuất tại nhà máy của chúng tôi, sẵn sàng cho thị trường của bạn",
+      "id": "Dibuat di Pabrik Kami, Siap untuk Pasar Anda",
+      "ms": "Dibina di Kilang Kami, Sedia untuk Pasaran Anda"
+    }
   },
   {
     "rank": 65,
@@ -530,7 +1427,21 @@ export const VIDEOS = [    {
     "src": "/media/20240322_7349079621444340997.mp4",
     "poster": "/media/posters/20240322_7349079621444340997.jpg",
     "views": 273,
-    "duration": 5
+    "duration": 5,
+    "titles": {
+      "en": "Your Turn: Which Colour Should We Mix Next?",
+      "zh": "轮到你了：下一只我们该调什么颜色？",
+      "es": "Tu turno: ¿qué color deberíamos mezclar ahora?",
+      "fr": "À vous : quelle couleur devrions-nous mélanger ensuite ?",
+      "pt": "Sua vez: qual cor devemos misturar agora?",
+      "de": "Sie sind dran: welche Farbe sollen wir als Nächstes mischen?",
+      "ru": "Ваша очередь: какой цвет нам смешать следующим?",
+      "ar": "دورك: ما اللون الذي يجب أن نخلطه تاليًا؟",
+      "th": "ตาคุณแล้ว: เราควรผสมสีอะไรต่อไป?",
+      "vi": "Đến lượt bạn: chúng tôi nên pha màu gì tiếp theo?",
+      "id": "Giliran Anda: Warna Apa yang Harus Kami Campur Berikutnya?",
+      "ms": "Giliran Anda: Warna Apa yang Patut Kami Bancuh Seterusnya?"
+    }
   },
   {
     "rank": 66,
@@ -538,7 +1449,21 @@ export const VIDEOS = [    {
     "src": "/media/20240116_7324617594932169990.mp4",
     "poster": "/media/posters/20240116_7324617594932169990.jpg",
     "views": 267,
-    "duration": 8
+    "duration": 8,
+    "titles": {
+      "en": "The Pour Never Lies - Judging a Colour by Its Flow",
+      "zh": "倾倒不会说谎 — 以流动判断颜色",
+      "es": "El vertido nunca miente — juzgando un color por su flujo",
+      "fr": "Le versement ne ment jamais — juger une couleur à son écoulement",
+      "pt": "O despejo nunca mente — julgando uma cor pelo seu fluxo",
+      "de": "Der Guss lügt nie — eine Farbe an ihrem Fluss beurteilen",
+      "ru": "Розлив не врёт — судим о цвете по его течению",
+      "ar": "السكب لا يكذب أبدًا — الحكم على اللون من تدفقه",
+      "th": "การเทไม่เคยโกหก — ตัดสินสีจากการไหลของมัน",
+      "vi": "Dòng rót không bao giờ nói dối — đánh giá màu qua độ chảy",
+      "id": "Tuangan Tidak Pernah Berbohong — Menilai Warna dari Alirannya",
+      "ms": "Tuangan Tidak Pernah Menipu — Menilai Warna dari Alirannya"
+    }
   },
   {
     "rank": 67,
@@ -546,7 +1471,21 @@ export const VIDEOS = [    {
     "src": "/media/20240308_7343840207407435013.mp4",
     "poster": "/media/posters/20240308_7343840207407435013.jpg",
     "views": 256,
-    "duration": 10
+    "duration": 10,
+    "titles": {
+      "en": "Rose Colour: Soft Pink With a Pearl Attitude",
+      "zh": "玫瑰色：带珍珠态度的柔粉",
+      "es": "Color rosa: rosa suave con actitud perla",
+      "fr": "Couleur rose : rose doux avec une attitude perlée",
+      "pt": "Cor rosa: rosa suave com atitude pérola",
+      "de": "Rosafarbe: weiches Pink mit Perlmutt-Attitüde",
+      "ru": "Розовый цвет: мягкий розовый с жемчужным характером",
+      "ar": "لون وردي: وردي ناعم بروح لؤلؤية",
+      "th": "สีโรส: ชมพูอ่อนกับบุคลิกไข่มุก",
+      "vi": "Màu hoa hồng: hồng nhạt với phong thái ngọc trai",
+      "id": "Warna Mawar: Merah Muda Lembut dengan Sikap Mutiara",
+      "ms": "Warna Ros: Merah Jambu Lembut dengan Sikap Mutiara"
+    }
   },
   {
     "rank": 68,
@@ -554,7 +1493,21 @@ export const VIDEOS = [    {
     "src": "/media/20240111_7322761248985156869.mp4",
     "poster": "/media/posters/20240111_7322761248985156869.jpg",
     "views": 248,
-    "duration": 6
+    "duration": 6,
+    "titles": {
+      "en": "Customisable Colour, Made by the Manufacturer, Not a Middleman",
+      "zh": "可定制颜色，由厂家制造，不是中间商",
+      "es": "Color personalizable, hecho por el fabricante, no por un intermediario",
+      "fr": "Couleur personnalisable, faite par le fabricant, pas par un intermédiaire",
+      "pt": "Cor personalizável, feita pelo fabricante, não por um intermediário",
+      "de": "Anpassbare Farbe, vom Hersteller gemacht, nicht vom Zwischenhändler",
+      "ru": "Настраиваемый цвет, сделанный производителем, а не посредником",
+      "ar": "لون قابل للتخصيص، من صنع الشركة المصنعة، وليس وسيطًا",
+      "th": "สีที่ปรับแต่งได้ ผลิตโดยผู้ผลิต ไม่ใช่คนกลาง",
+      "vi": "Màu tùy chỉnh được, do nhà sản xuất làm, không phải trung gian",
+      "id": "Warna yang Dapat Disesuaikan, Dibuat oleh Produsen, Bukan Perantara",
+      "ms": "Warna Boleh Disesuaikan, Dibuat oleh Pengilang, Bukan Orang Tengah"
+    }
   },
   {
     "rank": 69,
@@ -562,7 +1515,21 @@ export const VIDEOS = [    {
     "src": "/media/20240319_7348014484910329093.mp4",
     "poster": "/media/posters/20240319_7348014484910329093.jpg",
     "views": 244,
-    "duration": 6
+    "duration": 6,
+    "titles": {
+      "en": "Bright Colours Only: Which One Gets Your Vote?",
+      "zh": "只要亮色：哪一只得你的票？",
+      "es": "Solo colores brillantes: ¿cuál se lleva tu voto?",
+      "fr": "Que des couleurs vives : laquelle remporte votre vote ?",
+      "pt": "Só cores brilhantes: qual recebe o seu voto?",
+      "de": "Nur helle Farben: welche bekommt Ihre Stimme?",
+      "ru": "Только яркие цвета: какой получит ваш голос?",
+      "ar": "ألوان زاهية فقط: أيها يحصل على صوتك؟",
+      "th": "สีสดเท่านั้น: สีไหนได้คะแนนจากคุณ?",
+      "vi": "Chỉ màu sáng: màu nào nhận được phiếu bầu của bạn?",
+      "id": "Hanya Warna Cerah: Mana yang Mendapat Suara Anda?",
+      "ms": "Warna Cerah Sahaja: Yang Mana Mendapat Undi Anda?"
+    }
   },
   {
     "rank": 70,
@@ -570,7 +1537,21 @@ export const VIDEOS = [    {
     "src": "/media/20240118_7325362207884086534.mp4",
     "poster": "/media/posters/20240118_7325362207884086534.jpg",
     "views": 243,
-    "duration": 13
+    "duration": 13,
+    "titles": {
+      "en": "Fifteen Seconds Inside a Working Paint Factory",
+      "zh": "十五秒走进一家正在运转的油漆工厂",
+      "es": "Quince segundos dentro de una fábrica de pintura en funcionamiento",
+      "fr": "Quinze secondes dans une usine de peinture en activité",
+      "pt": "Quinze segundos dentro de uma fábrica de tintas em funcionamento",
+      "de": "Fünfzehn Sekunden in einer arbeitenden Lackfabrik",
+      "ru": "Пятнадцать секунд внутри работающего лакокрасочного завода",
+      "ar": "خمس عشرة ثانية داخل مصنع دهانات يعمل",
+      "th": "สิบห้าวินาทีภายในโรงงานสีที่กำลังทำงาน",
+      "vi": "Mười lăm giây bên trong một nhà máy sơn đang hoạt động",
+      "id": "Lima Belas Detik di Dalam Pabrik Cat yang Sedang Bekerja",
+      "ms": "Lima Belas Saat di Dalam Kilang Cat yang Sedang Beroperasi"
+    }
   },
   {
     "rank": 71,
@@ -578,7 +1559,21 @@ export const VIDEOS = [    {
     "src": "/media/20240111_7322760924383677702.mp4",
     "poster": "/media/posters/20240111_7322760924383677702.jpg",
     "views": 229,
-    "duration": 11
+    "duration": 11,
+    "titles": {
+      "en": "Made to Your Spec: Custom Colour Mixing in Action",
+      "zh": "按你的规格制造：定制调色实拍",
+      "es": "Hecho a tu medida: mezcla de color personalizada en acción",
+      "fr": "Fait selon vos spécifications : mélange de couleur personnalisé en action",
+      "pt": "Feito sob a sua especificação: mistura de cor personalizada em ação",
+      "de": "Nach Ihrer Spezifikation gefertigt: individuelle Farbmischung in Aktion",
+      "ru": "Сделано по вашей спецификации: индивидуальное смешивание цвета в действии",
+      "ar": "مصنوع وفق مواصفاتك: خلط ألوان مخصص أثناء العمل",
+      "th": "ผลิตตามสเปกของคุณ: การผสมสีสั่งทำขณะทำงาน",
+      "vi": "Làm theo thông số của bạn: pha màu tùy chỉnh đang diễn ra",
+      "id": "Dibuat Sesuai Spesifikasi Anda: Pencampuran Warna Kustom Beraksi",
+      "ms": "Dibuat Mengikut Spesifikasi Anda: Bancuhan Warna Tersuai Beraksi"
+    }
   },
   {
     "rank": 72,
@@ -586,7 +1581,21 @@ export const VIDEOS = [    {
     "src": "/media/20240612_7379605998924762374.mp4",
     "poster": "/media/posters/20240612_7379605998924762374.jpg",
     "views": 181,
-    "duration": 14
+    "duration": 14,
+    "titles": {
+      "en": "Third Visit to the Bench: Hand-Mixing, Slow and Precise",
+      "zh": "第三次来到调色台：手工调配，慢而精准",
+      "es": "Tercera visita al banco: mezcla a mano, lenta y precisa",
+      "fr": "Troisième visite à l’établi : mélange à la main, lent et précis",
+      "pt": "Terceira visita à bancada: mistura à mão, lenta e precisa",
+      "de": "Dritter Besuch an der Bank: Handmischung, langsam und präzise",
+      "ru": "Третий визит к столу: ручное смешивание, медленно и точно",
+      "ar": "الزيارة الثالثة لطاولة الخلط: خلط يدوي، ببطء ودقة",
+      "th": "ครั้งที่สามที่โต๊ะผสม: ผสมด้วยมือ ช้าและแม่นยำ",
+      "vi": "Lần thứ ba tại bàn pha: pha tay, chậm và chính xác",
+      "id": "Kunjungan Ketiga ke Meja: Pencampuran Tangan, Lambat dan Presisi",
+      "ms": "Lawatan Ketiga ke Meja: Bancuhan Tangan, Perlahan dan Tepat"
+    }
   },
   {
     "rank": 73,
@@ -594,6 +1603,20 @@ export const VIDEOS = [    {
     "src": "/media/20240104_7320170149661789445.mp4",
     "poster": "/media/posters/20240104_7320170149661789445.jpg",
     "views": 72,
-    "duration": 24
+    "duration": 24,
+    "titles": {
+      "en": "The Long Pour: 26 Seconds With a Colour That Keeps Changing",
+      "zh": "长长一倒：26 秒看着一个不断变化的颜色",
+      "es": "El vertido largo: 26 segundos con un color que no deja de cambiar",
+      "fr": "Le long versement : 26 secondes avec une couleur qui ne cesse de changer",
+      "pt": "O despejo longo: 26 segundos com uma cor que não para de mudar",
+      "de": "Der lange Guss: 26 Sekunden mit einer Farbe, die sich ständig verändert",
+      "ru": "Долгий розлив: 26 секунд с цветом, который всё время меняется",
+      "ar": "السكب الطويل: 26 ثانية مع لون يستمر في التغير",
+      "th": "การเทยาว: 26 วินาทีกับสีที่เปลี่ยนแปลงตลอดเวลา",
+      "vi": "Dòng rót dài: 26 giây với một màu liên tục thay đổi",
+      "id": "Tuangan Panjang: 26 Detik dengan Warna yang Terus Berubah",
+      "ms": "Tuangan Panjang: 26 Saat dengan Warna yang Terus Berubah"
+    }
   }
-];
+]

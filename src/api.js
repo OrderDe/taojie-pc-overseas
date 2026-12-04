@@ -12,7 +12,7 @@ import { locale } from './i18n.js'
 
 export const API_BASE = (import.meta.env.VITE_API_BASE || '/api').replace(/\/$/, '')
 
-const TIMEOUT_MS = 6000
+const TIMEOUT_MS = 15000
 
 async function getJson(path, params = {}, timeoutMs = TIMEOUT_MS) {
   const qs = new URLSearchParams()
@@ -23,7 +23,7 @@ async function getJson(path, params = {}, timeoutMs = TIMEOUT_MS) {
   const ctrl = new AbortController()
   const timer = setTimeout(() => ctrl.abort(), timeoutMs)
   try {
-    const res = await fetch(url, { signal: ctrl.signal, headers: { Accept: 'application/json' } })
+    const res = await fetch(url, { signal: ctrl.signal, cache: 'no-store', headers: { Accept: 'application/json' } })
     if (!res.ok) throw new Error(`HTTP ${res.status}`)
     const body = await res.json()
     // CRMEB wraps payloads as { status, msg, data }

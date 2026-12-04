@@ -15,7 +15,7 @@ import { VIDEOS } from './data/videos.js'
 // first-paint bundle small.
 import { fetchCategories, fetchKeywords, fetchProducts, fetchProductDetail, fetchBrands, demoBrands, fetchFormulaBrands, fetchFormulaModels, fetchFormulaSearch, fetchFormulaDetail, fetchCustomPage, submitRfq } from './api.js'
 import { siteConfig } from './siteConfig.js'
-import { LANGS, locale, setLocale, t, tx, localizedConfig, specKeyLabel } from './i18n.js'
+import { LANGS, locale, setLocale, t, tx, localizedConfig, specKeyLabel, collapseCategoryPath } from './i18n.js'
 import { CURRENCIES, displayCode, baseCode, isConverted, formatPrice, initFx, setDisplay, currencyForLocale } from './utils/currency.js'
 import { startTracking, trackView, trackClick } from './utils/track.js'
 import { buildChatProduct, saveChatProduct } from './utils/chatProduct.js'
@@ -76,7 +76,7 @@ async function openMessage() {
   await ensureMsg()
   view.value = 'message'
   currentPageLabel.value = 'message'; trackView('message')
-  document.title = 'Message Board — Leave Your Requirement | Car Paint Factory'
+  syncTitle()
   window.scrollTo({ top: 0 })
   if (window.location.pathname !== '/message') history.pushState(null, '', '/message')
 }
@@ -107,13 +107,17 @@ const techViewAll = computed(() => { const T = articlesData.value && articlesDat
 const articleSlug = ref('')
 const articleI18n = ref({})
 async function loadArticleI18n(lang) {
-  if (!lang || lang === 'en') { articleI18n.value = {}; return }
+  // Clear the previous language's map up front: while the new file is
+  // in flight the titles fall back to English/Chinese instead of
+  // lingering in the language the visitor just switched away from.
+  articleI18n.value = {}
+  if (!lang || lang === 'en') return
   try {
-    const r = await fetch('/i18n/articles-' + lang + '.json')
+    const r = await fetch('/i18n/articles-' + lang + '.json', { cache: 'no-store' })
     if (r.ok) {
       const map = {}
       ;(await r.json()).forEach((x) => { map[x.slug] = x })
-      articleI18n.value = map
+      if (locale.value === lang) articleI18n.value = map
     }
   } catch (e) { /* keep English fallback */ }
 }
@@ -127,7 +131,7 @@ const articleTitle = (a) => (articleI18n.value[a.slug] ? a.title : (locale.value
 function openNews() {
   view.value = 'news'
   currentPageLabel.value = 'news'; trackView('news')
-  document.title = 'Car Paint Tech Articles — TECH TALK | Car Paint Factory'
+  syncTitle()
   window.scrollTo({ top: 0 })
   if (window.location.pathname !== '/news') history.pushState(null, '', '/news')
 }
@@ -136,7 +140,7 @@ function openArticle(slug) {
   view.value = 'article'
   currentPageLabel.value = 'news'; trackView('news')
   const a = articlesList.value.find((x) => x.slug === slug)
-  if (a) document.title = articleTitle(a) + ' | Car Paint Factory'
+  if (a) syncTitle()
   window.scrollTo({ top: 0 })
   const path = '/news/' + slug
   if (window.location.pathname !== path) history.pushState(null, '', path)
@@ -575,7 +579,6 @@ async function pickCategory(id, toggleBranch = false) {
 async function openBrandSection(item) {
   const brandId = String(item.link || '').replace('#brand/', '')
   view.value = 'home'
-  document.title = 'Car Paint Manufacturer in China — 2K Clear Coat, 1K Basecoat & Auto Refinish Paint | MixonColor Meishicai'
   activeCategory.value = ''
   searchedQuery.value = ''
   query.value = ''
@@ -735,7 +738,7 @@ function openVideos() {
   videosPage.value = 1
   view.value = 'videos'
   currentPageLabel.value = 'videos'; trackView('videos')
-  document.title = 'Car Paint Videos — Spraying, Mixing & Colour Matching | Car Paint Factory'
+  syncTitle()
   window.scrollTo({ top: 0 })
   if (window.location.pathname !== '/videos') history.pushState(null, '', '/videos')
 }
@@ -748,7 +751,7 @@ async function openDocs(kind) {
   docsKind.value = kind
   view.value = 'docs'
   currentPageLabel.value = kind; trackView(kind)
-  document.title = kind === 'tds' ? 'Technical Data Sheets (TDS) — Car Paint | MixonColor Meishicai' : 'Safety Data Sheets (SDS) — Car Paint | MixonColor Meishicai'
+  syncTitle()
   window.scrollTo({ top: 0 })
   const path = '/' + kind
   if (window.location.pathname !== path) history.pushState(null, '', path)
@@ -1089,6 +1092,14 @@ async function refreshCatalogue() {
   keywords.value = kws.items
   noteDemo(cats.demo || kws.demo)
   await loadProducts()
+  // The profile showcase is fetched once per language too: its
+  // product names are language-resolved server-side like the
+  // catalogue's, so a language switch must refetch it instead of
+  // leaving the profile page in the previous language.
+  if (showcaseRequested) {
+    showcaseRequested = false
+    loadProfileShowcase()
+  }
   if (view.value === 'detail' && selected.value) {
     const id = selected.value.id
     const { item } = await fetchProductDetail(id)
@@ -1121,6 +1132,26 @@ async function refreshFormulaLanguage() {
   }))
   await Promise.all(requests)
 }
+// Browser tab title follows the current view AND language (the
+// per-view strings live in the i18n dictionary as title* keys);
+// article / product / custom-page titles use their own localized
+// names. Called from the view openers and re-run on view or
+// language changes via the watcher below.
+function syncTitle() {
+  const v = view.value
+  if (v === 'article' && currentArticle.value) document.title = articleTitle(currentArticle.value) + ' | Car Paint Factory'
+  else if (v === 'news') document.title = t('titleNews')
+  else if (v === 'message') document.title = t('titleMessage')
+  else if (v === 'videos') document.title = t('titleVideos')
+  else if (v === 'docs') document.title = docsKind.value === 'sds' ? t('titleSds') : t('titleTds')
+  else if (v === 'formula') document.title = t('titleFormula')
+  else if (v === 'profile') document.title = t('titleProfile')
+  else if (v === 'detail' && selected.value) document.title = tx(selected.value.name) + ' | Car Paint Factory'
+  else if (v === 'page' && customPage.value) document.title = (tx(customPage.value.titles) || t('titleHome')) + ' | Car Paint Factory'
+  else if (v === 'home' && brandSectionNames.value) document.title = (tx(brandSectionNames.value) || t('titleHome'))
+  else document.title = t('titleHome')
+}
+watch([view, locale, docsKind, articleSlug, selected, brandSectionNames, customPage], () => syncTitle())
 watch(locale, () => { refreshCatalogue(); refreshFormulaLanguage() })
 onMounted(async () => {
   // Visitor statistics: report this landing and start the heartbeat.
@@ -1174,7 +1205,7 @@ onMounted(async () => {
       if (view.value === 'news' && articlesList.value.some((a) => a.slug === s)) {
         articleSlug.value = s; view.value = 'article'
         const a = articlesList.value.find((x) => x.slug === s)
-        if (a) document.title = articleTitle(a) + ' | Car Paint Factory'
+        if (a) syncTitle()
       }
     })
   }
@@ -1291,8 +1322,8 @@ onMounted(async () => {
       <section class="ha-hero">
         <div class="wrap">
           <p class="ha-kicker">{{ t('haKicker') }}</p>
-          <h1>{{ t('haTitle') }}</h1>
-          <p class="ha-sub">{{ t('haSub') }}</p>
+          <h1 dir="auto">{{ t('haTitle') }}</h1>
+          <p class="ha-sub" dir="auto">{{ t('haSub') }}</p>
           <div class="ha-shelf">
             <figure><div class="ha-can"><img src="/images/home/can-clearcoat.jpg" :alt="t('haCanClear')" /></div><figcaption>{{ t('haCanClear') }}<small>{{ t('haCanClearSub') }}</small></figcaption></figure>
             <figure><div class="ha-can"><img src="/images/home/can-basecoat.gif" :alt="t('haCanBase')" /></div><figcaption>{{ t('haCanBase') }}<small>{{ t('haCanBaseSub') }}</small></figcaption></figure>
@@ -1337,7 +1368,7 @@ onMounted(async () => {
             <button v-for="c in navigationCategories" :key="c.id" :class="{ active: activeCategory === String(c.id) }"
               :style="{ paddingLeft: (12 + (c.level - 1) * 14) + 'px' }" :title="c.pathName"
               :aria-expanded="c.hasChildren ? expandedCategoryIds.has(String(c.id)) : undefined" @click="pickCategory(String(c.id), true)">
-              {{ tx(c.name) }} <span v-if="c.hasChildren">{{ expandedCategoryIds.has(String(c.id)) ? '⌄' : '›' }}</span>
+              {{ tx(c.name) }} <span v-if="c.hasChildren" class="flip-rtl">{{ expandedCategoryIds.has(String(c.id)) ? '⌄' : '›' }}</span>
             </button>
           </aside>
         <div class="catalogue-head">
@@ -1356,9 +1387,9 @@ onMounted(async () => {
             @open="openProduct" @add="addToCart" @quote="requestQuoteChat" />
         </div>
         <div v-if="productsPages > 1" class="formula-pager">
-          <button class="btn btn-ghost btn-sm" :disabled="productsPage <= 1" @click="goProductsPage(productsPage - 1)">‹</button>
+          <button class="btn btn-ghost btn-sm flip-rtl" :disabled="productsPage <= 1" @click="goProductsPage(productsPage - 1)">‹</button>
           <span>{{ productsPage }} / {{ productsPages }}</span>
-          <button class="btn btn-ghost btn-sm" :disabled="productsPage >= productsPages" @click="goProductsPage(productsPage + 1)">›</button>
+          <button class="btn btn-ghost btn-sm flip-rtl" :disabled="productsPage >= productsPages" @click="goProductsPage(productsPage + 1)">›</button>
         </div>
       </section>
 
@@ -1411,7 +1442,7 @@ onMounted(async () => {
             <h2 class="ha-h2">{{ t('haVideosTitle') }}</h2>
             <p class="ha-lead ha-lead-inline">{{ t('haVideosLead') }}</p>
           </div>
-          <button type="button" class="btn btn-ghost btn-sm" @click="openVideos">{{ t('viewAllVideos') }} →</button>
+          <button type="button" class="btn btn-ghost btn-sm" @click="openVideos">{{ t('viewAllVideos') }} <span class="flip-rtl">→</span></button>
         </div>
         <div class="video-grid">
           <VideoCard v-for="v in homeVideos" :key="v.rank" :video="v" />
@@ -1433,12 +1464,12 @@ onMounted(async () => {
             <div class="news-card-body">
               <span class="news-tag">{{ newsStr.series }} #{{ a.n }}</span>
               <h3>{{ articleTitle(a) }}</h3>
-              <span class="news-read">{{ newsStr.read }} →</span>
+              <span class="news-read">{{ newsStr.read }} <span class="flip-rtl">→</span></span>
             </div>
           </article>
         </div>
         <div class="home-tech-more">
-          <button type="button" class="btn btn-primary" @click="openNews">{{ techViewAll }} →</button>
+          <button type="button" class="btn btn-primary" @click="openNews">{{ techViewAll }} <span class="flip-rtl">→</span></button>
         </div>
       </section>
 
@@ -1474,7 +1505,7 @@ onMounted(async () => {
           </div>
         </div>
         <div class="detail-info">
-          <p class="card-cat">{{ tx(selected.category) }}</p>
+          <p class="card-cat">{{ collapseCategoryPath(tx(selected.category)) }}</p>
           <p v-if="selected.tag" class="detail-tag-row"><span class="card-tag detail-tag">{{ selected.tag }}</span></p>
           <h1>{{ tx(selected.name) }}</h1>
           <p class="detail-price"><b v-if="selectedNegotiable" class="price-negotiable">{{ t('negotiable') }}</b>
@@ -1552,9 +1583,9 @@ onMounted(async () => {
           </tbody>
         </table>
         <div v-if="formulaPages > 1" class="formula-pager">
-          <button class="btn btn-ghost btn-sm" :disabled="formulaPage <= 1" @click="runFormulaSearch(formulaPage - 1)">‹</button>
+          <button class="btn btn-ghost btn-sm flip-rtl" :disabled="formulaPage <= 1" @click="runFormulaSearch(formulaPage - 1)">‹</button>
           <span>{{ formulaPage }} / {{ formulaPages }}</span>
-          <button class="btn btn-ghost btn-sm" :disabled="formulaPage >= formulaPages" @click="runFormulaSearch(formulaPage + 1)">›</button>
+          <button class="btn btn-ghost btn-sm flip-rtl" :disabled="formulaPage >= formulaPages" @click="runFormulaSearch(formulaPage + 1)">›</button>
         </div>
       </template>
       <template v-else>
@@ -1865,7 +1896,7 @@ onMounted(async () => {
           <div class="news-card-body">
             <span class="news-tag">{{ newsStr.series }} #{{ a.n }}</span>
             <h3>{{ articleTitle(a) }}</h3>
-            <span class="news-read">{{ newsStr.read }} →</span>
+            <span class="news-read">{{ newsStr.read }} <span class="flip-rtl">→</span></span>
           </div>
         </article>
       </div>
