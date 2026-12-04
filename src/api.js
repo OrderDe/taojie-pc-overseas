@@ -23,7 +23,7 @@ async function getJson(path, params = {}, timeoutMs = TIMEOUT_MS) {
   const ctrl = new AbortController()
   const timer = setTimeout(() => ctrl.abort(), timeoutMs)
   try {
-    const res = await fetch(url, { signal: ctrl.signal, headers: { Accept: 'application/json' } })
+    const res = await fetch(url, { signal: ctrl.signal, headers: { Accept: 'application/json' }, cache: 'no-store' })
     if (!res.ok) throw new Error(`HTTP ${res.status}`)
     const body = await res.json()
     // CRMEB wraps payloads as { status, msg, data }

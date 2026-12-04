@@ -13,6 +13,15 @@ const unitLabel = computed(() => {
   const u = String(props.product.unit ?? '').trim()
   return u && u !== '无' ? u : ''
 })
+// Compact spots show only the leaf segment of the category path
+// ("Automotive Paint / 1K Pearl Series / 1K Pearl Series" -> the
+// leaf), the same convention as the profile category cards in
+// App.vue: parent and child categories often share a name, so the
+// full path reads as if the name were printed twice.
+function leafName(name) {
+  const parts = String(name || '').split('/').map((s) => s.trim()).filter(Boolean)
+  return parts.length ? parts[parts.length - 1] : String(name || '')
+}
 </script>
 
 <template>
@@ -25,7 +34,7 @@ const unitLabel = computed(() => {
       <span class="card-spectrum"></span>
     </div>
     <div class="card-body">
-      <p class="card-cat">{{ tx(product.category) }}</p>
+      <p class="card-cat">{{ leafName(tx(product.category)) }}</p>
       <h3 class="card-name">{{ tx(product.name) }}</h3>
 
       <!-- Theme D: spec rows on the card -->

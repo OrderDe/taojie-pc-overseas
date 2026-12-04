@@ -72,8 +72,8 @@ body { background: #f3f3f5; }
 .cart-btn { border: 2px solid var(--brand); background: transparent; color: var(--brand); border-radius: 999px; padding: 10px 22px; font-weight: 700; }
 .cart-btn b { background: var(--accent); color: #fff; border-radius: 999px; padding: 1px 8px; margin-inline-start: 6px; }
 .zones { background: var(--surface); border-bottom: 1px solid var(--line); }
-.zones-in { display: flex; flex-wrap: wrap; align-items: center; gap: 0 30px; }
-.zones-in button { border: 0; background: none; padding: 12px 2px; font-weight: 600; color: var(--ink); }
+.zones-in { display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; }
+.zones-in button { border: 0; background: none; padding: 12px 8px; font-weight: 600; color: var(--ink); flex: 1 1 auto; text-align: center; white-space: nowrap; font-size: 15px; }
 .zones-in button:hover { color: var(--brand); }
 /* Persistent RFQ call-to-action at the end of the zone nav: solid brand
    pill with a soft breathing halo, so the quote entry is always visible
@@ -361,3 +361,49 @@ body { background: #f3f3f5; }
   .profile-contact-band { padding: 22px; }
 }
 @media (max-width: 720px) { .formula-table th:nth-child(6), .formula-table td:nth-child(6) { display: none; } }
+
+/* ---- 2026-12-04 style-fix round (multilingual layout) ---- */
+/* Product cards: product names clamp to a fixed two lines, the
+   category and price rows stay on one line, so every card in a row
+   keeps the same height and the action buttons (pinned to the card
+   bottom by margin-top:auto) line up. The negotiable-price label is
+   long in several languages (ru "Цена договорная", vi "Giá thương
+   lượng") and wrapped at the full price size — it gets a smaller
+   size and nowrap here and on the detail page. */
+.card-name { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.6em; }
+.card-cat { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card-price { display: flex; align-items: baseline; gap: 8px; flex-wrap: nowrap; overflow: hidden; }
+.card-price b, .card-price s, .card-price small { white-space: nowrap; }
+.card-price s, .card-price small { margin-inline-start: 0; }
+.card-price .price-negotiable { font-size: 19px; }
+.detail-price .price-negotiable { font-size: 24px; white-space: nowrap; }
+/* While a language switch reloads the catalogue, the grid dims so
+   the previous language's names are not read as current content. */
+.grid { transition: opacity .18s ease; }
+.grid-loading { opacity: .45; pointer-events: none; }
+/* Footer: the live layout has five blocks (blurb, two link columns,
+   contact, note) — give them five tracks with a wider blurb column
+   and slightly smaller blurb type so the columns balance instead of
+   the blurb towering over the rest. Desktop only; the <=1020px
+   single-column rule above still applies below that width. */
+@media (min-width: 1021px) {
+  .footer-in { grid-template-columns: 2.7fr 1fr 1fr 1.1fr 1.3fr; }
+  .footer-in > div:first-child p { font-size: 14.5px; line-height: 1.65; }
+}
+/* Banner / hero titles sit on a red logo-photo background: deepen
+   the shade gradient and add text shadows so the white title stays
+   readable whatever the background image is. */
+.profile-banner-shade { background: linear-gradient(180deg, rgba(8, 10, 14, .55), rgba(8, 10, 14, .84)); }
+.profile-banner-in h1 { text-shadow: 0 2px 16px rgba(0, 0, 0, .55); }
+.profile-banner-sub { text-shadow: 0 1px 10px rgba(0, 0, 0, .55); }
+.hero-main h1 { text-shadow: 0 2px 14px rgba(0, 0, 0, .30); }
+/* Profile bullet lists: markers belong at the inline start; the
+   logical padding already implies that, and in RTL the physical
+   right padding is pinned too so markers can never end up at the
+   line end. */
+.profile-about-text ul, .profile-duo-col ul, .profile-section ul, .profile-block ul { list-style-position: outside; padding-inline-start: 1.5em; }
+[dir='rtl'] .profile-about-text ul, [dir='rtl'] .profile-duo-col ul, [dir='rtl'] .profile-section ul, [dir='rtl'] .profile-block ul { padding-right: 1.5em; padding-left: 0; }
+/* The back-button arrow is a template span (the i18n strings no
+   longer carry one) and flips with the writing direction. */
+.back-arrow { display: inline-block; margin-inline-end: 6px; }
+[dir='rtl'] .back-arrow { transform: scaleX(-1); }

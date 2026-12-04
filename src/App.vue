@@ -720,12 +720,20 @@ async function refreshCatalogue() {
   const lang = locale.value
   ++productsRequest
   loading.value = true
+  // Start the products reload immediately, in parallel with the
+  // category/keyword/brand fetches. Product names are resolved
+  // server-side per language, and the old serial order (categories
+  // first, products last) left the previous language's names on
+  // screen for seconds after a language switch; the grid also dims
+  // while loading (see .grid-loading) so stale names are not read
+  // as current-language content.
+  const productsDone = loadProducts()
   const [cats, kws] = await Promise.all([fetchCategories(), fetchKeywords(), loadBrands()])
   if (lang !== locale.value) return
   categories.value = cats.items
   keywords.value = kws.items
   noteDemo(cats.demo || kws.demo)
-  await loadProducts()
+  await productsDone
   if (view.value === 'detail' && selected.value) {
     const id = selected.value.id
     const { item } = await fetchProductDetail(id)
@@ -889,7 +897,7 @@ onMounted(async () => {
           <button v-for="b in brands" :key="b.id" type="button" :class="{ active: activeBrand === String(b.id) }" @click="pickBrand(String(b.id))">{{ b.name }}</button>
         </div>
         <div v-if="!loading && !products.length" class="empty">{{ t('empty') }}</div>
-        <div class="grid">
+        <div class="grid" :class="{ 'grid-loading': loading }">
           <ProductCard v-for="p in products" :key="p.id" :product="p" :theme="theme"
             @open="openProduct" @add="addToCart" @quote="requestQuoteChat" />
         </div>
@@ -899,7 +907,7 @@ onMounted(async () => {
 
     <!-- Detail view -->
     <main v-else-if="view === 'detail' && selected" class="wrap detail">
-      <button class="btn btn-ghost btn-sm" @click="view = 'home'">{{ t('back') }}</button>
+      <button class="btn btn-ghost btn-sm" @click="view = 'home'"><span class="back-arrow" aria-hidden="true">←</span>{{ t('back') }}</button>
       <div class="detail-grid">
         <div class="detail-media-col">
           <video v-for="url in selected.videos" :key="url" class="detail-video" :src="url" :poster="selected.image || undefined" controls preload="metadata"></video>
@@ -910,7 +918,7 @@ onMounted(async () => {
           </div>
         </div>
         <div class="detail-info">
-          <p class="card-cat">{{ tx(selected.category) }}</p>
+          <p class="card-cat">{{ leafName(tx(selected.category)) }}</p>
           <p v-if="selected.tag" class="detail-tag-row"><span class="card-tag detail-tag">{{ selected.tag }}</span></p>
           <h1>{{ tx(selected.name) }}</h1>
           <p class="detail-price"><b v-if="selectedNegotiable" class="price-negotiable">{{ t('negotiable') }}</b>
@@ -983,7 +991,7 @@ onMounted(async () => {
         </div>
       </template>
       <template v-else>
-        <button class="btn btn-ghost btn-sm" @click="formulaDetail = null">{{ t('back') }}</button>
+        <button class="btn btn-ghost btn-sm" @click="formulaDetail = null"><span class="back-arrow" aria-hidden="true">←</span>{{ t('back') }}</button>
         <h1 class="page-title">{{ formulaDetail.carColor }}</h1>
         <p class="formula-meta">{{ formulaDetail.brandName }} · {{ formulaDetail.modelName }} · {{ t('colCode') }}: {{ formulaDetail.colorNum }}<span v-if="formulaDetail.cardNum"> · {{ formulaDetail.cardNum }}</span></p>
         <img v-if="formulaDetail.carImage" class="formula-photo" :src="formulaDetail.carImage" alt="" @error="$event.target.remove()" />
