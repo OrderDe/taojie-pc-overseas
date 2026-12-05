@@ -914,6 +914,71 @@ export const ARTICLES = [
    }
   ],
   "cover": "/media/news/post-12.jpg"
+ },
+ {
+  "n": 13,
+  "slug": "batch-to-batch-colour-shift",
+  "title": "Batch-to-Batch Colour Shift: When the Same Code Sprays Different",
+  "titleZh": "同一个色号，为什么这批漆喷出来不一样",
+  "points": [
+   "A colour code names a target, not an identical liquid — pigment lots, resin lots and factory tinting tolerances all drift between batches",
+   "Never trust a new drum blind: spray a card from the new batch and compare it against the car in daylight before a drop goes on the panel",
+   "Record the batch number on every job card — a mismatch you can trace to a drum is a supplier conversation, not a comeback on your name"
+  ],
+  "sections": [
+   {
+    "h": "The drum that changed nothing — except the colour",
+    "paras": [
+     "You know this job. A silver Toyota, a wing and a door, a code you have sprayed a dozen times. The old drum ran out halfway through the mix, so you opened a fresh one — same brand, same code, same shelf, delivered last week. You mixed it exactly the same way: same ratio, same reducer, same gun. The spray-out card dried, you held it up against the car in daylight — and it was wrong. Not wildly wrong. Wrong in the way that makes you squint and tilt the card, hoping the angle is lying to you. A touch darker. A touch dirtier. Just enough that the customer will see it the moment the car is in his driveway, and just enough that no amount of polishing will fix it.",
+     "Nothing about your technique changed. The paint did. And this is the part of the trade nobody warns you about when you learn to match colour: a colour code is a target, not a promise. Two drums with the same code on the label are two different liquids, made on different days, from different lots of raw material, by a factory working to a tolerance — not to perfection. Once you understand where the drift comes from, a batch change stops being a surprise and becomes a five-minute check you build into every job."
+    ]
+   },
+   {
+    "h": "Why the same code is never the same paint",
+    "paras": [
+     "Paint is made from lots. A lot of pigment is a single production run at the pigment factory — a few tonnes of powder, ground and graded together. The next lot comes from a different run of feedstock, a different grind, a different day. Pigment makers work to tight tolerances, but \"tight\" in pigment manufacturing still means a measurable difference in strength and undertone. The same is true of the resin that carries the pigment, and of the tinters your paint supplier uses to build the colour.",
+     "At the paint factory, your colour is mixed to a tolerance, not to zero. Most automotive paint manufacturers aim for a colour difference of roughly ΔE 0.5–1.0 against the master standard — a difference the eye can just about detect side by side under good light, and that most people would never notice on its own. But tolerances stack. Your old drum may have sat 0.6 ΔE to the warm side of the master; the new drum 0.6 ΔE to the cool side. Each drum is \"within spec\". The gap between them is 1.2 ΔE — visible, and entirely legal. Nobody did anything wrong. The system is built this way.",
+     "Add the realities of the supply chain: a tinter that has sat in a warehouse for six months loses a little strength as the pigment settles and the solvent evaporates through the seal; a drum stored through a hot summer ages faster than one stored cool; a factory switching pigment suppliers mid-year changes the recipe underneath the code without changing the label. None of this shows up in the code. The code only tells you what the colour is supposed to be."
+    ]
+   },
+   {
+    "h": "The three ways a batch catches you",
+    "paras": [
+     "First, the mid-job drum change. This is the classic, and it is the one that costs the most, because you discover it with paint already on the car. A wing in the old batch, a door in the new batch, and the car goes out with two panels that don't agree with each other — the worst possible version of the problem, because the customer's eye compares the panels directly, millimetre apart.",
+     "Second, the old-stock trap. A drum that has been on your shelf for a year or more — a slow-moving colour you only spray twice a year. The pigment has settled hard into the bottom, the solvent balance has shifted, and no amount of shaking on the day fully brings it back. The colour sprays out darker and dirtier than the code, and you blame your gun before you blame the drum.",
+     "Third, the quiet one: the batch you never noticed changing. You finish one job with drum A, start the next with drum B, and both customers are happy — but drum B was slightly off, and the second car is the one that comes back, because its owner parks next to an identical car every day. Batch drift is usually small enough to survive one job and large enough to fail the next."
+    ]
+   },
+   {
+    "h": "The five-minute test that saves the job",
+    "paras": [
+     "The rule is simple and non-negotiable: every new drum gets a spray-out card before it goes on a car. Not most new drums. Every one. It takes five minutes and a scrap of card, and it is the cheapest insurance in the shop. Do it like this:",
+     "1. Stir the drum properly. Not a swirl with a stick — a mechanical shaker for 10–15 minutes, or a thorough hand stir that scrapes the bottom and the sides. Pigment settles; the top of an unstirred drum is a different paint from the bottom. If the drum has been standing for months, shake it twice as long and check the bottom with a clean stick for a hard settled layer.",
+     "2. Mix exactly as the job will be mixed. Same ratio, same reducer grade for today's temperature, same hardener. A test mixed differently from the job tests nothing.",
+     "3. Spray the card the way you will spray the car. Same gun, same distance (15–20 cm), same overlap, same number of coats to full hiding, and clear it if the job gets clear. Let it dry completely — a wet card is a different colour from a finished panel, and metallics in particular shift as they dry.",
+     "4. Compare it against the car, in daylight, at three angles. Face-on, 45°, and near-grazing. And compare it against the previous drum's card if you still have one — that tells you whether the new batch moved, and in which direction.",
+     "5. If it matches, write the batch number on the job card and spray the car. If it doesn't, you have found the problem at the card stage, where the fix is free — not at the car stage, where it costs a respray."
+    ]
+   },
+   {
+    "h": "When the new batch genuinely doesn't match",
+    "paras": [
+     "First, rule out your own process. Re-shake the drum and spray a second card. If the second card agrees with the first, the batch is the problem, not your mixing. If the second card is different from the first, the drum wasn't stirred — shake it properly and test again.",
+     "Then decide how far off it is. A small shift — a touch light, a touch dark, a slight change in flop — can usually be corrected with a small tinter addition: a drop of white to lift it, a drop of black or the relevant tinter to pull it back, mixed and tested in small steps. Work in grams, write down every addition, and spray a fresh card after each adjustment. Never adjust blind on the car, and never add tinter to a full mixed cup you can't test first.",
+     "A large shift is a different conversation. If the new batch is visibly wrong against the car — the wrong undertone, a muddy flop, a shade a full step off — do not try to tint your way out of it. You will spend an hour and a litre of paint building a colour that is still wrong in a different light. Call the supplier with the batch number, the code, and your two spray-out cards. A reputable supplier will replace a drum that is out of tolerance, and the batch number is what makes that conversation possible. Without it, you are a painter complaining about a feeling; with it, you are a customer reporting a measurable defect.",
+     "And the practical fallback that saves most jobs: blend. A batch difference that would shout across an edge-to-edge panel becomes invisible when the colour is faded across 20–30 cm of the adjacent panel. If the shift is small and the drum can't be replaced today, blend the repair and move on — but write the batch number down anyway, because the next car in that colour will need the same decision."
+    ]
+   },
+   {
+    "h": "Batch numbers are your insurance",
+    "paras": [
+     "None of this works without the paperwork. Write the batch number — it is printed on the drum label, usually near the production date — on every job card, next to the colour code and the date. It takes ten seconds. It turns \"the paint was wrong\" from an argument into a fact: which drum, which date, which supplier, which job. When a customer comes back a month later, the batch number tells you whether the colour you sprayed was the batch that drifted — and whether the car sitting next to his is about to have the same problem.",
+     "Keep your retained cards too. A spray-out card from every batch, labelled with the code and the batch number, filed in a box by month, is the cheapest quality system a small shop can own. It costs nothing but a card and a minute, and it is the difference between \"I think the new batch is off\" and \"here are the two cards, look for yourself.\" The customer can't argue with a card. The supplier can't argue with a card. And the next painter who picks up that colour in your shop starts from evidence instead of from scratch.",
+     "Batch-to-batch shift is not a fault in your work and it is not a reason to change supplier. It is a property of manufactured paint, the same as drying time or viscosity. The painters who never get caught by it are not luckier than you. They just check every drum, write down every batch, and never let a new tin go on a car untested. Five minutes, one card, one number on a job sheet. That is the whole system — and it is the difference between a colour you can defend and a comeback you can't explain."
+    ]
+   }
+  ],
+  "cover": "/media/news/post-13.jpg"
  }
 ]
 
