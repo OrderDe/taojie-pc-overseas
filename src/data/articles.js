@@ -979,6 +979,69 @@ export const ARTICLES = [
    }
   ],
   "cover": "/media/news/post-13.jpg"
+ },
+ {
+  "n": 14,
+  "slug": "die-back-clear-loses-gloss-overnight",
+  "title": "Die-Back: Why Your Clear Looks Glossy at Noon and Flat by Morning",
+  "titleZh": "清漆当时亮、隔夜变哑：失光回缩是怎么回事",
+  "points": [
+   "Die-back is solvent still escaping after the clear has skinned over — the gloss you see at noon is wet film, not cured film",
+   "The three real causes: coats laid on too heavy and too fast, clear sprayed before the basecoat had flashed off, and polishing or baking before the film has cured through",
+   "Give it the time it needs: full flash-off between coats, the right hardener and reducer for the day's temperature, and never polish a film that is still curing"
+  ],
+  "sections": [
+   {
+    "h": "The Panel That Lost Its Shine Overnight",
+    "paras": [
+     "Four o'clock in the afternoon, the job is done. The bonnet looks like black glass — you can read the booth lights in it, the reflection is sharp edge to edge, and you are already thinking about handing the keys back. You leave the car in the booth overnight, come in the next morning with your coffee, and stop in the doorway. The gloss is gone. Not scratched off, not dulled by dust — just gone, as if someone swapped your panel for a cheaper one while you slept. The reflection is soft, the depth has flattened out, and the whole panel looks tired.",
+     "Nothing touched that panel overnight. No one polished it, no one washed it, no dust storm came through the booth. The paint did this to itself, and it has a name every painter learns sooner or later: die-back. It is one of the most common clearcoat complaints in the trade, and it is also one of the most misunderstood — because the gloss you admired at four o'clock was never the real gloss. It was the gloss of a wet film, and the film was still changing after you walked away."
+    ]
+   },
+   {
+    "h": "What Die-Back Actually Is",
+    "paras": [
+     "A 2K clearcoat cures in two ways at once. The chemical part is the hardener crosslinking the resin — that builds hardness. The physical part is the solvent leaving the film — that is what lets the film settle flat and tight. When the solvent escapes properly, the surface stays smooth and the light bounces back in one clean direction. That is gloss.",
+     "Die-back happens when solvent is still trapped inside the film after the surface has already skinned over. The top dries first and forms a skin; underneath, solvent keeps pushing out, slowly, for hours. As it leaves, the film shrinks a fraction and the surface pulls into a microscopic texture — too fine to see as roughness, but rough enough to scatter light instead of reflecting it. The panel doesn't look damaged. It just looks flat, because the light is no longer coming back in one piece.",
+     "It is worth telling die-back apart from its lookalikes, because the fixes are different. Blushing is a white milky haze that appears while you spray in humid air — moisture, not solvent, and it shows up immediately. Orange peel is texture you can see and feel right after spraying — gun distance and flow, not cure. Fading is a slow loss of gloss over months in sunlight. Die-back is specific: it looked right when you finished, and it went flat overnight or over the next day or two, with no cloudiness and no texture you can feel with a fingertip."
+    ]
+   },
+   {
+    "h": "The Three Ways You Trap Solvent",
+    "paras": [
+     "First, coats laid on too heavy and too fast. Clear goes on in two medium coats, roughly 40–50 microns of wet film each, with a proper flash-off between them. If the first coat goes on heavy and the second follows two minutes later, the solvent in the bottom of the film has nowhere to go — the top skin seals it in. The film looks wet and beautiful at the time precisely because it is full of solvent. The bill comes due overnight.",
+     "Second, clear sprayed over basecoat that hadn't finished flashing off. Basecoat is mostly solvent: a typical two-coat base job is 60–70% solvent by volume when it leaves the gun. If you clear over it after three minutes instead of ten or fifteen, all that basecoat solvent has to escape through your fresh clear. It will, eventually — and it will take the gloss with it. Metallic and pearl basecoats are the worst for this, because painters rush to clear them before the metallic settles.",
+     "Third, the wrong hardener or reducer for the day. A slow hardener on a cold day, or a slow reducer used because it was what was open on the shelf, keeps solvent in the film long after the booth lights go out. A booth at 15°C with a standard hardener behaves like a booth at 25°C with a slow one. Temperature is not a detail here — it is the main variable. And polishing too soon belongs in the same group: compounding a film that is still curing drags solvent to the surface and locks the dullness in, instead of letting the film finish curing and recover on its own."
+    ]
+   },
+   {
+    "h": "The Cure Schedule That Prevents It",
+    "paras": [
+     "Prevention is a schedule, not a feeling. Work to the product's technical data sheet, and when the sheet and your habit disagree, the sheet wins. The numbers that matter:",
+     "1. Flash-off between basecoat coats: 5–10 minutes at 20°C, until the base is fully matt and dry to a light touch — no tack, no wet look. In cold or humid air, give it longer, not shorter.",
+     "2. Flash-off before clear: 10–15 minutes after the last basecoat, longer for metallics and pearls. The base must be uniformly matt. Any patch that still looks damp is solvent waiting to come through your clear.",
+     "3. Clear coats: two medium coats, 40–50 microns wet each, with 5–10 minutes flash-off between them. A single heavy coat that looks like it saves time is the classic die-back setup.",
+     "4. Hardener and reducer matched to the day: fast hardener below about 18°C, standard at 18–25°C, slow above 25°C — and the reducer grade to match. On a cold morning, a fast hardener is not a luxury, it is the difference between a cured film and a film that is still gassing at midnight.",
+     "5. Full cure before any polishing: force-dry 30 minutes at 60°C metal temperature, or air-dry a full 24 hours at 20°C before compounding. Longer in the cold — at 15°C, give it 36–48 hours. If you can still smell solvent when you put your nose near the panel, the film is still curing and the polisher stays in the cupboard."
+    ]
+   },
+   {
+    "h": "You Already Have Die-Back — Now What?",
+    "paras": [
+     "First, don't panic and don't polish. The most common mistake is reaching for the compound the morning after, while the film is still curing. Polishing a film that is still losing solvent makes the dullness permanent — you cut the surface flat while the film underneath is still shrinking, and it dies back again, worse, the next day.",
+     "Wait. Give the panel a full 24–48 hours at room temperature, or a proper bake cycle if it hasn't had one. A surprising amount of mild die-back recovers on its own as the last solvent leaves and the film settles — not to show-car gloss, but close enough that a finishing polish brings it the rest of the way. Check it in daylight, not under booth lights, before you decide anything.",
+     "If the gloss is still flat after a full cure, polish it out properly: a cutting compound on a firm foam pad, moderate speed, light pressure, then a finishing polish on a soft pad. Severe die-back — where the film went properly dull and polishing only brings back a hazy shine — means the texture runs through the film, not just the surface. Then the fix is a re-clear: flat the panel with P800–P1000, clean and tack it, and spray two fresh coats of clear with the correct flash-off. It costs an hour and a little clear. It beats handing over a car that looks tired in the customer's driveway, which is where die-back is always discovered — never in your booth."
+    ]
+   },
+   {
+    "h": "The Habits That Make It Never Happen Again",
+    "paras": [
+     "Die-back is a process failure, not a paint failure, and process failures are fixed with habits. Flash off by the clock, not by impatience — a timer on the booth wall costs nothing and ends the argument about whether ten minutes have passed. Match the hardener to the thermometer, not to the shelf. Write the temperature and the hardener grade on the job card next to the colour code, so the next painter on that car knows what was used and why.",
+     "And keep the rule that saves the most jobs: the panel is not finished when it looks glossy. It is finished when it is cured. The gloss at four o'clock is a promise the film makes before it has done the work; the gloss the next morning is the truth. Build your day around the truth — full flash-off, matched hardener, full cure before polish — and the morning after stops being a surprise. The panel that looks like glass at noon will still look like glass when the customer collects it, and that is the only gloss that counts."
+    ]
+   }
+  ],
+  "cover": "/media/news/post-14.jpg"
  }
 ]
 
