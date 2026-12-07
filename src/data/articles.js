@@ -1042,6 +1042,67 @@ export const ARTICLES = [
    }
   ],
   "cover": "/media/news/post-14.jpg"
+ },
+ {
+  "n": 15,
+  "slug": "solvent-pop-vs-pinholes",
+  "title": "Solvent Pop vs Pinholes: Tiny Holes, Two Different Causes",
+  "titleZh": "漆面小孔是溶剂泡还是针孔？先分清再返工",
+  "points": [
+   "Solvent pop and pinholes look almost identical — tiny holes in the clear — but one is solvent bursting out of the film and the other is air trapped underneath it, and each needs a different fix",
+   "The tell is in the hole itself: solvent pop leaves a small crater with a raised rim, pinholes are clean round holes that go straight down — check with a fingertip and a magnifier before you touch the sander",
+   "Both are prevented the way they are caused: proper flash-off between coats, the right reducer for the day's temperature, and never laying the clear on heavy to save a pass"
+  ],
+  "sections": [
+   {
+    "h": "The Panel Full of Tiny Holes",
+    "paras": [
+     "The job is done, the clear has dried, and you walk up to the car with the keys in your hand — and stop. The bonnet is covered in tiny holes. Not one or two. Dozens of them, scattered across the panel like someone pressed a pin into the paint while you weren't looking. You run a fingertip over the surface and it feels rough, pitted, wrong. The car was perfect an hour ago. Or was it? You look closer, and the sinking feeling arrives: this panel is coming back off, and you have no idea whether to blame the clear, the basecoat, the primer — or yourself.",
+     "Here is the first thing to know: you are looking at one of two different defects, and they only look the same from arm's length. Solvent pop and pinholes are the twin impostors of the spray booth. Both leave tiny holes in the paint. Both appear after the job looks finished. And the fix for one will not fix the other — sand out a solvent pop the wrong way and you chase it through the whole film; fill a pinhole the wrong way and it comes straight back through the fresh clear. The five minutes you spend telling them apart is the difference between a one-hour repair and a full respray."
+    ]
+   },
+   {
+    "h": "Two Defects Wearing the Same Disguise",
+    "paras": [
+     "Start with a magnifier and a raking light — a phone torch held low across the panel works fine. Solvent pop holes are small craters: each one has a tiny raised rim around the edge, like a miniature volcano, because solvent forced its way out through the surface and lifted the film as it burst. They are usually scattered randomly, they vary slightly in size, and they often show up late — hours after spraying, or the morning after a bake, when the trapped solvent finally pushed through.",
+     "Pinholes are different. They are clean, round, straight-sided holes with no raised rim — they look drilled rather than burst. They are often grouped, following the shape of whatever is underneath: a line of them along a body line, a cluster over a repair area. And unlike solvent pop, they are usually visible as soon as the film flashes off, because the air was already there before the clear went on — the clear just made it visible.",
+     "The fingertip test settles most cases. Run your finger lightly across the holes. Solvent pop feels rough and sharp at the edges, like fine sandpaper. Pinholes feel smooth around the rim, the hole just drops away under your finger. If you are still unsure, look at when they appeared: holes that weren't there at the end of the spray session and showed up overnight are almost always solvent pop. Holes you could see before the clear had even dried are almost always pinholes. Write down which one you have before you pick up any tool — the whole repair depends on that call."
+    ]
+   },
+   {
+    "h": "Solvent Pop: The Film That Burst From Inside",
+    "paras": [
+     "Solvent pop is exactly what it sounds like. Solvent is trapped inside the film, the surface skins over on top of it, and the solvent underneath keeps pushing to escape. Pressure builds until it breaks through the skin in a tiny explosion — a crater with a raised rim. It is a drying problem, and it is made the same way every time: by sealing solvent in before it has had a chance to leave.",
+     "The classic setup is coats laid on too heavy with too little flash-off between them. Two coats of clear at 40–50 microns of wet film each, with 5–10 minutes of flash-off at 20°C, is the safe zone. Lay the first coat on at 70 microns and follow it two minutes later, and the solvent in the bottom of the film has nowhere to go — the top skin seals it in while it is still wet underneath. The panel looks beautiful at the time precisely because it is full of solvent. The bill comes due overnight, or in the bake oven, when the heat drives the trapped solvent out through the skin.",
+     "The same thing happens one layer down. Clear sprayed over basecoat that hasn't finished flashing off — three minutes instead of ten or fifteen — forces all the basecoat solvent to escape through your fresh clear. And the wrong reducer for the day makes it worse in both directions: a slow reducer on a cold day keeps solvent in the film for hours after the booth lights go out, while a fast reducer in a hot booth can skin the surface so quickly that the solvent underneath is trapped before the coat has even levelled. Temperature is the variable painters underestimate most. A booth at 15°C with a standard hardener behaves like a booth at 25°C with a slow one — and if you bake a panel before the film has flashed off properly, the oven does the popping for you, faster and worse."
+    ]
+   },
+   {
+    "h": "Pinholes: Air With Nowhere to Go",
+    "paras": [
+     "Pinholes are not solvent escaping. They are air that was trapped under the paint and never got out. The hole is there from the start — the paint simply flowed over a tiny pocket of air and left a gap. That is why pinholes usually appear over the same places again and again: porous filler that wasn't sealed, a dry-sanded primer with open scratches, a repair area where the old paint is pitted, or a spot where the substrate itself is breathing.",
+     "The most common source is filler and primer work. Body filler is porous by nature — if you spray basecoat straight over an unsealed filler edge, or over a primer that was dry-sanded coarse and never sealed, the air in those pores has to go somewhere, and the paint above it is the only way out. The same happens with a primer-surfacer that was mixed too thick and sprayed dry: the film goes on full of tiny air pockets, and each one becomes a pinhole the moment the next coat flows over it.",
+     "The other source is in the cup. Paint that is stirred too aggressively whips air into the mix, and a painter in a hurry sprays it before the bubbles have settled out. The same goes for a gun with the wrong setup: too much air pressure with the fluid turned down atomises the paint so fine that it arrives at the panel half-dry, full of air, and the film never flows together properly. Pinholes over the whole panel, evenly spread, usually mean the gun or the mix. Pinholes clustered in one place usually mean the substrate underneath."
+    ]
+   },
+   {
+    "h": "The Fix — Different for Each, and Neither Is a Polish",
+    "paras": [
+     "For solvent pop, the first rule is: do not polish it. Polishing a popped film only cuts the raised rims flat and smears the holes shut at the surface — the craters are still there underneath, and they come back the moment the panel warms up in the sun. Let the film cure fully first: a full 24 hours at 20°C, or a proper bake cycle if it hasn't had one. Then flat the affected area with P800–P1000 on a block, until every crater is cut out and the surface is uniformly matt. Clean it, tack it, and spray two fresh coats of clear at the correct film build, with the full flash-off between them.",
+     "If the pop runs deep — craters through most of the clear, or popping that returns after the first re-clear — the film itself is the problem, and spot repair won't save it. Flat the whole panel back to a sound layer with P600–P800, re-seal it, and re-clear the panel properly. It costs an hour and a little clear. It beats handing over a car that pops again in the customer's driveway a week later, which is where solvent pop is always discovered — never in your booth.",
+     "Pinholes get a different treatment. Sanding alone won't fix them, because the hole goes down to the substrate — you would have to sand through the paint to reach the bottom of it. The repair is: flat the area with P800, fill the holes individually with a fine spot putty or a thin wipe of glazing putty, let it cure, then sand the filler smooth with P400–P600 and seal the area with primer before you re-clear. If the pinholes are spread across a whole panel, the honest fix is to flat the panel, seal it properly with a good primer-surfacer, and start the colour and clear again on a sound foundation. And whatever you do, find the air source first — an unsealed filler edge you don't seal will pinhole the next coat exactly the same way."
+    ]
+   },
+   {
+    "h": "The Routine That Stops Both Before They Start",
+    "paras": [
+     "Both defects are process failures, and process failures are fixed with habits. The numbers that matter: flash-off of 5–10 minutes between basecoat coats at 20°C, and 10–15 minutes after the last basecoat before clear — until the base is fully matt, with no damp patches. Clear in two medium coats, 40–50 microns wet each, with 5–10 minutes between them. Reducer and hardener matched to the thermometer, not to the shelf: fast below about 18°C, standard at 18–25°C, slow above 25°C. And never bake a panel that hasn't flashed off — give it the full flash time first, or the oven will do the popping for you.",
+     "On the pinhole side, the habits are about the substrate and the cup. Seal every filler edge and every dry-sanded primer with a proper primer-surfacer, and let it cure before you sand it — a primer that is still soft when you sand it leaves open pores. Stir paint gently and let it stand a few minutes after mixing so the air settles out. Set the gun by the data sheet, not by feel: the right fluid delivery for the job, not maximum air pressure with the fluid starved. A wet, flowing coat traps no air; a dry, dusty coat traps it everywhere.",
+     "And keep the habit that saves the most jobs: when a panel comes out with holes, stop and identify the defect before you touch it. Five minutes with a magnifier and a fingertip tells you whether you are fighting solvent or air — and that one decision chooses the repair, the materials, and the time it takes. The painter who diagnoses first and sands second fixes the panel once. The painter who sands first and diagnoses later fixes it twice, and pays for the second repair himself."
+    ]
+   }
+  ],
+  "cover": "/media/news/post-15.jpg"
  }
 ]
 
