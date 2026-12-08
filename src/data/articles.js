@@ -1103,6 +1103,70 @@ export const ARTICLES = [
    }
   ],
   "cover": "/media/news/post-15.jpg"
+ },
+ {
+  "n": 16,
+  "slug": "blushing-white-haze-humid-days",
+  "title": "Blushing: The White Haze That Only Appears on Humid Days",
+  "titleZh": "梅雨天喷漆发白：湿气是怎么钻进漆膜的",
+  "points": [
+   "Blushing is moisture trapped inside the film: evaporating solvent cools the wet paint below the dew point, water from the air condenses into it, and the clear dries milky white",
+   "The tell is timing: blush shows up as the coat dries, covers the whole panel in a uniform fog, and the surface still feels smooth — it is not dry spray, and it is not contamination",
+   "Prevention is a weather check, not a product change: watch relative humidity and the dew point, warm the panel, slow the reducer down, and keep the air line dry"
+  ],
+  "sections": [
+   {
+    "h": "The Panel That Came Out Foggy",
+    "paras": [
+     "You sprayed the bonnet yesterday afternoon, in the rain, and it looked fine when you left the booth. This morning you walk in, switch the lights on — and the clear is white. Not scratched white, not dusty white: a flat milky fog sitting over the whole panel, as if someone breathed on it and the breath never cleared. You rub it with your thumb. The surface feels smooth. The gloss underneath is there, somewhere, behind the haze. Nothing was wrong with the gun, the mix was the same as always, and the car next to it — sprayed two days ago in dry weather — is perfect. So what changed? The weather did. And on a humid day, the weather is part of your spray gun setup.",
+     "This is blushing, and it is the most weather-dependent defect in the booth. It only appears when the air is wet enough, which is exactly why it catches good painters out: the same job, the same products, the same hands — and on a dry Tuesday it is flawless, on a wet Friday it is ruined. Once you understand the mechanism, blushing stops being bad luck and becomes a number you can check before you pull the trigger."
+    ]
+   },
+   {
+    "h": "What Blushing Actually Is",
+    "paras": [
+     "Blushing is water inside the paint film. That is the whole story, but the way the water gets there is worth understanding, because it tells you exactly what to change. When solvent evaporates out of a wet coat, it takes heat with it — evaporative cooling, the same reason your skin feels cold when thinner dries on your hand. On a humid day, that cooling can drop the surface of the wet paint below the dew point: the temperature at which the moisture in the air condenses into liquid water. The moment that happens, microscopic droplets of water condense straight out of the booth air and into your wet film.",
+     "The water does two things. First, it turns the film milky: tiny water droplets scattered through the clear scatter light instead of letting it through, which is why the panel looks fogged rather than coloured wrong. Second, in a 2K clear it can react with the hardener itself — isocyanate and water make carbon dioxide and a weak, hazy film — which is why blush in a 2K clear is often harder to save than blush in a 1K topcoat. The fog you see is not on the surface. It is inside the film, which is why wiping it does nothing, and why polishing it does worse than nothing.",
+     "The classic setup is a fast reducer on a damp day. Fast solvents evaporate hardest and cool the surface the most, so the fastest reducer in the cupboard is the worst choice exactly when the weather is worst. Heavy coats make it worse too: more solvent to evaporate means more cooling, and a thick wet film stays cold and wet long enough for a lot of water to condense into it. A cold panel does the same job from the other side — a car that stood outside overnight, or panels stored in a cold corner of the shop, arrive at the booth already close to the dew point, and the first coat of paint pushes them over it."
+    ]
+   },
+   {
+    "h": "Why Some Humid Days Ruin Paint and Others Don't",
+    "paras": [
+     "Humidity alone is not the trigger — the gap between the panel temperature and the dew point is. The numbers that matter: if the relative humidity is above about 70–75%, start paying attention; above 80%, treat every coat as a blush risk. But the real check is the dew point. If the panel is within 3 °C of the dew point, water will condense on it the moment the solvent starts cooling the surface. A panel at 20 °C in air at 22 °C and 85% humidity is already in the danger zone — and a morning panel at 15 °C after a cold night is in trouble even when the afternoon air feels fine.",
+     "Time of day matters more than most painters expect. Early morning is the worst: the air is at its dampest, the panels are at their coldest from the night, and the booth has not warmed up yet. The same job sprayed at three in the afternoon, with the booth warm and the panels at room temperature, can be completely clean. Season matters too — the rainy season, the plum rains, a week of drizzle — but so does the booth itself: a booth with no dehumidification, or one that pulls in damp outside air without heating it, is a blush machine on any wet day. And a wet air line makes everything worse: a compressor that has not been drained, or a water trap that is full, sprays liquid water straight at the panel along with the paint.",
+     "This is also why blush often hits the last coat worst. By the time you reach the clear, the panel has been cooled by two or three coats of evaporating basecoat, the booth air is loaded with solvent vapour and moisture, and the clear goes on thick and wet over a cold surface. The basecoat looked fine because it dried matt and hid the fog; the clear shows it, because clear has nowhere to hide."
+    ]
+   },
+   {
+    "h": "Blush or Something Else? How to Tell",
+    "paras": [
+     "A white-looking panel can be four different defects, and the fix for each is different, so diagnose before you touch anything:",
+     "- Blush: a uniform milky fog over the whole panel, or over the whole of the last coat, appearing as the film dries. The surface feels smooth and the gloss is dulled evenly. It gets worse on humid days and never appears on dry ones.",
+     "- Dry spray: a rough, sandy, whitish texture, usually worst at the edges of the fan pattern and on vertical panels where the gun was too far away. The surface feels like fine sandpaper. Dry spray is a gun-distance problem; blush is a weather problem.",
+     "- Water in the air line: spots and rings rather than a uniform fog — droplets of water landing in the paint leave round marks, often with a small crater in the middle. If the fog has spots in it, check the compressor drain and the water trap before you blame the weather.",
+     "- Sanding scratches showing through: fine white lines that follow your sanding direction, visible through the clear. They are straight and directional; blush is directionless and even.",
+     "One more test: light blush sometimes clears on its own as the film finishes curing and the trapped moisture works its way out — the panel looks better the next day than it did an hour after spraying. If the fog fades as the panel warms up, it was blush. If it stays exactly the same, the water is locked in, and the repair section below is where you are headed. Never decide the repair on the panel as it looks five minutes after spraying — give it at least until it is touch-dry and the booth has had time to warm it."
+    ]
+   },
+   {
+    "h": "The Fix — Save It When You Can, Strip It When You Must",
+    "paras": [
+     "Light blush, caught early, can often be saved without sanding. The first step is heat, not abrasive: warm the panel gently — a bake cycle at 60 °C metal temperature for 30 minutes, or a heat lamp held at a safe distance and kept moving — and let the trapped moisture escape as the film finishes curing. If the fog clears as the panel warms, leave it alone: let it cool, check it in daylight, and only then decide whether the gloss is acceptable. Many light blushes disappear completely this way.",
+     "If heat alone does not clear it, the next step is a mist coat of a slow reducer, or a dedicated blush remover (retarder) — a slow solvent that re-flows the surface of the film and lets the trapped moisture escape. One light, even mist coat over the affected area, no more: you are re-wetting the surface just enough to let it flow out again, not laying on another coat. Let it flash off fully — 15–20 minutes at 20 °C — and then bake it or leave it overnight before you judge it. Do not polish the panel to fix blush. Polishing a blushed film cuts the foggy surface flat and makes it look better for an hour, but the water is still in the film underneath, and the haze comes back the first time the car sits in the sun or the damp.",
+     "Deep blush — fog through the whole film, or blush in a 2K clear that has reacted with the hardener — will not mist away. The honest repair is to flat the panel with P1000–P1200 on a block until the fog is gone and the surface is uniformly matt, clean it, tack it, and re-clear it properly in dry conditions. If the blush goes through to the basecoat, flat it back further and rebuild the colour. It costs a couple of hours. Handing over a car that fogs up again in the customer's driveway costs the job, the customer, and the next three jobs he would have sent you."
+    ]
+   },
+   {
+    "h": "The Routine That Keeps the Fog Out",
+    "paras": [
+     "Blushing is prevented with a weather check that takes two minutes. Put a hygrometer in the booth — a cheap digital one on the wall — and make the dew-point check part of the job setup, the same as checking the gun. The rules: do not spray if the relative humidity is above about 80%, or if the panel is within 3 °C of the dew point. If the numbers are borderline, warm the panels first — bring the car into the booth early, let it sit until the metal is at booth temperature, and never spray a panel that feels cold to the back of your hand. Store paint and reducers at booth temperature, not in a cold store room, so the material itself is not dragging the panel temperature down.",
+     "Match the reducer to the weather, not to habit. On a humid day, switch to a slower reducer even if the thermometer says you don't need one — the reducer is your tool for controlling how fast the surface cools, and a slow reducer cools it less. Lay lighter coats with the full flash-off between them: two medium coats of clear at 40–50 microns wet each, 5–10 minutes of flash-off at 20 °C, instead of one heavy coat that stays wet and cold. And keep the air dry at the source: drain the compressor tank every morning, empty the water trap, and check the filter — a dry air line is worth more than any additive in the cup.",
+     "Finally, respect the clock. If the morning is damp and the panels are cold, use the morning for prep and masking, and spray in the afternoon when the booth and the metal are warm and the humidity has dropped. The painter who checks the weather before he mixes the paint never has to explain a foggy bonnet. The painter who sprays first and checks later gets to explain it to the customer — and to pay for the re-spray himself."
+    ]
+   }
+  ],
+  "cover": "/media/news/post-16.jpg"
  }
 ]
 
