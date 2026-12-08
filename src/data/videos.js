@@ -18,6 +18,10 @@
 // 2026-12-03 (later): 10 colour films rebuilt entirely from the owner's
 // own materials (the branded originals were dropped for good) were
 // inserted right after the intro film at ranks 13-22.
+// 2026-12-08: the full factory-tour film from the company's Alibaba store,
+// re-voiced with the owner's own voice (OpenVoice, tau=0.3), was placed at
+// rank 3, right after the website-walkthrough film; previous ranks 3-75
+// shifted down one rank.
 export const VIDEOS = [
   {
     "rank": 1,
@@ -65,6 +69,28 @@ export const VIDEOS = [
   },
   {
     "rank": 3,
+    "title": "Inside Our Factory — Guangdong Meishicai Auto Paint, Wengyuan",
+    "src": "/media/factory-intro.mp4",
+    "poster": "/media/posters/factory-intro.jpg",
+    "views": 0,
+    "duration": 170,
+    "titles": {
+      "en": "Inside Our Factory — Guangdong Meishicai Auto Paint, Wengyuan",
+      "zh": "走进我们的工厂 — 广东美诗彩汽车涂料（翁源）",
+      "es": "Dentro de nuestra fábrica — Guangdong Meishicai Auto Paint, Wengyuan",
+      "fr": "Dans notre usine — Guangdong Meishicai Auto Paint, Wengyuan",
+      "pt": "Dentro da nossa fábrica — Guangdong Meishicai Auto Paint, Wengyuan",
+      "de": "In unserer Fabrik — Guangdong Meishicai Auto Paint, Wengyuan",
+      "ru": "Внутри нашего завода — Guangdong Meishicai Auto Paint, Вэнъюань",
+      "ar": "داخل مصنعنا — Guangdong Meishicai Auto Paint، ونغيوان",
+      "th": "ภายในโรงงานของเรา — Guangdong Meishicai Auto Paint, เหวินหยวน",
+      "vi": "Bên trong nhà máy của chúng tôi — Guangdong Meishicai Auto Paint, Wengyuan",
+      "id": "Di dalam pabrik kami — Guangdong Meishicai Auto Paint, Wengyuan",
+      "ms": "Di dalam kilang kami — Guangdong Meishicai Auto Paint, Wengyuan"
+    }
+  },
+  {
+    "rank": 4,
     "title": "Our Factory Gate — Wengyuan County, Shaoguan, Guangdong",
     "src": "/media/factory-gate.mp4",
     "poster": "/media/posters/factory-gate.jpg",
@@ -86,7 +112,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 4,
+    "rank": 5,
     "title": "Factory Exterior — Shaoguan Sunyes Chemical, Our Production Base",
     "src": "/media/factory-exterior.mp4",
     "poster": "/media/posters/factory-exterior.jpg",
@@ -108,7 +134,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 5,
+    "rank": 6,
     "title": "Inside the Mixing Hall — Stainless Toner Tanks in Rows",
     "src": "/media/mixing-tanks.mp4",
     "poster": "/media/posters/mixing-tanks.jpg",
@@ -130,7 +156,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 6,
+    "rank": 7,
     "title": "Raw Material Warehouse — Drums Ready for Production",
     "src": "/media/warehouse-drums.mp4",
     "poster": "/media/posters/warehouse-drums.jpg",
@@ -152,7 +178,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 7,
+    "rank": 8,
     "title": "Filling Line: COOLVI C-300 Fast Dry Hardener",
     "src": "/media/filling-hardener.mp4",
     "poster": "/media/posters/filling-hardener.jpg",
@@ -174,7 +200,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 8,
+    "rank": 9,
     "title": "Filling Line: COOLVI B-9800 High Gloss Clearcoat",
     "src": "/media/filling-clearcoat.mp4",
     "poster": "/media/posters/filling-clearcoat.jpg",
@@ -196,7 +222,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 9,
+    "rank": 10,
     "title": "Filling Line: COOLVI B-400",
     "src": "/media/filling-b400.mp4",
     "poster": "/media/posters/filling-b400.jpg",
@@ -218,7 +244,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 10,
+    "rank": 11,
     "title": "MoonColor Warehouse — Our Company's Brand for Home & Building Coatings",
     "src": "/media/mooncolor-warehouse.mp4",
     "poster": "/media/posters/mooncolor-warehouse.jpg",
@@ -240,7 +266,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 11,
+    "rank": 12,
     "title": "Copper Pearl — Pouring a Fresh Batch",
     "src": "/media/qimo-copper-pearl.mp4",
     "poster": "/media/posters/qimo-copper-pearl.jpg",
@@ -262,7 +288,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 12,
+    "rank": 13,
     "title": "Stone Paint Colour Cards — Building Coatings Range",
     "src": "/media/stone-paint-cards.mp4",
     "poster": "/media/posters/stone-paint-cards.jpg",
@@ -284,7 +310,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 13,
+    "rank": 14,
     "title": "Inside the Showroom — Wall Finishes on Display",
     "src": "/media/showroom-interior.mp4",
     "poster": "/media/posters/showroom-interior.jpg",
@@ -306,7 +332,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 14,
+    "rank": 15,
     "title": "Meet Ryan — Owner of Car Paint Factory (Wengyuan, Guangdong, China)",
     "src": "/media/intro-ryan.mp4",
     "poster": "/media/posters/intro-ryan.jpg",
@@ -328,7 +354,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 15,
+    "rank": 16,
     "title": "Deep Blue Metallic — Rich Colour, Fresh Off Our Mixing Bench",
     "src": "/media/rank09-own.mp4",
     "poster": "/media/posters/rank09-own.jpg",
@@ -350,7 +376,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 16,
+    "rank": 17,
     "title": "Crystal Purple Pearl — Special Effect Colour That Shifts in the Light",
     "src": "/media/rank16-own.mp4",
     "poster": "/media/posters/rank16-own.jpg",
@@ -372,7 +398,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 17,
+    "rank": 18,
     "title": "Crystal White Pearl — Fine Pearl, Clean and Bright",
     "src": "/media/rank20-own.mp4",
     "poster": "/media/posters/rank20-own.jpg",
@@ -394,7 +420,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 18,
+    "rank": 19,
     "title": "Crystal Red Pearl — Medium Red With Real Depth",
     "src": "/media/rank23-own.mp4",
     "poster": "/media/posters/rank23-own.jpg",
@@ -416,7 +442,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 19,
+    "rank": 20,
     "title": "2K Matte Black — Flat, Tough and Understated",
     "src": "/media/rank27-own.mp4",
     "poster": "/media/posters/rank27-own.jpg",
@@ -438,7 +464,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 20,
+    "rank": 21,
     "title": "Special Effect Pearl — Super White With a Green Flop",
     "src": "/media/rank30-own.mp4",
     "poster": "/media/posters/rank30-own.jpg",
@@ -460,7 +486,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 21,
+    "rank": 22,
     "title": "Bright Red Metallic — A Red That Turns Heads",
     "src": "/media/rank35-own.mp4",
     "poster": "/media/posters/rank35-own.jpg",
@@ -482,7 +508,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 22,
+    "rank": 23,
     "title": "Crystal Green Pearl — Special Effect Colour, Fresh Off the Bench",
     "src": "/media/rank39-own.mp4",
     "poster": "/media/posters/rank39-own.jpg",
@@ -504,7 +530,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 23,
+    "rank": 24,
     "title": "Dark Green — Deep Gloss With Real Depth",
     "src": "/media/rank43-own.mp4",
     "poster": "/media/posters/rank43-own.jpg",
@@ -526,7 +552,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 24,
+    "rank": 25,
     "title": "Glass Crystal White Pearl — Extra-Sparkle Special Effect",
     "src": "/media/rank57-own.mp4",
     "poster": "/media/posters/rank57-own.jpg",
@@ -548,7 +574,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 25,
+    "rank": 26,
     "title": "TECH TALK: How to Mix White Pearl — Crystal vs Regular Pearl, Check the Flop at 45°",
     "src": "/media/white-pearl.mp4",
     "poster": "/media/posters/white-pearl.jpg",
@@ -570,7 +596,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 26,
+    "rank": 27,
     "title": "Bright Red Pour: Fresh Colour Flowing Into the Tin",
     "src": "/media/ai-01-pour-red.mp4",
     "poster": "/media/posters/ai-01-pour-red.jpg",
@@ -592,7 +618,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 27,
+    "rank": 28,
     "title": "Top-Down Black: Deep Gloss Filling a Willis Tin",
     "src": "/media/ai-02-topdown-black.mp4",
     "poster": "/media/posters/ai-02-topdown-black.jpg",
@@ -614,7 +640,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 28,
+    "rank": 29,
     "title": "Warehouse Walkthrough: Pallets of Willis Paint, Ready to Ship",
     "src": "/media/ai-03-warehouse.mp4",
     "poster": "/media/posters/ai-03-warehouse.jpg",
@@ -636,7 +662,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 29,
+    "rank": 30,
     "title": "Loading Day: Forklifts Filling a Container for Export",
     "src": "/media/ai-04-loading.mp4",
     "poster": "/media/posters/ai-04-loading.jpg",
@@ -658,7 +684,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 30,
+    "rank": 31,
     "title": "In the Booth: Spraying a Pearl White Door Panel",
     "src": "/media/ai-05-spray-booth.mp4",
     "poster": "/media/posters/ai-05-spray-booth.jpg",
@@ -680,7 +706,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 31,
+    "rank": 32,
     "title": "Pearl Purple Up Close: Fine Pearl, Liquid-Satin Flow",
     "src": "/media/ai-06-pearl-purple.mp4",
     "poster": "/media/posters/ai-06-pearl-purple.jpg",
@@ -702,7 +728,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 32,
+    "rank": 33,
     "title": "Pearl Purple Car Paint That Shifts With the Light",
     "src": "/media/20240428_7362722900740181253.mp4",
     "poster": "/media/posters/20240428_7362722900740181253.jpg",
@@ -724,7 +750,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 33,
+    "rank": 34,
     "title": "Bright Red, Zero Apologies: A Red That Turns Heads in the Booth",
     "src": "/media/20240428_7362719964328938757.mp4",
     "poster": "/media/posters/20240428_7362719964328938757.jpg",
@@ -746,7 +772,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 34,
+    "rank": 35,
     "title": "The Finish Everyone Stops Scrolling For - Special Effect Car Paint in Motion",
     "src": "/media/20240401_7352835841724632325.mp4",
     "poster": "/media/posters/20240401_7352835841724632325.jpg",
@@ -768,7 +794,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 35,
+    "rank": 36,
     "title": "Pearl Black: The Deep, Quiet Shine Every Painter Wants to Spray",
     "src": "/media/20240507_7366168295420071186.mp4",
     "poster": "/media/posters/20240507_7366168295420071186.jpg",
@@ -790,7 +816,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 36,
+    "rank": 37,
     "title": "Mixing a Pearl Silver Palette by Hand - Inside Our Colour Lab",
     "src": "/media/20240315_7346494540242636037.mp4",
     "poster": "/media/posters/20240315_7346494540242636037.jpg",
@@ -812,7 +838,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 37,
+    "rank": 38,
     "title": "Pearl White Done Right: Clean, Bright and Full of Sparkle",
     "src": "/media/20240509_7366917314563804422.mp4",
     "poster": "/media/posters/20240509_7366917314563804422.jpg",
@@ -834,7 +860,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 38,
+    "rank": 39,
     "title": "Pure Silver, Liquid Metal Look - Customisable Refinish Colour",
     "src": "/media/20240327_7350985426171137285.mp4",
     "poster": "/media/posters/20240327_7350985426171137285.jpg",
@@ -856,7 +882,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 39,
+    "rank": 40,
     "title": "Dark Green With Real Depth - Not Your Average Fleet Green",
     "src": "/media/20240417_7358772729350229254.mp4",
     "poster": "/media/posters/20240417_7358772729350229254.jpg",
@@ -878,7 +904,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 40,
+    "rank": 41,
     "title": "Orange That Pops Under Any Light - Custom Car Paint Colour",
     "src": "/media/20240509_7366912343621537029.mp4",
     "poster": "/media/posters/20240509_7366912343621537029.jpg",
@@ -900,7 +926,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 41,
+    "rank": 42,
     "title": "Silver Gray: The Understated Colour That Sells Itself",
     "src": "/media/20240419_7359505590034435334.mp4",
     "poster": "/media/posters/20240419_7359505590034435334.jpg",
@@ -922,7 +948,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 42,
+    "rank": 43,
     "title": "Grass Green, Fresh Off the Mixing Bench",
     "src": "/media/20240419_7359500904690617606.mp4",
     "poster": "/media/posters/20240419_7359500904690617606.jpg",
@@ -944,7 +970,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 43,
+    "rank": 44,
     "title": "Glass Green - A Clear, Gem-Like Green for Standout Finishes",
     "src": "/media/20240412_7356919689353727238.mp4",
     "poster": "/media/posters/20240412_7356919689353727238.jpg",
@@ -966,7 +992,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 44,
+    "rank": 45,
     "title": "Silver White With a Soft Pearl Glow",
     "src": "/media/20240413_7357153732016016646.mp4",
     "poster": "/media/posters/20240413_7357153732016016646.jpg",
@@ -988,7 +1014,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 45,
+    "rank": 46,
     "title": "Today's Bench Work: Dialling In a Pearl Blue",
     "src": "/media/20240315_7346489854353558790.mp4",
     "poster": "/media/posters/20240315_7346489854353558790.jpg",
@@ -1010,7 +1036,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 46,
+    "rank": 47,
     "title": "Pick a Colour, Any Colour - Tell Us Your Favourite in the Comments",
     "src": "/media/20240408_7355439845503700230.mp4",
     "poster": "/media/posters/20240408_7355439845503700230.jpg",
@@ -1032,7 +1058,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 47,
+    "rank": 48,
     "title": "Laser Silver: Sharp, Bright and Mirror-Clean",
     "src": "/media/20240418_7359007811323448582.mp4",
     "poster": "/media/posters/20240418_7359007811323448582.jpg",
@@ -1054,7 +1080,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 48,
+    "rank": 49,
     "title": "Dark Blue, Full-Length Look - 17 Seconds of Deep Gloss",
     "src": "/media/20240507_7366175179283680530.mp4",
     "poster": "/media/posters/20240507_7366175179283680530.jpg",
@@ -1076,7 +1102,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 49,
+    "rank": 50,
     "title": "Inside the Factory: Where Your Next Paint Order Starts",
     "src": "/media/20240614_7380310554121948422.mp4",
     "poster": "/media/posters/20240614_7380310554121948422.jpg",
@@ -1098,7 +1124,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 50,
+    "rank": 51,
     "title": "Is This Bright Enough for You? Twenty Seconds, You Decide",
     "src": "/media/20240105_7320502442976677125.mp4",
     "poster": "/media/posters/20240105_7320502442976677125.jpg",
@@ -1120,7 +1146,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 51,
+    "rank": 52,
     "title": "Hand-Mixed at the Bench: No Machines, Just a Colourist's Eye",
     "src": "/media/20240613_7379791475648875781.mp4",
     "poster": "/media/posters/20240613_7379791475648875781.jpg",
@@ -1142,7 +1168,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 52,
+    "rank": 53,
     "title": "From Our Mixing Room to Your Spray Booth",
     "src": "/media/20240615_7380681573768727813.mp4",
     "poster": "/media/posters/20240615_7380681573768727813.jpg",
@@ -1164,7 +1190,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 53,
+    "rank": 54,
     "title": "Custom Colour, Mixed to Order - See How It Flows",
     "src": "/media/20240408_7355441263698578693.mp4",
     "poster": "/media/posters/20240408_7355441263698578693.jpg",
@@ -1186,7 +1212,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 54,
+    "rank": 55,
     "title": "Cobalt Blue - Bold, Saturated and Ready for Clear Coat",
     "src": "/media/20240423_7360877416111279366.mp4",
     "poster": "/media/posters/20240423_7360877416111279366.jpg",
@@ -1208,7 +1234,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 55,
+    "rank": 56,
     "title": "Dark Red on the Mixer - Fresh From Our Factory Line",
     "src": "/media/20240616_7381052703520099590.mp4",
     "poster": "/media/posters/20240616_7381052703520099590.jpg",
@@ -1230,7 +1256,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 56,
+    "rank": 57,
     "title": "Another Batch, Another Booth-Ready Colour Leaving the Factory",
     "src": "/media/20240615_7380867107094875397.mp4",
     "poster": "/media/posters/20240615_7380867107094875397.jpg",
@@ -1252,7 +1278,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 57,
+    "rank": 58,
     "title": "Simple Pleasure: Watching a Perfect Colour Come Together",
     "src": "/media/20240313_7345787427635629318.mp4",
     "poster": "/media/posters/20240313_7345787427635629318.jpg",
@@ -1274,7 +1300,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 58,
+    "rank": 59,
     "title": "Black Gold - When Black Decides to Show Off",
     "src": "/media/20240423_7360884157087501574.mp4",
     "poster": "/media/posters/20240423_7360884157087501574.jpg",
@@ -1296,7 +1322,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 59,
+    "rank": 60,
     "title": "Pearl Green: Spring's Colour, Bottled for the Booth",
     "src": "/media/20240319_7348007346674732294.mp4",
     "poster": "/media/posters/20240319_7348007346674732294.jpg",
@@ -1318,7 +1344,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 60,
+    "rank": 61,
     "title": "Dark Blue, Honest Opinion Needed - Yay or Nay?",
     "src": "/media/20240322_7349070487214918917.mp4",
     "poster": "/media/posters/20240322_7349070487214918917.jpg",
@@ -1340,7 +1366,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 61,
+    "rank": 62,
     "title": "Yellow Pearl: Sunshine With a Shimmer",
     "src": "/media/20240313_7345794777348132101.mp4",
     "poster": "/media/posters/20240313_7345794777348132101.jpg",
@@ -1362,7 +1388,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 62,
+    "rank": 63,
     "title": "The Shade That Wins Hearts - A Colour Made to Be Loved",
     "src": "/media/20240401_7352839756121754885.mp4",
     "poster": "/media/posters/20240401_7352839756121754885.jpg",
@@ -1384,7 +1410,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 63,
+    "rank": 64,
     "title": "Effect Pigments Doing Their Thing, Up Close",
     "src": "/media/20240118_7325361845714357510.mp4",
     "poster": "/media/posters/20240118_7325361845714357510.jpg",
@@ -1406,7 +1432,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 64,
+    "rank": 65,
     "title": "Deep Purple With a Royal Streak",
     "src": "/media/20240327_7350959328213486854.mp4",
     "poster": "/media/posters/20240327_7350959328213486854.jpg",
@@ -1428,7 +1454,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 65,
+    "rank": 66,
     "title": "Second Round at the Mixing Bench - Hand-Blended Colour, Take Two",
     "src": "/media/20240612_7379698726190763270.mp4",
     "poster": "/media/posters/20240612_7379698726190763270.jpg",
@@ -1450,7 +1476,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 66,
+    "rank": 67,
     "title": "Built in Our Factory, Ready for Your Market",
     "src": "/media/20240109_7322042903767813381.mp4",
     "poster": "/media/posters/20240109_7322042903767813381.jpg",
@@ -1472,7 +1498,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 67,
+    "rank": 68,
     "title": "Your Turn: Which Colour Should We Mix Next?",
     "src": "/media/20240322_7349079621444340997.mp4",
     "poster": "/media/posters/20240322_7349079621444340997.jpg",
@@ -1494,7 +1520,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 68,
+    "rank": 69,
     "title": "The Pour Never Lies - Judging a Colour by Its Flow",
     "src": "/media/20240116_7324617594932169990.mp4",
     "poster": "/media/posters/20240116_7324617594932169990.jpg",
@@ -1516,7 +1542,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 69,
+    "rank": 70,
     "title": "Rose Colour: Soft Pink With a Pearl Attitude",
     "src": "/media/20240308_7343840207407435013.mp4",
     "poster": "/media/posters/20240308_7343840207407435013.jpg",
@@ -1538,7 +1564,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 70,
+    "rank": 71,
     "title": "Customisable Colour, Made by the Manufacturer, Not a Middleman",
     "src": "/media/20240111_7322761248985156869.mp4",
     "poster": "/media/posters/20240111_7322761248985156869.jpg",
@@ -1560,7 +1586,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 71,
+    "rank": 72,
     "title": "Bright Colours Only: Which One Gets Your Vote?",
     "src": "/media/20240319_7348014484910329093.mp4",
     "poster": "/media/posters/20240319_7348014484910329093.jpg",
@@ -1582,7 +1608,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 72,
+    "rank": 73,
     "title": "Fifteen Seconds Inside a Working Paint Factory",
     "src": "/media/20240118_7325362207884086534.mp4",
     "poster": "/media/posters/20240118_7325362207884086534.jpg",
@@ -1604,7 +1630,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 73,
+    "rank": 74,
     "title": "Made to Your Spec: Custom Colour Mixing in Action",
     "src": "/media/20240111_7322760924383677702.mp4",
     "poster": "/media/posters/20240111_7322760924383677702.jpg",
@@ -1626,7 +1652,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 74,
+    "rank": 75,
     "title": "Third Visit to the Bench: Hand-Mixing, Slow and Precise",
     "src": "/media/20240612_7379605998924762374.mp4",
     "poster": "/media/posters/20240612_7379605998924762374.jpg",
@@ -1648,7 +1674,7 @@ export const VIDEOS = [
     }
   },
   {
-    "rank": 75,
+    "rank": 76,
     "title": "The Long Pour: 26 Seconds With a Colour That Keeps Changing",
     "src": "/media/20240104_7320170149661789445.mp4",
     "poster": "/media/posters/20240104_7320170149661789445.jpg",
