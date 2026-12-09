@@ -816,6 +816,8 @@ async function openCustomPage(slug) {
   customPageSlug.value = slug
   customPage.value = null
   pageGalleryPage.value = 1
+  pageGalleryFolder.value = ''
+  pageGalleryFolderTitle.value = ''
   customPageLoading.value = true
   currentPageLabel.value = `page:${slug}`; trackView(currentPageLabel.value)
   window.scrollTo({ top: 0 })
@@ -836,11 +838,43 @@ const customPageSections = computed(() => (customPage.value?.sections || [])
 // one page of photos with the same pager as the videos view.
 const PAGE_GALLERY_PER_PAGE = 24
 const pageGalleryPage = ref(1)
-const pageGalleryItems = computed(() => (customPage.value?.gallery || []).filter((u) => typeof u === 'string' && u))
+// Category filter for the gallery: a section whose cover image lives
+// in a folder with more photos in the page gallery (e.g. the Media
+// Library's 白色系列 cover sits in /images/library/white/) acts as a
+// category entry — clicking it narrows the gallery to that folder, so
+// a section that says "40 photos" actually shows its 40 photos
+// instead of one cover image above a 769-photo river.
+const pageGalleryFolder = ref('')
+const pageGalleryFolderTitle = ref('')
+const pageGalleryAll = computed(() => (customPage.value?.gallery || []).filter((u) => typeof u === 'string' && u))
+const pageGalleryItems = computed(() => (pageGalleryFolder.value
+  ? pageGalleryAll.value.filter((u) => u.startsWith(pageGalleryFolder.value))
+  : pageGalleryAll.value))
 const pageGalleryPages = computed(() => Math.max(1, Math.ceil(pageGalleryItems.value.length / PAGE_GALLERY_PER_PAGE)))
 const pagedPageGallery = computed(() => pageGalleryItems.value.slice((pageGalleryPage.value - 1) * PAGE_GALLERY_PER_PAGE, pageGalleryPage.value * PAGE_GALLERY_PER_PAGE))
 function goPageGalleryPage(n) {
   pageGalleryPage.value = Math.min(Math.max(1, n), pageGalleryPages.value)
+  document.getElementById('page-gallery-top')?.scrollIntoView({ block: 'start' })
+}
+function sectionGalleryFolder(s) {
+  const cover = sectionImage(s)
+  if (!cover) return ''
+  const folder = cover.slice(0, cover.lastIndexOf('/') + 1)
+  if (!folder || folder === '/') return ''
+  return pageGalleryAll.value.filter((u) => u.startsWith(folder)).length > 1 ? folder : ''
+}
+function openSectionGallery(s) {
+  const folder = sectionGalleryFolder(s)
+  if (!folder) return
+  pageGalleryFolder.value = folder
+  pageGalleryFolderTitle.value = tx(s.title)
+  pageGalleryPage.value = 1
+  document.getElementById('page-gallery-top')?.scrollIntoView({ block: 'start' })
+}
+function clearSectionGallery() {
+  pageGalleryFolder.value = ''
+  pageGalleryFolderTitle.value = ''
+  pageGalleryPage.value = 1
   document.getElementById('page-gallery-top')?.scrollIntoView({ block: 'start' })
 }
 // ---- Company profile (native page, prototype layout) ----
@@ -1806,14 +1840,18 @@ onMounted(async () => {
             </div>
           </section>
           <section v-for="(s, i) in customPageSections" :key="i" class="profile-block">
-            <h2 v-if="tx(s.title)" class="profile-block-title">{{ tx(s.title) }}</h2>
-            <img v-if="sectionImage(s)" class="profile-section-img" :src="sectionImage(s)" :alt="tx(s.title)" loading="lazy" />
+            <h2 v-if="tx(s.title)" class="profile-block-title" :class="{ 'gallery-link': sectionGalleryFolder(s) }" @click="openSectionGallery(s)">{{ tx(s.title) }}</h2>
+            <img v-if="sectionImage(s)" class="profile-section-img" :class="{ 'gallery-link': sectionGalleryFolder(s) }" :src="sectionImage(s)" :alt="tx(s.title)" loading="lazy" @click="openSectionGallery(s)" />
             <p v-for="(para, j) in sectionParas(s)" :key="j">{{ para }}</p>
             <div v-if="s.gallery && s.gallery.length" class="profile-factory-grid">
               <img v-for="(img, k) in s.gallery" :key="k" :src="img" :alt="tx(s.title)" loading="lazy" />
             </div>
           </section>
           <div v-if="pageGalleryItems.length" id="page-gallery-top">
+            <div v-if="pageGalleryFolder" class="gallery-filter-bar">
+              <b>{{ pageGalleryFolderTitle }} ({{ pageGalleryItems.length }})</b>
+              <button class="btn btn-ghost btn-sm" @click="clearSectionGallery">✕</button>
+            </div>
             <div class="profile-factory-grid">
               <img v-for="(img, i) in pagedPageGallery" :key="img" :src="img" :class="{ wide: i === 0 && pageGalleryPage === 1 }" :alt="tx(customPage.titles)" loading="lazy" />
             </div>
