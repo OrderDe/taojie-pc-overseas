@@ -1167,6 +1167,64 @@ export const ARTICLES = [
    }
   ],
   "cover": "/media/news/post-16.jpg"
+ },
+ {
+  "n": 17,
+  "slug": "painting-plastic-bumpers-that-actually-stays-on",
+  "title": "Painting Plastic Bumpers That Actually Stays On",
+  "titleZh": "保险杠漆为什么一洗车就掉：塑料件附着全流程",
+  "points": [
+   "Paint peels off bumpers because the plastic was never properly prepared — plastic has no tooth for paint to grip, it flexes with every bump, and it arrives from the factory coated in mould-release agents",
+   "The tell is where and how it fails: paint lifting in sheets means adhesion failed at the surface, while cracking and flaking at the edges means the coating is too hard for a part that bends",
+   "The process is short but unforgiving: identify the plastic, clean it twice, scuff it, use an adhesion promoter, and keep every coat — primer, basecoat and clear — flexible"
+  ],
+  "sections": [
+   {
+    "h": "The Bumper That Lost Its Paint in the Car Wash",
+    "paras": [
+     "You sprayed the bumper on Friday. It looked perfect — smooth, glossy, the colour dead-on. The customer picked the car up on Saturday, drove it through a car wash on Sunday, and called you on Monday morning: the paint is coming off in sheets. Not chipped, not scratched — peeling, like a sticker, in pieces big enough to read the colour code through. You go and look, and your thumb can lift an edge and pull a strip of your own work clean off the plastic. Underneath, the bumper is smooth and grey and completely untouched, as if the paint was never really attached to it at all. Because it wasn't.",
+     "This is the most common bumper failure in the trade, and it is almost never a paint problem. The basecoat was fine, the clear was fine, the gun was fine. What failed was the bond between the coating and the plastic — and that bond is decided in the ten minutes of preparation before you ever pick up the gun. Plastic is not steel with a different shape. It is a different material with different rules, and if you spray it the way you spray a steel wing, the car wash will eventually do your quality control for you."
+    ]
+   },
+   {
+    "h": "Why Plastic Is Not Steel",
+    "paras": [
+     "Three things make plastic different, and all three work against adhesion. First, the surface: a steel panel is sanded, primed and full of microscopic tooth for paint to grip. A new plastic bumper is smooth at a molecular level — its surface energy is so low that paint would rather bead up and sit on top than wet into it. Second, the flex: a bumper bends every time the car is nudged, every time it heats up in the sun and cools at night, every time it is removed and refitted. A hard, brittle coating system built for a rigid steel panel cannot follow that movement, so it cracks — usually at the edges and around the mounting points first. Third, the contamination: plastic parts leave the factory coated in mould-release agents — silicones and waxes that stop the part sticking to the mould. Those same agents stop your paint sticking to the part, and they are invisible. A bumper can look clean and still be coated in release agent.",
+     "The result is that a bumper demands a different process, not just a different product. The paint system itself — basecoat and clear — is usually the same as on the rest of the car. What changes is everything underneath it: identification, cleaning, mechanical key, chemical adhesion, and flexibility. Skip one step and the failure does not show up in the booth. It shows up a week later, in the customer's driveway, when the job is already paid for."
+    ]
+   },
+   {
+    "h": "Step One: Know What Plastic You Are Holding",
+    "paras": [
+     "Not all bumpers are the same plastic, and the preparation changes with the material. The code is usually moulded into the back of the bumper, near a mounting bracket: look for PP (polypropylene), PP+EPDM or TPO (thermoplastic olefin — the most common modern bumper), ABS, or PUR (polyurethane, common on older cars and spoilers). TPO and PP are the hard cases — the lowest surface energy of the lot, and the ones most likely to peel if you treat them like steel. ABS is friendlier and takes paint more readily. PUR is soft and flexible and needs the most flex in the coating.",
+     "If the code is worn off or painted over, a quick sanding test tells you most of what you need: sand a hidden edge with P320. TPO and PP sand to a smooth, almost waxy powder and the paper loads quickly; ABS sands to a dry, crisp dust. The flex test helps too — a TPO bumper bends a long way and springs back, an ABS part is stiffer and snaps back with a sharper feel. Whatever the material, the rule is the same: if you are not sure it is ABS, prepare it as if it were TPO. Over-preparing an easy plastic costs you ten minutes. Under-preparing a hard one costs you the job."
+    ]
+   },
+   {
+    "h": "The Cleaning That Decides Everything",
+    "paras": [
+     "Mould-release agent and silicone are the invisible killers of bumper adhesion, and normal washing does not remove them. The sequence that works: first wash the bumper with hot water and a strong detergent, and rinse it well — this takes off road film, wax and the worst of the surface dirt. Then, while the bumper is still bare, wipe it down with a wax and grease remover (a silicone remover) using two clean cloths — one to apply, one to wipe dry before the solvent flashes off, so you are lifting the contamination away instead of smearing it around. Do it twice, with fresh cloths, on both the face and the edges. The second wipe is the one that matters: if the second cloth still picks up grey or greasy residue, the bumper was not clean, and neither was your first wipe.",
+     "Two things to watch. First, never use a cloth that has touched polish or silicone spray — one contaminated rag undoes the whole cleaning step. Keep a separate, labelled set of cloths for pre-paint cleaning. Second, plastic builds static charge, and a charged bumper pulls dust out of the air the moment you start spraying. Wipe the bumper with an anti-static tack cloth just before the adhesion promoter goes on, and ground yourself and the part if your booth setup allows it. A bumper that is chemically clean but covered in dust gives you fisheyes and nibs instead of peeling — a different failure from the same forgotten step."
+    ]
+   },
+   {
+    "h": "Scuff, Promoter, Primer — the Sequence That Holds",
+    "paras": [
+     "With the bumper clean, give the paint something to hold. Scuff the whole face with P320–P400 on a block or a DA, or a grey Scotch-Brite pad on the curves and edges — you want a uniform matt finish with no shiny spots left, especially in the recesses and around the badge area where the DA cannot reach. Blow it off, tack it, and clean it once more with wax and grease remover; sanding dust and the heat of sanding can pull contamination back to the surface.",
+     "Next comes the step that separates a bumper that stays on from one that peels: the adhesion promoter. This is a thin, clear chemical primer made specifically for low-energy plastics — a plastic primer that bonds to the PP or TPO on one side and to your primer on the other. One light, even coat, just enough to wet the surface — do not lay it on thick, a heavy coat of promoter is weaker than a thin one. Let it flash 5–10 minutes at 20 °C, and spray the primer while the promoter is still within its recoat window (check the data sheet — usually within an hour, and never the next day). If the promoter dries out and cures fully before the primer lands, you have built a glossy layer with nothing to grip — the same failure you were trying to prevent.",
+     "Then prime with a primer made for plastic, or a standard 2K primer-surfacer with a flex additive mixed in — typically 10% by volume, per the data sheet. Two medium coats, 40–50 microns wet each, 5–10 minutes flash-off between coats at 20 °C. The primer does two jobs: it gives the basecoat a uniform, sandable surface, and it carries the flexibility the whole system needs. Let it cure properly — force-dry at 60 °C metal temperature for 30 minutes, or leave it overnight at 20 °C — and sand it with P400–P500 before the basecoat. If you can flex the primed bumper by hand and the primer does not crack at the edges, the system is ready. If it cracks, the primer is too hard for this part: strip it, add the flex agent, and prime again."
+    ]
+   },
+   {
+    "h": "Spray It Flexible, Cure It Patiently — and Read the Failure",
+    "paras": [
+     "Basecoat goes on normally — the same coats, the same flash times as on steel, because by now the bumper is carrying a primed surface, not bare plastic. The clear is where flexibility comes back into the picture: add the flex agent to the clear as well, at the data-sheet ratio, especially on TPO and PUR bumpers. A standard hard 2K clear over a flexible primer is the most common half-finished job in bumper work — the primer flexes, the clear does not, and the clear cracks in a fine map pattern a few weeks later. Bake at no more than 60 °C metal temperature, and do not refit the bumper until it is fully cool: a warm bumper flexes more than a cold one, and refitting clips and screws into warm paint cracks the film around every mounting point.",
+     "And if a bumper still comes back peeling, read the failure before you touch it — the pattern names the cause. Paint lifting in big sheets, with the plastic underneath clean and smooth: adhesion failed at the surface, so the cleaning or the promoter step was missed or rushed — strip it, clean it twice, and do the full sequence. Small chips and flakes at the leading edge and around the wheel arches: stone impact on a clear that is too hard — check the flex additive in the clear. A fine network of cracks across the face: the coating system is too rigid for the part — flex additive missing or under-dosed somewhere in the stack. Peeling only in patches, with fisheyes in the same area: local contamination, usually silicone from a rag or a polish — find the source before you respray, or the same patch will fail again.",
+     "The whole bumper sequence takes about half an hour longer than a steel panel, and most of that is waiting for the promoter to flash. That half hour is the cheapest insurance in the booth. The painter who does it once, properly, hands over a bumper that survives the car wash, the sun, and the next small knock. The painter who skips it gets to spray the same bumper twice — and the second time, he does the preparation he should have done the first time, for free."
+    ]
+   }
+  ],
+  "cover": "/media/news/post-17.jpg"
  }
 ]
 
