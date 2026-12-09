@@ -815,6 +815,7 @@ async function openCustomPage(slug) {
   view.value = 'page'
   customPageSlug.value = slug
   customPage.value = null
+  pageGalleryPage.value = 1
   customPageLoading.value = true
   currentPageLabel.value = `page:${slug}`; trackView(currentPageLabel.value)
   window.scrollTo({ top: 0 })
@@ -829,6 +830,19 @@ async function openCustomPage(slug) {
 // image) are dropped, same rule as the profile page sections.
 const customPageSections = computed(() => (customPage.value?.sections || [])
   .filter((s) => s && (tx(s.title) || sectionParas(s).length || sectionImage(s))))
+// Custom-page gallery pagination: the Company Materials page carries
+// 700+ photos, and rendering them all at once stalls the page (blank
+// cards while the browser chews through the queue), so the grid shows
+// one page of photos with the same pager as the videos view.
+const PAGE_GALLERY_PER_PAGE = 24
+const pageGalleryPage = ref(1)
+const pageGalleryItems = computed(() => (customPage.value?.gallery || []).filter((u) => typeof u === 'string' && u))
+const pageGalleryPages = computed(() => Math.max(1, Math.ceil(pageGalleryItems.value.length / PAGE_GALLERY_PER_PAGE)))
+const pagedPageGallery = computed(() => pageGalleryItems.value.slice((pageGalleryPage.value - 1) * PAGE_GALLERY_PER_PAGE, pageGalleryPage.value * PAGE_GALLERY_PER_PAGE))
+function goPageGalleryPage(n) {
+  pageGalleryPage.value = Math.min(Math.max(1, n), pageGalleryPages.value)
+  document.getElementById('page-gallery-top')?.scrollIntoView({ block: 'start' })
+}
 // ---- Company profile (native page, prototype layout) ----
 // profileContent is shape-guarded by the backend and normalised by
 // mergeConfig; the filters here only drop unusable entries. Sections
@@ -1799,8 +1813,15 @@ onMounted(async () => {
               <img v-for="(img, k) in s.gallery" :key="k" :src="img" :alt="tx(s.title)" loading="lazy" />
             </div>
           </section>
-          <div v-if="customPage.gallery.length" class="profile-factory-grid">
-            <img v-for="(img, i) in customPage.gallery" :key="i" :src="img" :class="{ wide: i === 0 }" :alt="tx(customPage.titles)" loading="lazy" />
+          <div v-if="pageGalleryItems.length" id="page-gallery-top">
+            <div class="profile-factory-grid">
+              <img v-for="(img, i) in pagedPageGallery" :key="img" :src="img" :class="{ wide: i === 0 && pageGalleryPage === 1 }" :alt="tx(customPage.titles)" loading="lazy" />
+            </div>
+            <div v-if="pageGalleryPages > 1" class="formula-pager">
+              <button class="btn btn-ghost btn-sm" :disabled="pageGalleryPage <= 1" @click="goPageGalleryPage(pageGalleryPage - 1)">{{ pagerPrevGlyph }}</button>
+              <span class="bidi-ltr">{{ pageGalleryPage }} / {{ pageGalleryPages }}</span>
+              <button class="btn btn-ghost btn-sm" :disabled="pageGalleryPage >= pageGalleryPages" @click="goPageGalleryPage(pageGalleryPage + 1)">{{ pagerNextGlyph }}</button>
+            </div>
           </div>
           <section class="profile-contact-band">
             <div class="profile-promo">
