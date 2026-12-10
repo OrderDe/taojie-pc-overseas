@@ -1225,6 +1225,63 @@ export const ARTICLES = [
    }
   ],
   "cover": "/media/news/post-17.jpg"
+ },
+ {
+  "n": 18,
+  "slug": "primer-shrinkage-sanding-marks-come-back",
+  "title": "Primer Shrinkage: The Sanding Marks That Come Back a Week Later",
+  "titleZh": "中涂收缩：砂纸痕为什么一周后又浮出来",
+  "points": [
+   "Primer shrinkage is the primer film still losing solvent and settling after you thought it was dry — every scratch and repair edge it was hiding rises back to the surface days later",
+   "The pattern names the cause: fine sanding marks in straight lines mean the primer was sanded before it finished curing, while a ring around the repair edge means the primer was laid on too thick or the feather edge was never level",
+   "Prevention is boring and it works: thin coats, full flash-off, the right hardener ratio, a full cure before sanding, and a guide coat every time — plus a simple check a week later that costs nothing"
+  ],
+  "sections": [
+   {
+    "h": "The Panel That Was Perfect on Friday",
+    "paras": [
+     "You finished the wing on Friday and it was perfect. The primer was flat, the guide coat sanded off clean, the basecoat laid down like glass and the clear had a deep, even shine. You handed the keys over with a clear conscience. Then the customer comes back on the following Thursday, parks the car in the sun, and points at the wing: there they are — fine sanding scratches running across the repair, and a faint ring exactly where the old paint meets the new primer. They were not there when the car left. Or rather, they were there all along, hiding under a primer film that had not finished moving yet.",
+     "This is primer shrinkage, and every painter meets it sooner or later. It is not a paint defect, not a bad batch, and not something the customer did. It is the primer continuing to shrink after you have already sprayed over it. The scratches were sanded flat and then filled by a soft, solvent-heavy primer film; as the last solvent leaves and the film crosslinks and settles, the surface sinks — a few microns, no more — and the scratches and the edge you thought you had buried rise back into view. A few microns is all it takes: in sunlight, at the right angle, it is the difference between a perfect repair and a comeback."
+    ]
+   },
+   {
+    "h": "What Shrinkage Actually Is",
+    "paras": [
+     "A 2K primer-surfacer is mostly solids, solvent, and hardener, and it does not become a finished film the moment it looks dry. When you spray it, the film is soft and swollen with solvent. Over the next hours and days, three things happen: the solvent evaporates out of the film, the resin and hardener keep crosslinking, and the whole film settles and pulls tighter. Until that process is finished, the film is still moving — shrinking downward, usually by 5 to 15 microns across a normal build. That does not sound like much, but a P320 sanding scratch is only a few microns deep, and a feather edge is a step of a few microns. Shrinkage does not create defects; it uncovers the ones you left behind.",
+     "Two things make shrinkage worse. The first is thickness: a heavy wet coat, or four coats stacked to fill a deep scratch, holds far more solvent than two medium coats, and it takes far longer to give it up — the surface skins over while the bottom is still wet, so the film keeps sinking for days. The second is speed: force-drying a thick film too hot and too soon, or sanding it while it is still soft, locks the shape in before the solvent has left, and the film finishes shrinking under your basecoat and clear. A 1K primer shrinks less because it dries only by solvent loss, but it also stays softer and is easier to sand through; a 2K primer is harder and more durable, but it demands the full cure — there is no shortcut that the film will not charge you for a week later."
+    ]
+   },
+   {
+    "h": "Reading the Marks: Three Patterns, Three Causes",
+    "paras": [
+     "The marks always tell you what went wrong, if you read them before you pick up the sander. Fine scratches in straight, parallel lines, exactly where you sanded the primer, mean the primer was sanded before it had finished curing. You cut the scratches into a soft film, the film looked flat, and then it shrank and the scratches opened back up. The cure is not finer paper — it is more time before you sand.",
+     "A ring or halo around the repair, a visible circle exactly on the feather edge, means the primer was laid on too thick over the edge, or the edge itself was never level. The thick ring of primer over the step shrinks more than the thin film around it, so it sinks and the step shows. Sanding the ring flat after the fact does not help if the film is still moving — you have to let it finish, then level it.",
+     "A shallow sink or dish over the filler, right in the middle of the repair, means the filler underneath was not fully cured, or the primer over it was too thin to bridge the difference. The filler keeps shrinking under the primer, and the primer follows it down. This one is easy to misread as a primer problem, but re-priming the same soft filler just repeats the failure: the filler has to be cured and shaped first, and the primer is only the levelling layer on top."
+    ]
+   },
+   {
+    "h": "The Application That Doesn't Shrink",
+    "paras": [
+     "Shrinkage starts in the mixing cup, not on the panel. Mix the 2K primer-surfacer exactly to the data sheet — usually 4 parts primer to 1 part hardener, plus 10 to 20% reducer — and measure it, don't guess it. Too much hardener does not make it cure faster, it makes a brittle film that sands badly; too little hardener leaves a film that never fully crosslinks and keeps shrinking for weeks. Stir it properly and let it stand for the induction time on the sheet, usually 5 to 10 minutes, so the reaction starts evenly.",
+     "Spray two to three medium coats, 40 to 60 microns wet each, with 5 to 10 minutes flash-off between coats at 20 °C — and use that time, don't rush it. Never try to fill a deep scratch or a low spot with one heavy wet coat: build it in thin coats and let each one flash. Keep the gun at 15 to 20 cm, overlap 50%, and keep the film even across the repair and a little beyond the feather edge, so there is no thick ring to shrink. If the repair needs more build than three coats can give, the filler underneath is not finished — go back to the filler, don't bury the problem in primer."
+    ]
+   },
+   {
+    "h": "Cure It, Then Sand It — the Waiting That Saves the Job",
+    "paras": [
+     "Once the primer is on, the cure is the job. Force-dry at 60 °C metal temperature for 30 minutes, or leave the panel overnight at 20 °C — and on a thick build, give it longer, not shorter. The test is simple: press a thumbnail into an inconspicuous edge of the primer. If it leaves a mark, it is still soft — walk away. If it is hard and the thumbnail slides, it is ready. Sanding a soft primer feels easy and fast, which is exactly why it is tempting; a properly cured primer sands slower, powders cleanly, and stays where you put it.",
+     "Sand with a guide coat every time, no exceptions: a light dusting of black guide coat over the primer, then block-sand dry with P320 to P400, and finish with P500 to P600 before the basecoat. The guide coat shows you the low spots and the scratches while there is still time to fix them, instead of the sun showing them to the customer a week later. After sanding, blow the panel off, wipe it with a tack cloth, and — this is the step most painters skip — look at it in raking light from a low angle before you spray the basecoat. If you can see a scratch or an edge now, you will see it next week. Fix it now, while the fix is a minute of sanding and not a comeback."
+    ]
+   },
+   {
+    "h": "If It Already Came Back: Fix It Without Starting Over",
+    "paras": [
+     "If the car is already back with the marks showing, do not panic and do not re-clear it — a clear coat over a shrinking film just locks the marks in under a shinier surface. First, wait: let the film finish moving, at least a full week from the day it was sprayed, longer if the weather is cold. Then wash the panel, and wet-sand the area with P600 to P800 until the scratches and the ring are gone and the surface is flat — you are cutting back to a stable film, not chasing the marks deeper.",
+     "Then re-prime, but thin: one or two medium coats of 2K primer-surfacer over the sanded area, mixed and flashed exactly as before, and this time give it the full cure — force-dry 60 °C for 30 minutes and leave it overnight before you touch it. Guide coat, block-sand P400 to P500, check in raking light, and only then re-spray the basecoat and clear. The second time takes an extra day, and that is the point: the first failure cost you a day because the film was rushed, and the repair costs you a day because the film is given the time it needed in the first place. The painters who never see shrinkage twice are not the ones with the best primer — they are the ones who stopped believing a panel is finished the moment it looks dry."
+    ]
+   }
+  ],
+  "cover": "/media/news/post-18.jpg"
  }
 ]
 
