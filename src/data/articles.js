@@ -1282,6 +1282,62 @@ export const ARTICLES = [
    }
   ],
   "cover": "/media/news/post-18.jpg"
+ },
+ {
+  "n": 19,
+  "slug": "waterborne-basecoat-drying-without-cooking-it",
+  "title": "Waterborne Basecoat: Drying It Without Cooking It",
+  "titleZh": "水性漆干得慢：风、温度、湿度怎么配合",
+  "points": [
+   "Waterborne basecoat does not dry like solvent basecoat — the water has to evaporate out of the film, and evaporation depends on humidity and air movement far more than on heat",
+   "The working window is narrow and measurable: roughly 20–25 °C, 40–60% relative humidity, and moving air across the panel; outside it, drying time doubles or worse",
+   "Thin coats, a full flash until the film turns uniformly matte, and air blowers instead of booth heat will dry waterborne faster and safer than turning the temperature up"
+  ],
+  "sections": [
+   {
+    "h": "The Coat That Stays Wet and Wet",
+    "paras": [
+     "You sprayed the first coat of waterborne basecoat twenty minutes ago and it still looks wet. With solvent basecoat you would already be on the second coat; here the panel sits there glossy and dark, and every minute you wait feels like money. So you do what years of solvent work taught you: you lay the next coat on heavier to get coverage, or you turn the booth heat up to force it. Half an hour later the colour has run in two places, the metallic looks cloudy, and the clear over the top has trapped moisture that shows up as a dull, milky patch the next morning.",
+     "Waterborne basecoat is not slow because it is a worse paint. It is slow when the booth conditions are wrong for how it dries — and most booths, habits and gun setups were built for solvent. Once you understand what actually pulls the water out of the film, drying stops being a waiting game and becomes something you control with three numbers: temperature, humidity and air movement."
+    ]
+   },
+   {
+    "h": "Why Water Dries Differently",
+    "paras": [
+     "In a solvent basecoat, the reducer evaporates because it wants to: it is volatile, it flashes off quickly even in still air, and warmth speeds it up in a predictable way. Water does not behave like that. Water evaporates only into air that still has room for it. If the air in your booth is already holding most of the moisture it can hold, the water in your paint film has nowhere to go, and the coat stays wet no matter how long you stare at it.",
+     "That is why relative humidity is the number that runs a waterborne job. At 20 °C and 50% relative humidity, a normal waterborne coat flashes in about 5 to 10 minutes. Push the humidity to 80% — a rainy day, a booth with no dehumidification, doors opening onto wet air — and the same coat can take 20 to 30 minutes or more. Heat alone does not fix it: raising the booth to 35 °C lowers the relative humidity somewhat, but if you bake a still-wet waterborne film, the surface skins over while water is still underneath, and that trapped water later pushes through the clear as blushing, die-back or tiny blisters. You have not dried the paint; you have cooked a lid onto it."
+    ]
+   },
+   {
+    "h": "The Three Numbers: Temperature, Humidity, Air",
+    "paras": [
+     "Most waterborne systems are happiest in the same window: panel and booth temperature around 20 to 25 °C, relative humidity between 40 and 60%, and steady air movement across the panel. Below 15 °C drying slows to a crawl and the film can stay soft and sensitive; above 30 °C the edges of the spray pattern start drying before they land, and you get a dry, rough texture and poor metallic orientation. A cheap hygrometer on the booth wall tells you more about your drying time than the thermometer ever will — read it before you mix, not after the first coat refuses to flash.",
+     "Air movement is the lever painters under-use. Still air directly above a wet panel quickly becomes saturated with moisture — an invisible wet blanket sitting on the paint. Moving air constantly replaces that saturated layer with drier booth air, which is why a hand-held air blower or a venturi drying gun held 30 to 50 cm from the panel, sweeping slowly, can cut flash time in half. Booth airflow matters the same way: if your booth moves air top-to-bottom at the usual 0.3 to 0.5 m/s, the panel is already in a gentle stream; if the filters are clogged and the air barely moves, waterborne will punish you for it long before solvent ever did."
+    ]
+   },
+   {
+    "h": "Spraying It So It Can Dry",
+    "paras": [
+     "Half of drying is decided in the cup and at the gun. Reduce waterborne only with the demineralised water or the specific reducer the data sheet names — tap water carries minerals and salts that can seed spots and change the colour, and solvent thinner will break the emulsion outright. Typical reduction is around 10 to 20% by volume; more water than the sheet allows means more water that has to leave the film, longer flash times and a weaker film. Use a gun with stainless-steel fluid passages and a 1.2 to 1.3 mm nozzle for basecoat: waterborne is thinner than most solvent basecoats, and a big nozzle simply puts more water on the panel than the air can take away.",
+     "Apply two to three medium coats rather than one heavy one, keeping the gun 15 to 20 cm from the panel with about 50% overlap, exactly as you would for solvent — but resist the solvent habit of spraying the second coat wet-on-wet to chase coverage. Each coat should flash until it turns uniformly matte before the next goes on: wet waterborne looks glossy and darker than the final colour, and as the water leaves it lightens and goes flat. That colour change is your built-in dryness gauge. If one area is still glossy and dark while the rest has turned matte, that area is still wet — give it air, not more paint. A final light drop coat at slightly reduced pressure, from a little further back, evens out metallics the same way it does with solvent."
+    ]
+   },
+   {
+    "h": "Drying Aids: Blowers Yes, Baking No",
+    "paras": [
+     "When the humidity is against you, help the air, not the temperature. Venturi blowers that use booth air, or filtered compressed-air drying guns, are the standard tool: keep them moving, keep them 30 to 50 cm away, and work panel by panel so the whole surface flashes evenly. A blower parked in one spot dries a circle and leaves the rest wet, and the edge of that circle can show in metallic colours. Infrared lamps can help on small repairs, but keep the panel temperature modest — around 40 °C at the surface — and only after the coat has started to turn matte; full booth bake cycles of 60 °C belong to the clear coat stage, after the basecoat is fully flashed, never as a way to force a wet basecoat dry.",
+     "Before clear, do the simple checks. The basecoat should be uniformly matte, dry to a light touch on a masked edge or overspray area, and the colour should match your spray-out card — waterborne colours shift as they dry, so judge the colour only on a dried card, never on the wet panel. If you clear over basecoat that still holds water, the clear seals it in and the defect appears hours later as a cloudy, soft patch that polishing cannot fix; the only cure is sanding back and starting that panel again. Ten extra minutes of flash is always cheaper than that."
+    ]
+   },
+   {
+    "h": "When It Still Won't Dry: A Short Checklist",
+    "paras": [
+     "If a coat is still wet after 15 minutes, work the list in order. First, read the hygrometer: above 70% relative humidity, expect slow drying and plan for blowers and longer flashes instead of heavier coats. Second, check the film build: runs, sags or a coat that stayed glossy in streaks usually mean too much material — reduce the fluid flow or the number of passes, not the flash time. Third, check the mix: over-reduced paint, tap water, or a cup that sat open absorbing humid air all slow the film down. Fourth, check the booth: clogged intake filters and weak airflow show up first as waterborne that will not flash.",
+     "Waterborne rewards the painter who measures instead of guessing. Keep the booth near 20 to 25 °C, watch the humidity, keep air moving across the panel, spray thin and let each coat turn matte. Do that, and waterborne flashes in minutes, lays metallics beautifully, and stops being the paint that keeps you waiting — it becomes the paint that dries exactly when you tell it to."
+    ]
+   }
+  ],
+  "cover": "/media/news/post-19.jpg"
  }
 ]
 
