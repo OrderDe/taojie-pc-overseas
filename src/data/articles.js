@@ -1338,6 +1338,62 @@ export const ARTICLES = [
    }
   ],
   "cover": "/media/news/post-19.jpg"
+ },
+ {
+  "cover": "/media/news/post-20.jpg",
+  "n": 20,
+  "points": [
+   "A masking line is not a line at all — it is a step in film build, often the full thickness of your clearcoat, and polishing can only round the top of that step, never remove it",
+   "The edge you never see is planned before you spray: put it on a panel break or swage line, or soften it with back-taping or foam soft-edge tape so the paint feathers out instead of stopping dead",
+   "Timing finishes the job — pull tape back over itself at a low angle while the film is still young, melt a clearcoat edge with blender while it is wet, and keep sanding and polishing as the last resort, not the plan"
+  ],
+  "sections": [
+   {
+    "h": "The Ridge Your Fingernail Finds",
+    "paras": [
+     "The job looked finished. Colour matched, clear laid flat, booth lights rolling cleanly down the door. Then you pulled the masking, ran a fingertip across where the tape had been, and there it was: a ridge, sharp enough to catch a fingernail, running straight across the panel like a contour line on a map. Under the lights it shows as a bright edge on one side and a shadow on the other. The customer may not know the word for it, but his hand will find it in the car park, and once a hand finds it, eyes cannot unsee it.",
+     "So you reach for the polisher, because that is what we all do first. An hour later the ridge is glossier, rounder, and still there. That is the frustrating truth about masking lines: polishing is the worst tool for fixing them and the best tool for making them shine. The edge has to be prevented while the tape is going on and while the paint is still wet. By the time the clear has cured, your options have narrowed to sanding a step flat without cutting through the very edge you are trying to save — possible, sometimes, but always a rescue, never a method."
+    ]
+   },
+   {
+    "h": "Why Tape Leaves a Step, Not a Line",
+    "paras": [
+     "Picture what tape actually does. It is a wall, roughly a tenth of a millimetre tall, standing on the panel. Every coat you spray stops against that wall. Basecoat is thin — a few tens of microns dried — so a basecoat edge alone is small. But two full coats of clear typically build 40 to 60 microns of dry film, and all of it ends at the tape edge in a vertical cliff. When you pull the tape, that cliff is what your fingernail catches. It is not dirt, it is not a run, and it is not bad polishing. It is simply the full thickness of your paint film, ending all at once, in a straight line, in the middle of a panel.",
+     "Two things make the step worse. The first is spraying towards the tape edge instead of away from it: paint piling against the wall builds a little dam of extra material right where you least want it, and heavy, wet coats flow into the corner and set there. The second is leaving tape on until the film is fully cured. Wet or young paint can still relax and level slightly when the wall comes away; hard paint cannot. It either keeps the cliff exactly as sprayed or, worse, tears and lifts in flakes along the edge, leaving a ragged line that no amount of polishing will civilise. Everything that follows is about making the film end gradually instead of suddenly — or ending it somewhere nobody looks."
+    ]
+   },
+   {
+    "h": "Put the Edge Where the Panel Hides It",
+    "paras": [
+     "The cheapest invisible edge is the one placed where the car already has an edge. A swage line, a character crease, the break where a door curves into its shut face, the edge of a wheel arch, under a trim strip or a badge — the eye expects a change of light in those places, so a small step hides inside a reflection that was already broken. A masking line across the flat middle of a door, by contrast, sits in the largest, calmest reflection on the car, announcing itself from three metres away. Before you tear the first strip of tape, walk the panel and choose your line the way you would choose a blend area: where does this panel give me somewhere to hide?",
+     "This is also why clearing to a panel edge beats clearing to a tape line whenever the job allows it. Clearing a whole panel costs a little more material and a little more time, but it deletes the problem entirely — there is no step to soften, melt or sand. Spot-clearing into the middle of a panel is sometimes the right commercial call, but go in knowing you have bought yourself an edge that must be melted and polished, and that on a flat, dark, glossy panel it may still show under hard light. If the repair is large and the panel is flat, the honest calculation often favours clearing the panel. Tape is for protecting what should not be painted, not for deciding where paint ends."
+    ]
+   },
+   {
+    "h": "Soft Edges: Back-Taping and Foam Tape",
+    "paras": [
+     "When an edge must land on the panel, soften it. Back-taping is the oldest trick in the trade and still one of the best: stick the tape down, then fold it back over itself so the folded edge, not the cut edge, faces the paint. The fold forms a rounded tunnel a few millimetres wide. Paint sprayed towards it lands thinner and thinner as it enters that tunnel, feathering out instead of stopping against a wall. Done well, the dried edge is a gentle ramp you can barely feel, and a light polish finishes it. Keep the fold even and the tape tension consistent — a fold that collapses flat in places gives you a soft edge with hard sections hiding inside it.",
+     "Foam soft-edge tape does the same job more repeatably, especially in door shuts, apertures and around openings where back-taping is fiddly. The foam cord sits slightly proud of the surface, and paint fades across its rounded profile. Two cautions from experience. First, position matters: foam tape placed too far into the opening leaves an unpainted or thinly painted band that shows when the door opens; too far out and it prints its own texture into the edge. Second, spray direction matters with every soft edge: angle the gun so paint drifts into the feather rather than blasting under it. A soft edge flooded with a heavy wet coat, sprayed straight at it from close range, becomes a hard edge with extra steps."
+    ]
+   },
+   {
+    "h": "Melting the Edge While It Is Still Wet",
+    "paras": [
+     "For a clearcoat blend edge, the wet stage is your one chance to make the step flow away. After the final clear coat, while the edge is still wet, a light mist of blender — fade-out thinner — over the blend zone re-dissolves the surface of the overspray edge and lets it melt into the old clear. Technique is everything: a dry, distant mist, one or two light passes, not a wet flood. Too much blender runs, wrinkles the edge or leaves a dull, solvent-heavy patch that dies back later. Follow the product's own instructions for timing and distance, because blenders vary, but the principle never changes — you are persuading two films to become one while both can still move.",
+     "Tape removal timing belongs in the same conversation. For two-tone and stripe work, remove the tape once the basecoat has flashed matte — typically 10 to 20 minutes depending on the product and booth temperature — pulling it slowly back over itself at a low angle, away from the fresh paint, never lifting it straight up. Pulling up tears the film edge; pulling back shears it cleanly. For clearcoat edges, unmask while the film is young enough to relax but firm enough not to string or mark, and again let the technical data sheet set the window for your product. If tape has been baked on or left for days, expect a harder edge and plan your sanding accordingly — and check for tape adhesive residue before polishing, because residue smears under a pad and mimics a defect that is not there."
+    ]
+   },
+   {
+    "h": "If the Hard Edge Is Already There",
+    "paras": [
+     "Rescue work starts with honesty about film thickness. Sanding a step flat means removing clear from the high side until it meets the low side. If your clear is 40 to 60 microns and the step is most of that, levelling it leaves very little film over the edge — and the edge is exactly where a pad cuts fastest. Work with fine abrasives on a block, not fingertips: 1500 to 2000 grit to level a pronounced ridge, refining to 2000 to 3000 before polishing, keeping the block flat and checking constantly in raking light and by fingertip. Sand only the ridge, feather the sanding out either side, and stop the moment the step stops catching your nail. Every extra pass after that is spending clear you may not have.",
+     "Know when to stop rescuing. If the edge is on a flat panel, in a dark colour, and still shows after careful levelling — or if you can see the basecoat starting to change shade at the ridge, which means the clear is nearly gone — the correct repair is to re-clear the panel properly, to a panel edge this time. That feels like defeat only if you count material; counted in hours and in a customer running his hand over the door, it is usually the cheaper outcome. The painters whose masking lines nobody ever sees are not better polishers. They choose the line before they spray, soften it with tape technique, melt it while it is wet, and pull the tape at the right moment. The edge disappears because it was never really built."
+    ]
+   }
+  ],
+  "slug": "hard-edges-and-masking-lines-making-them-disappear",
+  "title": "Hard Edges and Masking Lines: Making Them Disappear",
+  "titleZh": "遮蔽硬边：胶带线怎么处理才不留台阶"
  }
 ]
 
