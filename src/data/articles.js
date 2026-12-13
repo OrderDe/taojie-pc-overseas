@@ -1394,6 +1394,62 @@ export const ARTICLES = [
   "slug": "hard-edges-and-masking-lines-making-them-disappear",
   "title": "Hard Edges and Masking Lines: Making Them Disappear",
   "titleZh": "遮蔽硬边：胶带线怎么处理才不留台阶"
+ },
+ {
+  "cover": "/media/news/post-21.jpg",
+  "n": 21,
+  "points": [
+   "A spray-out card only tells the truth if it is sprayed exactly like the car — same ground coat, same gun settings, same number of coats, same clear — because every one of those changes the colour you see",
+   "Judge the dried, cleared card against the car in daylight at several angles: face-on for lightness and hue, at 45 degrees and at a low grazing angle for metallic and pearl flop",
+   "Five minutes and a card cost almost nothing; finding the mismatch after clear, on the car, costs a full panel respray — and on a pearl or three-stage colour, it can cost the whole side of the car"
+  ],
+  "sections": [
+   {
+    "h": "The Door That Looked Right in the Booth",
+    "paras": [
+     "The colour looked perfect under the booth lights. You sprayed the door, cleared it, polished it, and rolled the car out into the yard — and in daylight the door was half a shade darker than the wing beside it, with a flop that went grey where the original stayed bright. Nothing about the spraying was wrong. The mix was simply never checked against the car before it went on the car, and the first real colour check happened at the most expensive possible moment: after clear, after polish, in front of the customer.",
+     "A spray-out card exists to move that moment earlier, to when a mistake costs a piece of card and five minutes instead of a panel. It sounds too simple to matter, which is exactly why busy shops skip it — and why the same shops keep a quiet mental list of colours they dread. The card is not paperwork. Done properly, it is the cheapest insurance in the whole paint process, and done carelessly, it is worse than useless, because a badly sprayed card gives you false confidence in a colour that was never really tested."
+    ]
+   },
+   {
+    "h": "Why the Wet Colour in the Cup Lies to You",
+    "paras": [
+     "Paint changes colour as it dries, and it changes again under clear. Wet basecoat looks darker and richer than the same film flashed matte; metallics look brighter while the flakes are still floating in wet film than after they settle; waterborne colours shift noticeably as the water leaves. Clear adds depth and saturation, darkening the apparent colour further. Judging a mix by stirring the cup, by a dab on a mixing stick, or by the wet panel under booth lights is judging a colour that will not exist on the finished car.",
+     "The car itself is also not the colour code. Years of sun fade the original paint, previous repairs may have used a variant, and the same factory code often has several production variants — lighter, darker, redder, coarser metallic. The formula gets you to the neighbourhood; only a dried, cleared card held against the actual panel tells you whether you are at the right house. That is the whole job of the spray-out: compare your mix, in its final state, against the car's paint, in the light the customer will see it in."
+    ]
+   },
+   {
+    "h": "Spray the Card Exactly Like the Car",
+    "paras": [
+     "The rule is simple and strict: everything that will happen on the panel must happen on the card. Use a proper spray-out card or test panel, ideally with a black-and-white or grey-scale hiding section, and apply the same ground coat shade you will use on the car — the primer or sealer colour underneath changes how many coats you need and can shift the final colour, especially on reds, yellows and pearls with weak hiding. If the car gets a grey ground coat, a card sprayed over white card stock is testing a different paint job.",
+     "Then spray with the same gun, the same settings and the same technique: same fluid tip, same pressure at the gun, same 15 to 20 cm distance, same overlap, same number of coats with the same flash times between them, and the same effect or drop coat if you plan one on the car. Metallic and pearl orientation is set by how the paint lands, so a card flooded wet from close range will flop differently from a panel sprayed at normal distance. Finish with the same clear, the same number of coats, and let it dry properly — judging a card five minutes after clear, still soft and full of solvent, is judging a colour that is still moving. Label the back immediately: colour code, variant, mix date, ground coat, number of coats, gun pressure. An unlabelled card in a drawer is just coloured cardboard."
+    ]
+   },
+   {
+    "h": "Reading the Card: Light, Angle, Distance",
+    "paras": [
+     "Take the dried card to the car, not the car to the booth. Daylight is the reference — open shade or a bright overcast sky is ideal, because direct midday sun can bleach differences out and booth tubes, however good, are not the light the customer lives in. If you use a colour-matching lamp, use one rated around D65 daylight, roughly 6500 K, and use it the same way every time. Hold the card flat against the adjacent original panel, edge to edge, so your eye compares the two colours directly instead of comparing a colour with a memory.",
+     "Then move. Check face-on, at about 90 degrees to the surface, for lightness and hue: is yours lighter or darker, redder, greener, bluer, dirtier? Then tilt to roughly 45 degrees, and finally to a low grazing angle, watching the metallic or pearl travel — the flop. A colour can match face-on and fail completely at an angle, which is exactly how it will be seen walking past the car. Step back to two or three metres as well: small differences that shout at 30 cm sometimes disappear at normal viewing distance, and the reverse is also true. Clean the original panel first, and if it is oxidised or dull, a quick polish of a small area tells you what colour you are really matching — matching faded, chalky paint and then polishing the whole car at delivery is another way to buy a respray."
+    ]
+   },
+   {
+    "h": "Pearls and Three-Stage Colours: Spray a Let-Down Panel",
+    "paras": [
+     "Pearl whites and other three-stage colours punish guesswork harder than any solid colour, because the final shade is built coat by coat: ground coat, then each pearl coat adds depth and shifts the colour, so two coats and four coats of the same pearl are visibly different colours. For these, one card is not enough. Spray a let-down panel: mask the card into bands and apply, for example, two, three and four pearl coats across successive bands, then clear the whole card. Held against the car, the bands tell you exactly how many coats your mix needs — and, just as importantly, they give you a count you can repeat on the panel instead of spraying until it looks about right.",
+     "The same discipline applies to tinting. If the card is close but not right, adjust in small, recorded steps — a few percent of one tinter at a time — and spray a new card for each adjustment. Changing two things at once, or adjusting by eye without writing it down, means the next mix starts from zero again. Shops that keep their labelled cards, filed by colour code, build a private variant library that gets more valuable every year: the next time that code comes in, the answer is already on a card, with the coat count written on the back."
+    ]
+   },
+   {
+    "h": "Five Minutes Against a Respray",
+    "paras": [
+     "Count the real costs. A spray-out card takes about five minutes of spraying, much of it while you are setting up anyway, plus drying time you can spend masking. A colour mismatch found after clear costs sanding, re-masking, re-spraying base and clear, another bake or cure cycle, another polish — and if the blend has to travel further to hide it, possibly another panel. On a three-stage pearl, a wrong coat count can mean redoing every panel you touched. There is no version of that arithmetic where skipping the card saves money; it only saves five minutes today by gambling hours tomorrow.",
+     "So make it a habit with no exceptions for the colours that bite: metallics, pearls, three-stage colours, reds and yellows with weak hiding, any variant-prone code, and any car old enough that the original paint has moved away from the code. Spray the card like the car, clear it, dry it, read it in daylight at three angles, write everything on the back. The painters whose colours match first time are not luckier with formulas. They simply find their mistakes on a card, where mistakes are cheap."
+    ]
+   }
+  ],
+  "slug": "the-spray-out-card-your-cheapest-colour-insurance",
+  "title": "The Spray-Out Card: Your Cheapest Colour Insurance",
+  "titleZh": "喷版对色：交车前最便宜的一道保险"
  }
 ]
 
