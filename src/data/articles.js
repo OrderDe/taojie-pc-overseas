@@ -1450,6 +1450,62 @@ export const ARTICLES = [
   "slug": "the-spray-out-card-your-cheapest-colour-insurance",
   "title": "The Spray-Out Card: Your Cheapest Colour Insurance",
   "titleZh": "喷版对色：交车前最便宜的一道保险"
+ },
+ {
+  "cover": "/media/news/post-22.jpg",
+  "n": 22,
+  "points": [
+   "Reclearing only restores gloss over a sound surface — it cannot repair peeling clear, cracked paint, faded basecoat or rust hiding underneath, and fresh clear over a failing layer fails with it",
+   "The decision is made before spraying: wash and inspect in raking light, feather a small test edge, check total film thickness, and spray a hidden test spot when the old paint type is unknown",
+   "When the old clear is sound, sand it uniformly matte with P800–P1000, keep the first new coat medium rather than flooded, respect the flash time, and stop the moment an edge wrinkles or lifts"
+  ],
+  "sections": [
+   {
+    "h": "The Bonnet That Only Needed a Shine — Until It Wrinkled",
+    "paras": [
+     "The car was not a respray job, or so it looked. The colour was still there, the panels were straight, and the owner only wanted the dull bonnet and roof to shine again. You washed it, sanded the old clear until it was evenly matte, tacked it off and laid on the first coat. For a minute it looked like the cheapest transformation in the shop. Then a feathered edge from an old repair began to curl, a patch near the windscreen wrinkled like skin, and the gloss you were selling turned into a panel that now had to be stripped back to something stable.",
+     "Reclearing old paint sits in an awkward place: it is a legitimate repair when the existing film is sound, and an expensive gamble when it is not. Fresh 2K clear is not a magic skin. It adds gloss, depth and protection, but it also adds solvent, film thickness and shrinkage stress to whatever is underneath. If the old layers are firmly attached and chemically stable, that is fine. If they are peeling, cracked, soft or already letting go, new clear simply gives the failure a shinier surface — and makes the eventual repair bigger."
+    ]
+   },
+   {
+    "h": "What Reclearing Can Fix, and What It Cannot",
+    "paras": [
+     "Start by separating surface dullness from film failure. Reclearing can work when the old clear is intact but oxidised, lightly scratched, hazy from years of washing, or too thin to polish safely, while the colour underneath is still even and firmly bonded. It can also level light texture if you sand the old surface flat first. In those cases you are not hiding damage; you are replacing the worn top surface with a new one, and the result can last because every layer below is still doing its job.",
+     "It cannot fix clear that is peeling or delaminating, because the weak boundary remains under your new film. It cannot fix cracking, crazing or checking — those cracks run through the old film and will telegraph or reopen. It cannot bring back basecoat that has faded, chalked or turned milky under failed clear, because clear is transparent: it will make faded colour look wet, not new. Rust bubbles, blistering, stone chips down to primer or metal, deep scratches through the clear, and old repair edges that lift when feathered all need proper repair first. If you can pick at it, flake it or see layers separating, do not bury it."
+    ]
+   },
+   {
+    "h": "Inspect Like a Detective Before You Promise Anything",
+    "paras": [
+     "Wash the panel properly first, because dirt hides exactly the defects that decide this job. Dry it, then look along the surface in raking light — a lamp low to the panel, your eye almost level with it. Look for fine crack networks, white or milky patches, tiny blisters, lifting edges around chips and badges, and differences in texture that betray previous repairs. Run a fingertip over feather edges and chips; a step you can catch with a fingernail is a place solvent can get under. Check the panel edges, swage lines and areas around handles and trims, where old clear is thinnest and failure usually starts.",
+     "Then test, do not guess. In a discreet spot, sand a small area through the layers and watch how it feathers: sound paint feathers into smooth, tight rings, while unstable paint chips, rolls up, powders or lifts at a layer boundary. A paint thickness gauge helps too. Factory film is often around 90–150 microns in total, a good refinish panel may be 150–250, and readings climbing past roughly 300 microns warn that the panel already carries a lot of paint — adding another 40–60 microns of clear increases the risk of cracking and chipping. Numbers vary by car and system, so treat the gauge as evidence, not a verdict. If the paint type is unknown — old enamel, 1K repair, aerosol touch-up — spray a small hidden test area with your clear, exactly as you would spray the panel, and give it time to show wrinkling before you commit the whole bonnet."
+    ]
+   },
+   {
+    "h": "Try Polishing First: Sometimes the Clear Is Still There",
+    "paras": [
+     "Before selling a reclear, polish a test patch about 30 by 30 centimetres. Wash, clay if the surface feels rough, then compound and polish that patch and compare it with the rest of the panel in daylight. If the gloss and colour come back evenly, the old clear may simply be oxidised on the surface, and a careful polish is cheaper, faster and safer than adding another film. This test also tells you about the colour: if the polished patch is still faded, patchy or milky, new clear will not rescue it, and the honest job is colour work, not clear alone.",
+     "Polishing has its own limit, of course. Every cut removes clear, and on an old panel you do not know how much is left — edges and swage lines may already be thin, and a gauge reading total film cannot tell you the clear layer alone. So polish the test patch gently, check edges by eye and by colour transfer on the pad, and stop if you see basecoat colour coming off a metallic. The point of the test is information: is there healthy clear to save, is the colour underneath worth saving, or are you looking at a film that has already finished its life?"
+    ]
+   },
+   {
+    "h": "If the Old Film Passes: Preparation and Spraying",
+    "paras": [
+     "Preparation decides adhesion. Degrease before sanding, so you do not grind wax, silicone or road film into the surface, then sand the whole area to be cleared uniformly matte — typically P800 to P1000 for reclearing over aged clear, following your clear manufacturer's data sheet if it specifies otherwise. The goal is a fine, even scratch pattern with no glossy islands left; shiny spots are where new clear has nothing to grip. Take extra care on edges and curves, where it is easy to cut through to basecoat — and if you do break through on a metallic or pearl, that spot now needs colour, because clear alone over a sanded-through patch will show. Feather any chips that are sound, remove any that are not, blow off, degrease again with a suitable panel wipe, and tack immediately before spraying.",
+     "Spray with restraint. Mix the clear exactly to its ratio with the hardener and reducer grade for the booth temperature — never stretch it with extra reducer to make it flow over old paint. Lay the first coat medium and even rather than flooded: a heavy, wet first coat dumps maximum solvent onto the old film at the moment it is most vulnerable, and solvent is what wakes up sensitive layers. Respect the flash time between coats, commonly 10–15 minutes but always as the data sheet states, then apply the second full coat. Clear to a panel edge or a natural break where you can, rather than stopping mid-panel, and keep dust control and gun settings — typically 15–20 cm distance with 50–75 percent overlap — exactly as you would on a normal clear job. Old paint does not need a different technique; it needs a disciplined one."
+    ]
+   },
+   {
+    "h": "When It Wrinkles or Lifts: Stop, Do Not Chase It",
+    "paras": [
+     "If an area wrinkles, curls or lifts as the clear lands, stop spraying that panel. More clear will not melt it flat; it will add solvent and make the damaged area larger. Let what you have sprayed cure fully — rushing to sand a soft, wrinkled film tears it into a worse mess — then sand back until every affected edge feathers into a stable, tight layer. Sometimes that means removing the unstable repair completely and repriming and recolouring that area. That is not a failure of effort; it is the old film telling you, late, that it was never a foundation. The mistake would have been promising the customer a simple shine before testing.",
+     "So the rule is simple to say and worth following panel by panel: reclear sound paint, repair failing paint, and never ask fresh clear to hold together layers that have already let go. Inspect in raking light, feather a test edge, measure the film, polish a patch, and test-spray when the history is unknown. When the old clear is intact and the colour beneath is alive, a careful sand and two disciplined coats can give an old car its gloss back honestly. When it is peeling, cracked or faded through, the cheapest reclear is the one you refuse to spray."
+    ]
+   }
+  ],
+  "slug": "reclearing-old-paint-when-you-can-when-you-cant",
+  "title": "Reclearing Old Paint: When You Can, When You Can't",
+  "titleZh": "旧漆面翻新清漆：什么情况能喷、什么情况必翻车"
  }
 ]
 
