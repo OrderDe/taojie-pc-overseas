@@ -1506,6 +1506,62 @@ export const ARTICLES = [
   "slug": "reclearing-old-paint-when-you-can-when-you-cant",
   "title": "Reclearing Old Paint: When You Can, When You Can't",
   "titleZh": "旧漆面翻新清漆：什么情况能喷、什么情况必翻车"
+ },
+ {
+  "cover": "/media/news/post-23.jpg",
+  "n": 23,
+  "points": [
+   "A good touch-up is decided before the paint comes out: judge each chip by depth — clear only, colour gone, primer showing, bare metal, or rust already started — because each depth needs a different repair, not just more colour",
+   "Build the repair in thin layers inside the chip, not in one proud blob: primer only where metal is bare, colour in two or three thin dabs with flash time between, then clear filled slightly above the surface so it can be levelled after curing",
+   "The invisible part happens after drying: wet-sand the cured clear level with P2000–P3000 on a small block, then polish the haze out — and know the limit, because metallic flop, pearl and dozens of chips on one panel belong to a respray, not a touch-up pen"
+  ],
+  "sections": [
+   {
+    "h": "A Bumper Full of Little Craters",
+    "paras": [
+     "The car has done two years of highway work and the front bumper and the leading edge of the bonnet tell the story: dozens of tiny white and grey dots where stones have punched through the paint. The owner does not want the bumper resprayed for a handful of chips, and honestly, neither do you. So out comes the touch-up paint, a fine brush, and a steady hand — and twenty minutes later every chip is covered, and every chip is still visible, now as a neat row of slightly darker, slightly raised dots, like Braille across the panel. The colour is roughly right. The repair still looks like a repair.",
+     "That is the usual failure of stone-chip touch-up: people treat it as a colouring-in job. It is not. A chip is a small crater with a depth, an edge and sometimes rust at the bottom, and what makes it disappear is restoring the layers and the level of the surface, not painting over the hole. Done properly, a touch-up is a miniature version of the full refinish process — assess, prepare, prime where needed, colour, clear, cure, level, polish — compressed into a spot a few millimetres wide. Skip the steps and the dot announces itself. Follow them and most chips genuinely vanish at normal viewing distance."
+    ]
+   },
+   {
+    "h": "First, Read the Chip: Depth Decides Everything",
+    "paras": [
+     "Wash the panel and dry it, then look at each chip closely, ideally with a lamp at a low angle so the crater casts a shadow. Chips come in depths. The shallowest have only broken the clearcoat: the colour underneath is intact and the spot looks like a dull, whitish nick. Deeper ones have taken the colour off and show the grey or light primer beneath. Deeper still, you see bright metal — or worse, a brown or orange-brown centre, which means rust has already started in the wound. Run a fingernail across: a chip that catches your nail has a real step to fill, and a chip whose edge flakes or lifts when touched is bigger than it looks, because the paint around it has lost its grip.",
+     "Depth decides the repair. Clear-only chips need only clear. Colour-deep chips need colour, then clear. Bare metal needs a primer dab first, or the colour will sit on steel with nothing to hold it and rust will creep back under it. Rusty chips need the rust physically removed before anything goes on top — paint over rust is not a repair, it is a postponement with a colour coat. And be honest about quantity: five or ten chips on a bumper is touch-up work; fifty chips peppered across a bonnet, or chips so close they merge into a rash, is a panel respray pretending to be a touch-up, and no pen will make it invisible."
+    ]
+   },
+   {
+    "h": "Preparation: The Two Minutes That Decide Adhesion",
+    "paras": [
+     "Clean each chip properly. Degrease the area with panel wipe so wax, silicone and road film do not contaminate the repair, and pick any loose paint flakes out of the crater with the tip of a scalpel, a needle or a fine abrasive point — new paint over a loose flake will leave with the flake. If there is rust, remove it down to clean metal: a fibreglass scratch pen, the corner of folded P400–P600 paper twisted to a point, or a small rotary burr all work in a spot this size. The goal is a clean, slightly roughened crater with sound edges, not a polished hole. Blow or wipe the dust out and degrease once more, lightly, so the crater is dry before paint touches it.",
+     "Masking is usually unnecessary and often harmful at this scale — tape edges near a 3 mm chip just give the paint a wall to climb. Instead, control the paint itself. Whatever you apply with, it should deliver less paint than you think you need: a fine artist's brush, a micro-applicator, the sharpened end of a wooden cocktail stick, or a touch-up pen with the nib barely touched to the surface. The most common touch-up mistake is loading the brush like you are painting a fence. You are filling a crater a fraction of a millimetre deep; the paint required is closer to a pinhead than a drop."
+    ]
+   },
+   {
+    "h": "Colour: Thin Layers, Matched Before You Start",
+    "paras": [
+     "Check the colour before it goes on the car. Touch-up paint mixed to the code is a starting point, not a guarantee — the panel has aged, and codes have variants. Dab a little on a spray-out card or a hidden edge, let it dry fully, and compare it against the panel in daylight, because wet colour lies and most basecoats dry darker or lighter than they look in the pot. If the car is a metallic or pearl, accept now that a dabbed repair will never reproduce the flake orientation of a sprayed film; on silver and light metallics the touched spot will read slightly darker or coarser no matter what you do, and the customer should hear that from you before, not after.",
+     "Apply colour in thin layers inside the crater only. Touch the applicator to the centre of the chip and let the paint flow out to the edges by surface tension rather than brushing it around; brushing drags paint up the crater walls and onto the surrounding clear, where it forms the visible ring everyone recognises. Two or three thin dabs, each allowed to flash off for roughly 5–10 minutes until it looks matte, will cover better and shrink less than one thick blob. Keep the colour level slightly below the surrounding surface — you still have clear to add — and resist the urge to keep going until it looks finished while wet. Wet, glossy and proud is exactly what a bad touch-up looks like before it dries into a crater of its own as the solvent leaves."
+    ]
+   },
+   {
+    "h": "Clear, Curing, and Levelling: Where Invisible Happens",
+    "paras": [
+     "Once the colour is dry and matte, fill the chip with clearcoat, again with the smallest applicator you can control, building it in one or two dabs until it stands very slightly proud of the surrounding surface — a low dome, not a bead. That extra height is deliberate: clear shrinks as it cures, and you need material above the surface to sand level. A 2K clear, properly mixed, will cure harder and polish better than a 1K touch-up clear, but even 1K works if you respect its drying time. Then leave it alone. Full cure before sanding means at least 24 hours for most touch-up clears at room temperature, longer in a cold workshop; sanding soft clear tears it, drags colour up into it, and turns a five-minute levelling job into a visible smudge.",
+     "Levelling is where the repair disappears. Wet-sand only the proud clear with P2000, then P3000, wrapped around a small hard block or the flat end of a rubber eraser so you cut the dome down to the panel instead of dishing the area around it. Use plenty of water, light pressure, and check constantly by drying the spot: you are done sanding when the dome is flush and the sanded haze is a small, even circle. Then polish that haze out with a fine compound on a small pad or by hand, finishing with a finishing polish. Done in that order — fill proud, cure fully, level flat, polish — the eye finds no step, no ring and no gloss difference, which is all 'invisible' ever meant."
+    ]
+   },
+   {
+    "h": "When to Put the Pen Down",
+    "paras": [
+     "Touch-up has honest limits, and naming them protects your reputation more than heroic dabbing. Chips on a sharp swage line or panel edge rarely level invisibly, because there is no flat surface to sand against. Large chips — anything much beyond about 5–6 mm across — stop behaving like chips and start behaving like small repairs that want primer, sprayed colour and a blended clear edge. Rust that has bubbled the paint around the chip, rather than just staining its centre, means corrosion is travelling under the film and the area needs cutting back to sound metal. And a panel carrying dozens of chips will always look touched-up, because the eye reads the pattern even when each individual dot is well done.",
+     "So the craft is not a steadier hand; it is the full process at small scale. Read the depth before you open the paint, clean and de-rust the crater, prime bare metal, build colour thin and inside the hole, fill clear slightly proud, let it cure properly, then sand it level and polish. Each step is quick, but none of them is optional — that is why the quick dab looks like a dot and the methodical one looks like nothing at all. And when the chips outnumber the panel, say so, and sell the respray honestly instead of a hundred invisible repairs that add up to a visible one."
+    ]
+   }
+  ],
+  "slug": "stone-chips-touch-up-that-doesnt-look-like-touch-up",
+  "title": "Stone Chips: Touch-Up That Doesn't Look Like Touch-Up",
+  "titleZh": "石击点修：补得看不出来靠的不是手稳"
  }
 ]
 
