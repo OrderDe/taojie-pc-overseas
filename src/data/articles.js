@@ -1562,6 +1562,62 @@ export const ARTICLES = [
   "slug": "stone-chips-touch-up-that-doesnt-look-like-touch-up",
   "title": "Stone Chips: Touch-Up That Doesn't Look Like Touch-Up",
   "titleZh": "石击点修：补得看不出来靠的不是手稳"
+ },
+ {
+  "cover": "/media/news/post-24.jpg",
+  "n": 24,
+  "points": [
+   "Cloudy silver is not a colour problem, it is a flake-orientation problem: aluminium flakes that land flat reflect evenly, while flakes frozen at random angles in a too-wet film reflect as light and dark patches — a map instead of a panel",
+   "The usual causes are all in your hand: spraying too wet and too close, coats that are too heavy, reducer too slow for the booth temperature, and flash times cut short so each new coat re-wets and disturbs the flakes below",
+   "The fix is a disciplined finish: medium-wet coverage coats at a steady 15–20 cm with 50–75% overlap, proper flash between coats, then a final orientation (drop) coat from 25–30 cm at reduced pressure so the last flakes land dry, flat and even before clear"
+  ],
+  "sections": [
+   {
+    "h": "Silver That Looks Like a Map",
+    "paras": [
+     "The door is silver, the colour code is right, the spray-out card matched — and yet the panel looks wrong. Under the booth lights there are soft light and dark clouds drifting across it, darker where your passes overlapped, lighter where you slowed down, with no sharp edge anywhere. It is not orange peel, it is not a run, and polishing will not touch it because it is not in the clear. It is in the basecoat itself. Painters call it mottling, cloudiness, or simply silver that has gone patchy, and light metallics — silvers, light greys, pale golds — show it more than any other colour family.",
+     "The frustrating part is that the same painter, with the same gun, can spray a solid red perfectly all week and then fight a silver door all afternoon. That is because a metallic basecoat is not just coloured liquid. It is a suspension of tiny aluminium flakes, and how those flakes end up lying in the dried film decides what the eye sees. Control the flakes and silver behaves. Lose control of them and no amount of clear on top will hide the clouds underneath."
+    ]
+   },
+   {
+    "h": "What Mottling Actually Is: Flakes Lying at Random Angles",
+    "paras": [
+     "Each aluminium flake is a microscopic mirror. When the flakes in a metallic basecoat settle flat and parallel to the panel, they reflect light together, evenly, and the colour looks clean and bright face-on, darkening smoothly as you move to a side angle — that travel from light to dark is the flop painters talk about. When flakes are frozen at random angles, some tilted up, some standing on edge, neighbouring areas reflect different amounts of light at the same viewing angle. One patch looks light, the next looks dark, and the panel reads as cloudy even though the pigment everywhere is identical.",
+     "Flakes end up random when the film stays wet and mobile for too long, or arrives too violently. In a heavy, wet coat the flakes swim: solvent currents, gravity on vertical panels, and the air blast of the next pass all stir them before the film sets, and they freeze wherever they stopped. In an overly dry, dusty coat they land half-standing and never flatten. Even drying is the goal — a film wet enough for flakes to settle flat, then setting quickly enough to lock them there. Almost every cause of mottling is something that breaks that balance."
+    ]
+   },
+   {
+    "h": "The Usual Suspects in the Booth",
+    "paras": [
+     "Start with the hand. Spraying too close — inside about 12–15 cm — and too slow lays a flooded stripe that stays liquid while the area beside it is already flashing; the wet stripe's flakes drift and settle differently from its neighbours, and you get a cloud with the shape of your pass. Uneven gun speed and arcing the wrist at the end of each pass do the same thing in bands: where the gun slows or closes in, the film is wetter and darker; where it speeds away, drier and lighter. Tiger striping along the pass direction and general cloudiness are cousins — both are film-build differences made visible by the flakes.",
+     "Then the material. Reducer that is too slow for the booth temperature keeps the film open and mobile, giving flakes time to swim and cluster; on a hot day, fast reducer flashed in the air gives the opposite, dry and coarse. Over-reducing the basecoat makes it wetter and weaker in hiding, tempting extra heavy coats. Cutting flash time between coats re-wets the layer below with fresh solvent, lifting and re-randomising flakes that had already settled. And paint that has sat unstirred lets flakes settle in the cup, so the first half of the panel gets a different flake load from the second half. None of these need a defective product — they are setup and rhythm, which is good news, because both are fixable."
+    ]
+   },
+   {
+    "h": "Set the Gun and the Mix Before the Panel",
+    "paras": [
+     "For most metallic basecoats, a 1.3–1.4 mm fluid tip, fan opened to a pattern roughly 20–25 cm tall at spraying distance, and inlet pressure set to the gun maker's recommendation — commonly around 2.0 bar (about 29 psi) at the gun for HVLP, verified with the trigger pulled — is the sane starting window. Pressure far above that blows flakes around and dries the spray in flight; far below it atomises poorly and spits a wet, coarse pattern. Test on masking paper first: you want an even, cigar-shaped pattern with no heavy centre stripe and no dry, split edges, because whatever unevenness is in the pattern will be printed into the silver.",
+     "Mix exactly to the technical data sheet ratio, choose reducer speed for the actual booth temperature rather than habit — slower only when it is genuinely hot, faster when cold — and stir the mixed paint thoroughly, then keep it agitated: shake or stir the cup between panels, because aluminium settles fast. Use the correct shade of primer or groundcoat under light silvers; a patchy substrate of light and dark primer telegraphs through a semi-transparent metallic and looks exactly like mottling, but no spraying technique will fix it. Finally, spray a test card the way you intend to spray the car. If the card clouds, the car will too, and the card is cheaper to redo."
+    ]
+   },
+   {
+    "h": "The Spraying Method: Coverage First, Orientation Last",
+    "paras": [
+     "Build hiding in medium-wet coats, not one flooded one. Hold the gun square to the panel at a steady 15–20 cm, move at a constant speed, and overlap each pass by 50–75% so film build stays uniform; trigger on and off beyond the panel edges so starts and stops never print. Two to three such coats usually hide a light silver over the right groundcoat. Let each coat flash until it turns uniformly matte — typically 5–10 minutes depending on temperature and reducer, longer if the booth is cold — and do not chase wet spots with extra passes while the film is still glossy. A coat that looks slightly dry and even beats a coat that looks wet and rich, every time, on metallics.",
+     "Then comes the step that separates clean silver from cloudy silver: the orientation or drop coat. After the last coverage coat has flashed matte, reduce fluid delivery a little, drop the pressure slightly, increase gun distance to about 25–30 cm, and mist one or two light, even passes over the whole panel with the same 50–75% overlap. This final dusting lands drier, and its flakes settle flat and uniformly on top of the film, evening out the reflection without re-wetting and stirring what is below. Some painters do it cross-coat style, changing pass direction for the drop coat on large flat panels like bonnets and roofs. Then leave it alone: let the basecoat flash fully, commonly 10–15 minutes, before clear. Clear sprayed onto still-active basecoat can bite in, move flakes, and cloud a panel that looked perfect a minute earlier."
+    ]
+   },
+   {
+    "h": "If It Has Already Clouded: Rescue and Honest Limits",
+    "paras": [
+     "Caught before clear, mottling is recoverable. If the basecoat is still within its recoat window, let it flash fully matte, then apply a careful orientation coat as described — light, from further away, even overlap — and judge it only after it has flashed, under a consistent light, from both face and side angles. If the clouding is severe or striped, scuffing back and re-basing the panel is faster than misting coat after coat onto a disturbed film; each extra wet coat is another chance to stir the flakes again. What does not work is flooding on more wet basecoat hoping it will level out — wetter is what made the clouds.",
+     "Caught after clear, there is no shortcut: the defect is sealed under a glossy film, and sanding the clear only changes the shine, not the flake pattern beneath. The honest repair is to sand back, re-base with the method above, and re-clear. So the discipline is preventive. Stir the paint, match reducer to temperature, keep the gun square at 15–20 cm with even speed and 50–75% overlap, flash every coat to matte, and finish with a dry orientation coat from 25–30 cm before a full flash and clear. Silver is not a difficult colour; it is an unforgiving reporter. Spray it evenly and it reports exactly that."
+    ]
+   }
+  ],
+  "slug": "cloudy-metallic-why-silver-mottles-and-how-to-stop-it",
+  "title": "Cloudy Metallic: Why Silver Mottles and How to Stop It",
+  "titleZh": "银粉发花：金属漆喷出云朵斑的真正原因"
  }
 ]
 
