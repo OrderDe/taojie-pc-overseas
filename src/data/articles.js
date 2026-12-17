@@ -1618,6 +1618,62 @@ export const ARTICLES = [
   "slug": "cloudy-metallic-why-silver-mottles-and-how-to-stop-it",
   "title": "Cloudy Metallic: Why Silver Mottles and How to Stop It",
   "titleZh": "银粉发花：金属漆喷出云朵斑的真正原因"
+ },
+ {
+  "cover": "/media/news/post-25.jpg",
+  "n": 25,
+  "points": [
+   "A dust nib hides in matte basecoat and announces itself in clear: the glossy film turns every trapped particle into a tiny lens with a highlight and a shadow, so a panel that looked clean before clear can look seeded with grit afterwards — the clear did not create the dust, it revealed it",
+   "Most between-coat dust is not falling from the sky, it is being carried in: on clothing and hair, on masking paper and tape edges, inside door jambs and panel gaps, on the gun hose, and in dry overspray that settled while the booth stood still",
+   "The defence is a sequence, not a product: blow down and tack before basecoat, tack again lightly after the final flash, inspect under a raking light before clear, and if a nib still gets sealed in, denib the cured clear level with P1500–P3000 on a small block and polish — knowing a coloured fibre deep in the basecoat is a re-base, not a polish"
+  ],
+  "sections": [
+   {
+    "h": "Clean Before Clear, Seeded After It",
+    "paras": [
+     "The basecoat flashed off looking perfect. Flat, even, no runs, colour right. You mix the clear, lay the first coat, and suddenly the bonnet is covered in tiny specks — dozens of them, each one catching the booth light like a grain of sand under glass. It feels as if the clear brought the dirt with it. It almost never did. The particles were already sitting in or on the basecoat; you just could not see them against a matte, light-scattering surface. Clearcoat is a magnifier. Its glossy, transparent film gives every trapped particle a bright highlight on one side and a shadow on the other, and the eye, which ignored the same speck in flat basecoat, now finds it instantly.",
+     "That is why dust between coats is so maddening: the inspection that matters happens at the one moment the defect is hardest to see. Painters who only judge cleanliness after clear are always one coat too late. The craft is to assume the dust is there, remove it by routine rather than by sight, and check with light angled across the panel — raking light — before the clear gun ever comes out. A panel checked that way, at the right moment, rarely surprises anyone."
+    ]
+   },
+   {
+    "h": "Where Between-Coat Dust Actually Comes From",
+    "paras": [
+     "Start with the painter. Ordinary work clothes shed fibres constantly, hair sheds, and a sleeve brushed across a flashed panel leaves both lint and skin oil. A clean, lint-free spray suit and a hair cover are not fashion; they are dust control, and a suit that has been worn for a week of sanding is a dust source wearing a zip. Next, the car itself: sanding dust hides in door jambs, under trim edges, inside panel gaps, behind masking tape and in the folds of masking paper. The first blast of air from the gun — or the booth airflow starting up — shakes it loose and deposits it exactly where you are about to spray.",
+     "Then the booth and the equipment. A dry, dusty floor puts particles back into the air every time you walk around the car. Filters loaded past their life either pass dust or choke airflow so overspray hangs and settles back as dry, gritty fallout on horizontal panels. The gun hose dragged across the floor and then across a wing carries grit with it. Unstrained paint can carry dried skins from the tin or cup. And dry overspray from an earlier panel, sprayed too far away or at too much pressure, settles as a rough, dusty layer that the next wet coat seals in place. None of this needs a dirty workshop — it only needs one skipped step in the sequence."
+    ]
+   },
+   {
+    "h": "Before Basecoat: The Clean-Down Sequence",
+    "paras": [
+     "Work in an order that moves dust away from the panel, not around it. Finish all sanding and masking first, then blow the whole car down with clean, dry compressed air, starting at the roof and working down, paying deliberate attention to jambs, gaps, wheel arches, under bumpers and every masking edge — the places dust waits. Blow out the booth corners and let the extraction run for a few minutes so airborne dust is pulled through the filters instead of settling back. Only then degrease with panel wipe using the two-cloth method: one cloth wet, one clean and dry to lift the residue off before it evaporates, changing cloths as soon as they look loaded.",
+     "The last step before paint is the tack rag, and it is also the most misused tool in the booth. Unfold it fully, refold it into a loose pad, and glide it over the panel with almost no pressure — its own weight is enough. Pressing hard smears the tacky resin onto the surface, which can cause its own defects, and dragging a folded-flat rag just pushes dust to the edges. Refold to a clean face often, and replace the rag when it feels dry or loaded; a spent tack rag redistributes as much as it removes. Strain every mix through a proper paint strainer — typically around 125–190 microns for basecoat and clear — and keep the cup lid on between coats. Finally, check the air supply: water and oil separators drained, hose clean, and no blow-gun blasts from an unfiltered line across a prepared panel."
+    ]
+   },
+   {
+    "h": "Between Coats: The Quiet Minutes That Decide It",
+    "paras": [
+     "Once basecoat starts, the rules change. Never tack a wet or still-glossy coat — you will mark it. Let each coat flash to a uniform matte, commonly 5–15 minutes depending on temperature, reducer and product, and keep the booth doors shut and traffic out during that time; every door opening is a dust delivery. Keep the gun hose off the panel and off the floor where you can, move around the car without brushing it, and do not lean over horizontal panels in a dusty suit. If you must leave the booth between coats, understand that re-entry stirs the air again — give the extraction a minute to settle things before spraying.",
+     "After the final basecoat flash, before clear, do the inspection most painters skip. Switch to a raking light — a lamp held low so light skims across the panel — and walk every panel slowly. Dust nibs that were invisible under flat booth lighting show up as tiny bright points. Then give the panel a final, feather-light tack pass to lift anything that settled during the flash, refolding the rag constantly. On metallics and pearls, be especially gentle: heavy tacking can disturb flake orientation and leave marks that clear will faithfully magnify. This two-minute routine — flash fully, rake the light, tack lightly — is the cheapest quality step in the whole job, and it is the one that decides whether the clear looks like glass or sandpaper."
+    ]
+   },
+   {
+    "h": "If a Nib Is Already Sealed in the Clear",
+    "paras": [
+     "First, do not touch it wet. Picking at a nib in wet clear with a fingertip, a needle or a corner of tape almost always leaves a crater, a smear or a fingerprint that is far more visible than the nib was. Let the clear cure properly — follow the product's stated cure schedule, and remember that a panel that is dry to touch is not yet hard enough to sand. Sanding soft clear tears it and can drag the particle through the film, turning a speck into a scratch.",
+     "Once cured, denibbing is a controlled, local operation. Wrap P1500 to P2000 wet-and-dry paper around a small, hard block — or use a dedicated denibbing block or nib file for a single proud particle — and wet-sand only the nib itself with light pressure, checking constantly by drying the spot. You are levelling the particle and the clear immediately around it, not sanding the panel. Follow with P3000 to refine the scratch pattern, then polish with compound and finish with a finer polish to restore full gloss. Worked patiently, a clear-only nib disappears completely. What denibbing cannot fix is a coloured fibre or a dark particle sitting deep in the basecoat under the clear: sanding down to it means sanding through the clear and into the colour, and the honest repair then is to sand back, re-base the area and re-clear — which is exactly the rework the between-coat routine exists to prevent."
+    ]
+   },
+   {
+    "h": "A Routine You Can Repeat on Every Job",
+    "paras": [
+     "Put together, dust control is not talent and it is not luck; it is the same sequence every time. Clean suit and hair cover. Sanding and masking finished before cleaning starts. Blow down top to bottom, jambs and gaps included, extraction running. Two-cloth degrease. Feather-light tack with a fresh, refolded rag. Strained paint, lid on the cup, clean hose kept off the panel. Doors shut during flash, full flash to matte, then raking-light inspection and a final light tack before clear. And if something still gets through, cured denibbing with P1500–P3000 on a block and a two-step polish, with the honesty to re-base when the particle lives in the colour.",
+     "Painters sometimes treat dust as weather — something that happens to them. In a controlled booth it is closer to bookkeeping: every particle on the panel arrived by a route, and every route can be closed. The clear will always tell the truth about what was under it. The aim of the routine is simply to make sure that when it does, there is nothing to report."
+    ]
+   }
+  ],
+  "slug": "dust-between-coats-the-nib-you-only-see-in-the-clear",
+  "title": "Dust Between Coats: The Nib You Only See in the Clear",
+  "titleZh": "层间灰点：清漆一罩，全现形"
  }
 ]
 
