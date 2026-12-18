@@ -1674,6 +1674,62 @@ export const ARTICLES = [
   "slug": "dust-between-coats-the-nib-you-only-see-in-the-clear",
   "title": "Dust Between Coats: The Nib You Only See in the Clear",
   "titleZh": "层间灰点：清漆一罩，全现形"
+ },
+ {
+  "cover": "/media/news/post-26.jpg",
+  "n": 26,
+  "points": [
+   "Gun distance decides how wet the paint lands: too far and the droplets lose solvent in the air and arrive dry, rough and pale; too close and the film floods, runs and traps solvent — for most refinish guns the working window is roughly 15–20 cm from the panel, and drifting outside it changes the finish more than any setting on the gun",
+   "Overlap decides how evenly the film builds: each pass should cover about half of the previous pass — a 50% overlap — so every point on the panel receives the same total film; too little overlap leaves dry stripes between passes, too much builds a heavy band down the middle of every stroke",
+   "Distance and overlap multiply each other: the fan pattern gets narrower as you move closer and wider as you move away, so the same hand spacing that gives a perfect 50% overlap at 18 cm becomes striping at 25 cm and flooding at 12 cm — hold the distance constant and the overlap takes care of itself"
+  ],
+  "sections": [
+   {
+    "h": "Same Gun, Same Paint, Two Different Finishes",
+    "paras": [
+     "Watch an experienced painter and an apprentice spray the same door with the same gun, the same paint and the same booth, and you will see two different finishes. The veteran's panel is flat, wet and even from edge to edge. The apprentice's has dry, rough patches near the edges, a heavier, glossier band through the middle, maybe the start of a run at the bottom. It is tempting to blame the gun settings, but both guns were set up identically. The difference is almost entirely two numbers the painter controls with his arm: how far the gun is from the panel, and how much each pass overlaps the one before it.",
+     "These two numbers sound too basic to matter, which is exactly why they cause so much trouble. Nobody measures them, nobody writes them on the job card, and they drift without the painter noticing — a little further away on the far side of a roof, a little closer at the end of a long reach, passes spacing out as the painter hurries. Yet distance and overlap together decide how wet each droplet is when it lands and how much total film every square centimetre receives. Get them right and average paint looks good. Get them wrong and the best clearcoat in the world looks like orange peel, dry spray or a curtain."
+    ]
+   },
+   {
+    "h": "Distance: How Wet the Paint Arrives",
+    "paras": [
+     "A spray gun does not lay paint on the panel; it throws droplets through the air, and those droplets start losing solvent the moment they leave the air cap. The longer the flight, the drier the arrival. Hold the gun too far away — 25 or 30 cm instead of 15 to 20 — and a meaningful share of the solvent has already flashed off in the air. The droplets land half-dry, they do not flow together into a continuous film, and the result is a rough, sandy texture, poor gloss, and in metallics a pale, washed-out colour because the flakes land standing at random angles instead of lying flat in a wet film. Painters call it dry spray, and then often blame the reducer or the temperature, when the real cause was an extra hand-span of air.",
+     "Too close is the opposite failure. At 10 or 12 cm the same volume of paint is concentrated into a much smaller fan, so the film build per pass jumps sharply. The coat goes on flooded: it flows, sags and runs on vertical panels, traps solvent that later pops as pinholes, and in basecoat can mottle metallics because the flakes are swimming rather than settling. The working window for most refinish work — basecoat and clear with a typical 1.2–1.4 mm setup — is roughly 15–20 cm, about the span from thumb tip to little-finger tip, held consistently. Primer-surfacers, with their heavier material, are usually sprayed a touch closer and slower; a final metallic control coat is often sprayed a touch further and drier on purpose. The point is not one magic number for everything; it is knowing your number for the product in the gun, and then actually holding it for the whole panel."
+    ]
+   },
+   {
+    "h": "Overlap: How Evenly the Film Builds",
+    "paras": [
+     "A spray fan does not deposit paint evenly across its width. The centre of the pattern is heavy, the edges feather out thin. Overlap exists to cancel that out: if each pass covers about half of the previous pass — the standard 50% overlap — then the heavy centre of one pass lands on the thin edge of the last, and every point on the panel ends up with the same total film. The arithmetic is simple and unforgiving. With a fan pattern about 25 cm tall at your working distance, a 50% overlap means advancing roughly 12–13 cm with each pass. Advance 18 cm instead and you are at roughly 30% overlap: the feather edges no longer compensate, and the panel shows alternating wet and dry stripes that follow your passes like mowing lines. In clear, those stripes show as bands of different gloss and texture; in metallic basecoat they show as light and dark banding that no amount of clear will hide.",
+     "Too much overlap is not safer, it is just a different defect. At 75% overlap every point receives far more film than intended, build climbs fast, and the heavy centre bands stack into a panel that is prone to runs, solvent pop and die-back — and you have used half as much paint again to get there. There is one deliberate exception: some painters use a heavier overlap, around two-thirds, on clearcoat with a slower, steadier pass to help it flow out flat. That works because it is a chosen, consistent technique with gun speed adjusted to match, not an accident. What never works is overlap that changes from pass to pass, because the film build then changes with it, and the eye reads every change as a stripe."
+    ]
+   },
+   {
+    "h": "The Two Numbers Multiply Each Other",
+    "paras": [
+     "Here is the part that catches people out: distance and overlap are not independent. The fan pattern is a cone, so its height on the panel grows as you move the gun away and shrinks as you move closer. Your pass spacing, however, is set by your arm and tends to stay the same. So if you set up a perfect 50% overlap at 18 cm and then drift out to 25 cm on the far side of a bonnet, the pattern is now taller, your fixed spacing covers proportionally less of it, and — at the same moment — the droplets are arriving drier. You get striping and dry spray together, in exactly the area you were reaching for. Drift in to 12 cm at the near edge and the pattern narrows, the overlap percentage climbs, the film floods, and the near edge runs while the far edge is dry. One panel, both defects, one cause: the distance moved.",
+     "This is why good painters look almost mechanical. The gun stays parallel to the panel — not arcing from the wrist, which changes the distance at both ends of every stroke — and the whole arm and body move to keep that distance constant around curves and across large panels. Arcing is the classic apprentice error: the gun is at the right distance in the middle of the stroke and 10 cm further away at each end, so the ends of every pass land dry. Triggering matters too: start the pass moving before pulling the trigger, and release before stopping, so the heavy deposit of a stationary gun never lands on the panel. Distance, overlap, parallel gun, moving trigger — four habits, one even film."
+    ]
+   },
+   {
+    "h": "Setting Your Two Numbers on a Test Panel",
+    "paras": [
+     "You can calibrate both numbers in ten minutes with masking paper and a test panel, and it is worth doing whenever you change guns, air caps or product type. First, the pattern test: hold the gun at your intended distance — measure it once with a tape so your hand learns what 15, 18 and 20 cm actually feel like — and spray a short burst onto paper. The pattern should be an even, elongated oval with no heavy centre line, no split ends and no coarse droplets at the edges; measure its height, because that height is what your overlap is calculated from. If the pattern is only 18 cm tall at your distance, your pass advance for 50% overlap is 9 cm, not the 12–13 cm that suits a bigger fan — copying someone else's spacing without their pattern size is how striping starts.",
+     "Then spray a test panel the way you would spray a door: same distance, same overlap, same gun speed, and inspect it under booth light at a low angle while it is still wet. A correct pass looks uniformly wet with a consistent gloss edge following the gun; dry stripes between passes mean the advance is too big or the distance too far, a flooded, rippling surface means too close, too slow or too much overlap. Adjust one variable at a time — distance first, because it changes the pattern size and therefore the overlap — and re-spray. Note what worked: distance, advance, gun speed roughly in seconds per metre (most painters travel at about 0.5–1 m per second depending on product and fluid setting). Those three numbers, repeated, are your technique; everything else is decoration."
+    ]
+   },
+   {
+    "h": "Reading the Panel Backwards",
+    "paras": [
+     "Once you know what the two numbers do, defects start diagnosing themselves. Dry, rough texture that is worse at panel edges and on the far side of large panels points to distance creeping out and arcing strokes. Regular stripes parallel to your passes point to overlap — spacing too wide for the pattern, or a pattern made small by spraying too close. Runs low on vertical panels with dry spray above them on the same panel is the signature of a gun that was too close at the bottom of the stroke and too far at the top. Metallic banding that follows your pass direction is overlap; metallic cloudiness that does not is usually distance and wetness varying across the panel. In each case the fix is in the arm before it is in the mixing cup: changing reducer speed to compensate for spraying from 30 cm only trades one defect for another.",
+     "None of this requires talent, which is the good news. Distance and overlap are measurable, practicable numbers: 15–20 cm held constant, gun parallel, each pass advancing half a pattern height, trigger pulled only while moving. Painters who lock those in find that a surprising share of their 'paint problems' quietly disappear — the clear flows flatter, the metallic sits even, and the finish stops depending on which side of the car they were standing on. The gun and the paint were rarely the difference. The two numbers were."
+    ]
+   }
+  ],
+  "slug": "gun-distance-and-overlap-the-two-numbers-that-decide-your-finish",
+  "title": "Gun Distance and Overlap: The Two Numbers That Decide Your Finish",
+  "titleZh": "枪距和重叠率：决定漆面质量的两个数字"
  }
 ]
 
