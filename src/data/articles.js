@@ -1730,6 +1730,62 @@ export const ARTICLES = [
   "slug": "gun-distance-and-overlap-the-two-numbers-that-decide-your-finish",
   "title": "Gun Distance and Overlap: The Two Numbers That Decide Your Finish",
   "titleZh": "枪距和重叠率：决定漆面质量的两个数字"
+ },
+ {
+  "cover": "/media/news/post-27.jpg",
+  "n": 27,
+  "points": [
+   "Flash-off is the pause between coats while solvent leaves the wet film and its viscosity climbs: spray the next coat too soon and you seal liquid solvent under a fresh skin, which later escapes as solvent pop and pinholes, drags the film into runs, clouds metallics and dies back dull overnight — half the common booth defects are really one defect, a coat applied on top of a coat that was still wet inside",
+   "There is no single flash-off number, because the clock runs on temperature, airflow, film thickness and reducer speed: as a working guide, basecoat usually needs about 5–15 minutes between coats and to turn uniformly matte before clear, clearcoat about 5–15 minutes between coats, and primer-surfacer often 10–20 minutes — but the product's technical data sheet for your booth temperature always outranks any rule of thumb, including this one",
+   "Judge the film, not just the timer: basecoat that has flashed is evenly matte with no wet-looking patches, clear that is ready feels tacky and strings slightly on a masked edge or test card rather than flowing, and a coat left far beyond its recoat window goes the other way — dry, dusty and poorly bonded to the next layer — so the skill is hitting the window, not simply waiting longer"
+  ],
+  "sections": [
+   {
+    "h": "The Coat That Looked Ready and Wasn't",
+    "paras": [
+     "Every painter knows the temptation. The first coat of clear is on, it looks glossy and even, the car is masked, the gun is loaded, and the next job is already waiting. So the second coat goes on after a quick walk around the car — two minutes, maybe three — and it looks fine in the booth. The trouble arrives later: tiny holes across the bonnet by the next morning, a gloss that has sunk flat overnight, a run that appeared on a door that was perfect when the booth lights went off. None of those defects were sprayed in. They were trapped in, by a second coat applied over a first coat that was still full of solvent.",
+     "That waiting time between coats has a name — flash-off — and it is the least respected number in the booth because nothing appears to happen during it. In fact it is when the most important thing happens: solvent leaves the film. A freshly sprayed coat is mostly liquid carrier; only a fraction of what leaves the gun is the resin and pigment that stay on the panel. During flash-off that carrier evaporates, the film shrinks, its viscosity climbs, and it changes from a liquid that can flow, sag and mix with whatever lands on it into a soft solid that can carry the next coat. Skip the pause and you are not saving ten minutes. You are stacking liquid on liquid and asking the whole sandwich to dry through the top layer."
+    ]
+   },
+   {
+    "h": "What the Solvent Does When It Can't Get Out",
+    "paras": [
+     "Picture the film a minute after spraying. The surface, exposed to booth air, starts to skin over first, while underneath it is still wet. That is normal, and flash-off is the time the solvent underneath needs to work its way out through that forming skin. Put the next coat on now and you have doubled the wet thickness and added a second skin on top. The trapped solvent still has to escape eventually, and it does — by force. It boils up through the softening film during drying or baking and leaves the tiny craters painters call solvent pop or pinholes, worst on horizontal panels and wherever the film went on heaviest. The same trapped solvent keeps the film soft and mobile for hours, so a vertical panel that held its shape in the booth slowly sags into a run, and the surface keeps shrinking as solvent leaves, which is why a clear that was glossy at knock-off can be flat and dull the next morning — the die-back that gets blamed on the clearcoat itself.",
+     "Basecoat suffers its own version. Metallic and pearl flakes need the film around them to thicken so they settle flat and stay put. Flood a second basecoat over a still-wet first one and the flakes are swimming again, standing at random angles, and the panel dries cloudy and mottled no matter how carefully the last pass was sprayed. Over primer, a colour coat sprayed onto unflashed surfacer can bite into it, wrinkle the edges of repairs and lift feather edges that were perfectly flat. Different defects, different products, one shared cause: the previous coat had not finished giving up its solvent before the next one sealed it in."
+    ]
+   },
+   {
+    "h": "How Long Is Long Enough?",
+    "paras": [
+     "Start with the honest answer: the technical data sheet for the product in your gun, at your booth temperature, is the authority, and any general numbers — including the ones here — are only a map of the territory. With that said, most refinish systems live in a familiar range. Solvent basecoat typically wants roughly 5–15 minutes between coats, and a similar pause after the final coat before clear, judged by the film turning uniformly matte. Clearcoat commonly wants about 5–15 minutes between coats, longer for high-solids clears laid on heavy, shorter for fast clears in a warm booth. Primer-surfacer, sprayed thicker than anything else, often needs 10–20 minutes between coats and its full specified drying time before sanding. Waterborne basecoat plays by the same logic with different physics: it is the water that must leave, moving air matters more than heat, and in a cold, humid booth without air movement it can need far longer than the same product on a dry, breezy day.",
+     "Four things move those numbers around, and a painter who reads them can adjust instead of guessing. Temperature first: solvent evaporates roughly twice as eagerly in a warm booth as in a cold one, so a flash time that works at 25 °C can be dangerously short at 15 °C — which is also why reducer and hardener speed are chosen for the temperature, not by habit. Airflow second: the booth's air exchange is what carries solvent vapour away from the surface; a booth with clogged filters or the extraction off can double the real flash time while the clock says otherwise. Film thickness third: two heavy coats hold far more solvent than three light ones of the same total build, because the solvent in a heavy coat has further to travel to escape. And panel temperature fourth: a car brought in cold from outside, or a panel still warm from baking, changes evaporation more than the air temperature on the booth gauge suggests. The data sheet gives you the number for standard conditions; these four tell you which way to move it."
+    ]
+   },
+   {
+    "h": "Reading the Film Instead of the Clock",
+    "paras": [
+     "Good painters use a timer and their eyes together, because the film reports its own state if you know the signs. Basecoat is the clearest: wet basecoat is glossy and dark-looking, and as it flashes it turns matte, lightens to its true colour and loses every wet-looking patch. A panel that is matte at the edges and still shiny in the middle is telling you exactly where the heavy, slow area is — wait for the last shiny patch, not the first matte one. Clearcoat gives the opposite reading: it should still look wet and glossy, but its behaviour changes. On a masked edge, a piece of masking tape or a test card sprayed alongside the job, flashed clear feels tacky and pulls into short strings when touched lightly with a fingertip through a glove; unflashed clear feels wet and flows, and clear left too long feels dry and rubbery. Test on the masking or the card, never on the panel itself.",
+     "There is a simple structural trick that builds flash-off into the job instead of bolting it on: work around the car in a fixed order and let the walk be the timer. Start each coat at the same panel, spray in the same sequence, and by the time you return to the start, the first panel has had the full circuit to flash — on a whole car that is often the 8–12 minutes the product wanted anyway. On a single panel the discipline is harder, which is why small jobs suffer most from rushed flash-off: there is nowhere to walk to. That is the moment to clean the gun cup, check the next mix, or spray the test card — anything except standing with a loaded gun watching paint dry, because a painter standing idle for ten minutes will always find a reason to start at minute four."
+    ]
+   },
+   {
+    "h": "Too Long Is Also a Defect",
+    "paras": [
+     "Flash-off has a far edge as well as a near one, and painters who have been burned by solvent pop sometimes overcorrect into it. Every product has a recoat window: the period during which the next coat can still bite chemically into the one below and bond as a single film. Leave basecoat for hours before clearing — over a lunch break, or overnight in a dusty booth — and the clear lands on a dry, contaminated surface it cannot properly grip; the result can be poor adhesion that shows up months later as peeling clear, starting at edges and stone chips. Leave clear too long between coats and the second coat sits on top instead of merging, with orange peel that will not flow out because the surface beneath is already hard. Dust, meanwhile, settles for exactly as long as you wait, so an over-long flash in a dirty booth trades solvent defects for dirt defects.",
+     "If the window has genuinely been missed, the honest fix is in the data sheet too: most systems specify a light scuff or sand and a re-coat procedure once the recoat time has passed, and following it is cheaper than a peeling panel. The practical point for daily work is simpler. Flash-off is a window, not a minimum: roughly the minutes the data sheet names, adjusted for temperature, airflow and film build, confirmed by the look and feel of the film. Inside the window, coats merge and solvent escapes. Before it, you trap solvent. After it, you lose the bond. Almost every painter aims at the near edge of that window because the booth is busy; the craft is in aiming at the middle."
+    ]
+   },
+   {
+    "h": "Making the Pause Work for You",
+    "paras": [
+     "None of this asks for new equipment, just a few habits that cost nothing. Put a cheap timer where you can see it from the booth door and start it when the last pass of a coat lands, not when you finish cleaning up. Choose reducer and hardener speed for the actual booth temperature that day, so the specified flash time is achievable instead of theoretical. Spray lighter, more even coats when the schedule is tight rather than two flooded ones, because thin coats flash faster and trap less. Keep the booth extraction running and its filters maintained, since still, solvent-laden air is the silent reason a correct flash time still fails. And resist the heat gun: blasting one area with hot air skins the surface while the solvent underneath stays put, manufacturing exactly the trapped-solvent problem you were trying to avoid — gentle booth warmth and moving air dry a film from the inside out, a heat gun dries it from the outside in.",
+     "Stand back and the pattern is hard to miss. Solvent pop, die-back, late runs, cloudy metallic, wrinkled repair edges — the defects that send panels back for rework are very often not mixing errors, gun errors or product errors. They are timing errors, one coat landing on another that was still wet inside. Flash-off is the only step in the whole job where doing nothing, for the right number of minutes, is the skilled move. Give the solvent its way out, and half the defects you used to chase simply never happen."
+    ]
+   }
+  ],
+  "slug": "flash-off-the-pause-that-prevents-half-your-defects",
+  "title": "Flash-Off: The Pause That Prevents Half Your Defects",
+  "titleZh": "闪干时间：一半漆病都是抢出来的"
  }
 ]
 
